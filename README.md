@@ -21,7 +21,7 @@ INSAIT, Sofia University &middot; Visual Geometry Group, University of Oxford</p
 ## 🧭 The paper in three lines
 
 - A VLM trained on the **object tokens alone**, and asked only about the objects, falls short of the same VLM trained on **every token**.
-- The missing information sits in the background tokens **right next to the objects**, which the vision encoder fills with what it knows about them. We call this ring the **halo**.
+- The missing information sits in the background tokens **right next to the objects**. The vision encoder also writes part of what it knows about an object into the tokens around it. We call this ring the **halo**.
 - **HaloTok** keeps the objects with their halo and drops the rest before the encoder, at about 40% of the tokens and twice the training speed, with the accuracy of the full-token model.
 
 Both benchmarks are synthetic so that every object has an exact per-frame mask and every answer is grounded in the simulator.
