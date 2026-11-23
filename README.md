@@ -16,7 +16,7 @@ INSAIT, Sofia University &middot; Visual Geometry Group, University of Oxford</p
 </p>
 
 <p align="center"><img src="docs/teaser.gif" width="100%" alt="Teaser: a question a person can answer from the objects alone, the VLM trained on the objects alone falls short, the halo token that knows about the scene, HaloTok results and speed-up"></p>
-<p align="center">▶️ <a href="docs/teaser.mp4">Watch the teaser as a video (51 s, MP4)</a></p>
+<p align="center">▶️ <a href="docs/teaser.mp4">Watch the teaser as a video (53 s, MP4)</a></p>
 
 <p align="center">This repository holds the <b>generators</b> of the two synthetic video benchmarks used in the paper. The generated data lives on Hugging Face, the interactive summary on the project page.</p>
 
