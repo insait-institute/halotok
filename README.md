@@ -8,11 +8,11 @@
 INSAIT, Sofia University &middot; Visual Geometry Group, University of Oxford</p>
 
 <p align="center">
-  <a href="https://halotok.insait.ai"><img src="https://img.shields.io/badge/🌐_Project_page-halotok.insait.ai-1f6feb?style=for-the-badge" alt="Project page"></a>
-  <a href="#"><img src="https://img.shields.io/badge/📄_Paper-arXiv_(soon)-b31b1b?style=for-the-badge" alt="arXiv"></a>
-  <a href="https://huggingface.co/datasets/INSAIT-Institute/halotok-plausibility"><img src="https://img.shields.io/badge/🤗_Dataset-Plausibility-ffcc4d?style=for-the-badge" alt="Plausibility on Hugging Face"></a>
-  <a href="https://huggingface.co/datasets/INSAIT-Institute/halotok-cause-and-count"><img src="https://img.shields.io/badge/🤗_Dataset-Cause_and_Count-ffcc4d?style=for-the-badge" alt="Cause and Count on Hugging Face"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/⚖️_License-Apache_2.0-6b7280?style=for-the-badge" alt="License"></a>
+  <a href="https://halotok.insait.ai"><img src="docs/badges/project.svg" height="38" alt="Project page"></a>
+  <a href="#"><img src="docs/badges/paper.svg" height="38" alt="arXiv"></a>
+  <a href="https://huggingface.co/datasets/INSAIT-Institute/halotok-plausibility"><img src="docs/badges/hf_plaus.svg" height="38" alt="Plausibility on Hugging Face"></a>
+  <a href="https://huggingface.co/datasets/INSAIT-Institute/halotok-cause-and-count"><img src="docs/badges/hf_cc.svg" height="38" alt="Cause and Count on Hugging Face"></a>
+  <a href="LICENSE"><img src="docs/badges/license.svg" height="38" alt="License"></a>
 </p>
 
 <p align="center"><img src="docs/teaser.gif" width="100%" alt="Teaser: a question a person can answer from the objects alone, the VLM trained on the objects alone falls short, the halo token that knows about the scene, HaloTok results and speed-up"></p>
