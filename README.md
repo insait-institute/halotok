@@ -15,9 +15,10 @@ INSAIT, Sofia University &middot; Visual Geometry Group, University of Oxford</p
   <a href="LICENSE"><img src="https://img.shields.io/badge/⚖️_License-Apache_2.0-6b7280?style=for-the-badge" alt="License"></a>
 </p>
 
-<p align="center">This repository holds the <b>generators</b> of the two synthetic video benchmarks used in the paper. The generated data lives on Hugging Face, the interactive summary on the project page.</p>
+<p align="center"><img src="docs/teaser.gif" width="100%" alt="Teaser: a question a person can answer from the objects alone, the VLM trained on the objects alone falls short, the halo token that knows about the scene, HaloTok results and speed-up"></p>
+<p align="center">▶️ <a href="docs/teaser.mp4">Watch the teaser as a video (51 s, MP4)</a></p>
 
-<p align="center"><img src="docs/benchmarks.jpg" width="100%" alt="One clip per category: the 20 Plausibility categories on the left, the four Cause and Count families on the right"></p>
+<p align="center">This repository holds the <b>generators</b> of the two synthetic video benchmarks used in the paper. The generated data lives on Hugging Face, the interactive summary on the project page.</p>
 
 ## 🧭 The paper in three lines
 
@@ -28,6 +29,8 @@ INSAIT, Sofia University &middot; Visual Geometry Group, University of Oxford</p
 Both benchmarks are synthetic so that every object has an exact per-frame mask and every answer is grounded in the simulator.
 
 ## 🎬 The benchmarks
+
+<p align="center"><img src="docs/benchmarks.jpg" width="100%" alt="One clip per category: the 20 Plausibility categories on the left, the four Cause and Count families on the right"></p>
 
 | | 🧪 Plausibility | 🎱 Cause and Count |
 |---|---|---|
