@@ -1,0 +1,1322 @@
+[
+ {
+  "cls": "mat_floor",
+  "query": "wood floor planks",
+  "name": "Wood 145",
+  "asset_base_id": "f58afb9d-4b61-44bd-a5a2-5d05f894c969",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 8296048,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_145__f58afb9d.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "wood floor planks",
+  "name": "Wood Dark Oak",
+  "asset_base_id": "5e2db9b0-0741-41c0-af4b-0e6d07677886",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 5072605,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_dark_oak__5e2db9b0.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "wood floor planks",
+  "name": "Wood Mahogany",
+  "asset_base_id": "551e896b-9513-4d45-b29f-5aee19abc42c",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 5072610,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_mahogany__551e896b.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "wood floor planks",
+  "name": "Beech Wood Flooring Planks",
+  "asset_base_id": "716ff2ac-06ac-484b-9bc1-7b38bc214077",
+  "asset_type": "material",
+  "quality": 8.2,
+  "bytes": 64946401,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/beech_wood_flooring_planks__716ff2ac.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "wood floor planks",
+  "name": "Wood Planks Floor",
+  "asset_base_id": "1bc67739-fa53-4b13-9923-e6d6b29e0deb",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 5986267,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_planks_floor__1bc67739.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "oak floor",
+  "name": "Wood Floor Distressed Oak",
+  "asset_base_id": "29e6ea4e-91c8-482a-bba8-b82741db710e",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 28882935,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_floor_distressed_oak__29e6ea4e.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "oak floor",
+  "name": "Wood Floor Aged Oak",
+  "asset_base_id": "d792d6fb-658b-49cc-8e0f-c881d52f630b",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 26082214,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_floor_aged_oak__d792d6fb.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "oak floor",
+  "name": "Wood Floor Smooth Oak",
+  "asset_base_id": "73a4a8b5-b7ae-49a4-9758-077d8cc4ff49",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 30231472,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_floor_smooth_oak__73a4a8b5.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "oak floor",
+  "name": "Wood Floor Flaking Dark Oak",
+  "asset_base_id": "be07d373-b16b-4c3c-b404-aad9e605e521",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 30161706,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_floor_flaking_dark_oak__be07d373.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "oak floor",
+  "name": "Wood Floor Distressed Rough Oak",
+  "asset_base_id": "863324ed-ad2c-40b1-bf3a-1ce3eb69bfa2",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 23103606,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_floor_distressed_rough_oak__863324ed.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "concrete floor",
+  "name": "AR3DMat Stained Concrete Floor",
+  "asset_base_id": "188b4e78-5b4e-405f-94ac-eac5c9456a12",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 81561,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/ar3dmat_stained_concrete_floor__188b4e78.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "concrete floor",
+  "name": "Aged Concrete Floor Tiles",
+  "asset_base_id": "d3417f8d-a2b4-47d4-bca4-8bcfa8218cde",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 1623458,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/aged_concrete_floor_tiles__d3417f8d.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "concrete floor",
+  "name": "Concrete floor",
+  "asset_base_id": "0c8b09d1-bea8-452f-b127-cfe8b1097e30",
+  "asset_type": "material",
+  "quality": 9.75,
+  "bytes": 74847527,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/concrete_floor__0c8b09d1.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "concrete floor",
+  "name": "Concrete Polished  Floor",
+  "asset_base_id": "37db3afc-0140-4ccb-81ad-a320d363f4ec",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 60926808,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/concrete_polished_floor__37db3afc.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "concrete floor",
+  "name": "Patterned Concrete Pavers floor",
+  "asset_base_id": "130c863c-6f71-4d61-808c-608ddaa9159e",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 7197633,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/patterned_concrete_pavers_floor__130c863c.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "ceramic tile floor",
+  "name": "Stylized Ceramic Tiling Floor",
+  "asset_base_id": "56f07c8b-4cb0-4889-bad6-0478b0c6e9f7",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 16237638,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/stylized_ceramic_tiling_floor__56f07c8b.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "ceramic tile floor",
+  "name": "Ceramic Tiles (Floor Tiles)",
+  "asset_base_id": "220ff2c1-2728-4ef1-9f59-b64e90c27dec",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 91112,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/ceramic_tiles_floor_tiles__220ff2c1.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "ceramic tile floor",
+  "name": "Stylized Ceramic Tiling Floor",
+  "asset_base_id": "ec2a9059-3194-4b30-a56d-1e7e73bba20f",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 17085144,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/stylized_ceramic_tiling_floor__ec2a9059.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "ceramic tile floor",
+  "name": "Stylized Ceramic Tiling Floor",
+  "asset_base_id": "3d955516-971b-490a-bef2-ad5ed141b071",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 17498512,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/stylized_ceramic_tiling_floor__3d955516.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "ceramic tile floor",
+  "name": "Brown Ceramic Floor Tile",
+  "asset_base_id": "341b1ba8-69a6-4239-8ad1-40d63fd7f39a",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 15543389,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/brown_ceramic_floor_tile__341b1ba8.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "parquet floor",
+  "name": "Parquet Wood",
+  "asset_base_id": "3d5ea59c-462c-4255-b66d-d82c0af2c365",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 83338,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/parquet_wood__3d5ea59c.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "parquet floor",
+  "name": "Parquet Wood Floor",
+  "asset_base_id": "4ba853d4-28c0-4a68-bd69-287043fe9577",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 85666,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/parquet_wood_floor__4ba853d4.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "parquet floor",
+  "name": "Walnut Parquet Floor",
+  "asset_base_id": "b4070905-9844-4573-94d4-0b5b1f47b150",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 86008,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/walnut_parquet_floor__b4070905.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "parquet floor",
+  "name": "Parquet Wood Floor Light Brown",
+  "asset_base_id": "49dda476-7d64-41b1-b544-08a1c7db91b7",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 16134983,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/parquet_wood_floor_light_brown__49dda476.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "parquet floor",
+  "name": "Dark Polished Parquet Wood Floor",
+  "asset_base_id": "329e18b2-90ff-4083-a2b3-c54fd96d81bd",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 33505871,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/dark_polished_parquet_wood_floor__329e18b2.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "vinyl floor",
+  "name": "Animal Gold Vinyl",
+  "asset_base_id": "638bd361-e6c7-4f42-a810-742565cd503b",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 2389326,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/animal_gold_vinyl__638bd361.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "vinyl floor",
+  "name": "Plain White Vinyl",
+  "asset_base_id": "02147c1f-cd78-498b-b4ae-5e17ba925f04",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 1353937,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/plain_white_vinyl__02147c1f.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "vinyl floor",
+  "name": "Plain White Vinyl",
+  "asset_base_id": "c9fc9374-5813-4f2f-a6c0-88cd57c9bc3b",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 5476447,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/plain_white_vinyl__c9fc9374.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "vinyl floor",
+  "name": "Animal Black Vinyl",
+  "asset_base_id": "6d723b85-7cce-4aff-b84c-77a7b4684953",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 13834699,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/animal_black_vinyl__6d723b85.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "vinyl floor",
+  "name": "Animal Brown Vinyl",
+  "asset_base_id": "dbcbce49-f6fc-46e7-bd07-63eab847a584",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 14093769,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/animal_brown_vinyl__dbcbce49.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "stone floor tiles",
+  "name": "Slate Stone and Sand Tile",
+  "asset_base_id": "baf58c87-dcd5-4476-b9e8-f5a945ef6bae",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 14262814,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/slate_stone_and_sand_tile__baf58c87.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "stone floor tiles",
+  "name": "Paving Stones",
+  "asset_base_id": "edb3c9af-f3b2-4d76-840b-a6440d79bf97",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 15056139,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/paving_stones__edb3c9af.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "stone floor tiles",
+  "name": "Concrete Stone Floor Tiles",
+  "asset_base_id": "fd00d44c-b927-4ac3-9374-89b0d8d769ca",
+  "asset_type": "material",
+  "quality": 7.5,
+  "bytes": 18577729,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/concrete_stone_floor_tiles__fd00d44c.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "stone floor tiles",
+  "name": "Tiles",
+  "asset_base_id": "fa26dabb-b479-4fdb-838f-80748b80243a",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 70088388,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/tiles__fa26dabb.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "stone floor tiles",
+  "name": "Natural Stone Wall Tiles",
+  "asset_base_id": "d94f41d6-4bca-4810-b4a7-7362c775f86e",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 56482655,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/natural_stone_wall_tiles__d94f41d6.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "carpet floor",
+  "name": "Gray Carpet (Procedural)",
+  "asset_base_id": "339455fa-68b9-4cec-8666-1a0d14f86c92",
+  "asset_type": "material",
+  "quality": 9.2,
+  "bytes": 72885,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/gray_carpet_procedural__339455fa.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "carpet floor",
+  "name": "Gray Carpet",
+  "asset_base_id": "5361ffb5-bb3f-4bfa-bdfc-df05ed038268",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 1458170,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/gray_carpet__5361ffb5.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "carpet floor",
+  "name": "Carpet Flooring",
+  "asset_base_id": "a7ef3214-c1d4-4430-b149-209fec535dea",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 6634738,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/carpet_flooring__a7ef3214.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "carpet floor",
+  "name": "Carpet",
+  "asset_base_id": "c7d3ee2a-59e3-4ce3-8f79-726e4dbe79df",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 30668861,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/carpet__c7d3ee2a.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "carpet floor",
+  "name": "Floor rug carpet stroke pattren",
+  "asset_base_id": "1235d317-1e8f-4ad3-83ce-3e31deebd36e",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 4902869,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/floor_rug_carpet_stroke_pattren__1235d317.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "laminate floor",
+  "name": "Wood floor procedural",
+  "asset_base_id": "f925bea6-a07f-40a6-b8b5-3d382f57c38c",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 122874,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/wood_floor_procedural__f925bea6.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "laminate floor",
+  "name": "Laminated Wood",
+  "asset_base_id": "0eef2ff0-af3c-4f9d-85e7-2e4d0fc42bc2",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 6358473,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/laminated_wood__0eef2ff0.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "laminate floor",
+  "name": "Laminate floor",
+  "asset_base_id": "69e05274-36ea-4dc6-8d9d-00a7b5b9bdae",
+  "asset_type": "material",
+  "quality": 9.75,
+  "bytes": 15003098,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/laminate_floor__69e05274.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "laminate floor",
+  "name": "Laminated Wood Black",
+  "asset_base_id": "ecffbb9a-2e3e-49e4-a17b-7b6e26a41fbc",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 2643692,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/laminated_wood_black__ecffbb9a.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "laminate floor",
+  "name": "Laminated Wood Tiles Black",
+  "asset_base_id": "2e044a40-e027-4b0d-bdb3-99f63ac7664f",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 2751436,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/laminated_wood_tiles_black__2e044a40.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "polished concrete",
+  "name": "AR3DMat Procedural Polished Concrete",
+  "asset_base_id": "e30e5153-a282-4b03-9ea3-130977a8e1f2",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 75845,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/ar3dmat_procedural_polished_concrete__e30e5153.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "polished concrete",
+  "name": "Concrete Tiles Polished",
+  "asset_base_id": "50eb030f-5c20-4684-8ae0-58a6b59b863e",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 25827540,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/concrete_tiles_polished__50eb030f.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "polished concrete",
+  "name": "Polished Concrete",
+  "asset_base_id": "5dd2953b-9927-4910-bd9f-4e361f6f9868",
+  "asset_type": "material",
+  "quality": 8.5,
+  "bytes": 70631,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/polished_concrete__5dd2953b.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "polished concrete",
+  "name": "Concrete tiles",
+  "asset_base_id": "c3eee4be-7a92-4f23-b603-201b0cf939fc",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 71935320,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/concrete_tiles__c3eee4be.blend"
+ },
+ {
+  "cls": "mat_floor",
+  "query": "polished concrete",
+  "name": "Concrete tiles",
+  "asset_base_id": "eaf0c9a0-4ce3-4f65-8acb-3be90eee6df9",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 69550145,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_floor/concrete_tiles__eaf0c9a0.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "painted wall plaster",
+  "name": "Painted Plaster Wall",
+  "asset_base_id": "4b85e314-c520-4e40-a48a-8cbe9143ef44",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 3049719,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/painted_plaster_wall__4b85e314.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "painted wall plaster",
+  "name": "Painted Plaster Wall",
+  "asset_base_id": "f9631dfe-84bf-4ed3-ad12-ea73d1c2790e",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 2444558,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/painted_plaster_wall__f9631dfe.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "painted wall plaster",
+  "name": "Painted Plaster Wall",
+  "asset_base_id": "1886ea52-91f9-4091-8743-8e93bace40f3",
+  "asset_type": "material",
+  "quality": 9.75,
+  "bytes": 4972820,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/painted_plaster_wall__1886ea52.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "painted wall plaster",
+  "name": "Painted Plaster Wall",
+  "asset_base_id": "71285eb0-90cd-42f4-8d6a-085327ee0b03",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 3590663,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/painted_plaster_wall__71285eb0.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "painted wall plaster",
+  "name": "Painted Plaster Wall",
+  "asset_base_id": "6ebf7210-382d-4b32-a497-7997372f633c",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 2934283,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/painted_plaster_wall__6ebf7210.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "brick wall",
+  "name": "Brick wall",
+  "asset_base_id": "cc6c4b30-ba56-4430-9f5d-15aee5f0795c",
+  "asset_type": "material",
+  "quality": 9.666666666666666,
+  "bytes": 61253051,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/brick_wall__cc6c4b30.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "brick wall",
+  "name": "Brick wall",
+  "asset_base_id": "9c62ea17-efbf-4d7b-886f-4cabe14af3a2",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 73872356,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/brick_wall__9c62ea17.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "brick wall",
+  "name": "Brick Wall",
+  "asset_base_id": "fffba42d-7f97-4370-b327-fbe15a022e95",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 79904,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/brick_wall__fffba42d.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "brick wall",
+  "name": "Brick Wall",
+  "asset_base_id": "87839bef-c7ef-4926-b346-f94d553c553b",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 16964182,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/brick_wall__87839bef.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "brick wall",
+  "name": "Brick wall",
+  "asset_base_id": "04f5e9f1-f8e4-457f-944b-3ec5a829ac9a",
+  "asset_type": "material",
+  "quality": 9.666666666666666,
+  "bytes": 18896083,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/brick_wall__04f5e9f1.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "concrete wall",
+  "name": "White concrete wall",
+  "asset_base_id": "a99cedab-4b56-471e-9cb1-60a61399de6c",
+  "asset_type": "material",
+  "quality": 9.75,
+  "bytes": 29581779,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/white_concrete_wall__a99cedab.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "concrete wall",
+  "name": "Concrete Destroyed Wall",
+  "asset_base_id": "b15f82d2-e2ec-4057-9223-093b40b5ffb5",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 39887468,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/concrete_destroyed_wall__b15f82d2.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "concrete wall",
+  "name": "Concrete wall",
+  "asset_base_id": "6b81b3b9-392a-4656-b40f-2ab3b851d3d7",
+  "asset_type": "material",
+  "quality": 9.75,
+  "bytes": 55921061,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/concrete_wall__6b81b3b9.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "concrete wall",
+  "name": "Concrete Wall",
+  "asset_base_id": "a58f4a29-c653-4692-9c3d-894bd61e31bb",
+  "asset_type": "material",
+  "quality": 9.875,
+  "bytes": 52432397,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/concrete_wall__a58f4a29.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wallpaper",
+  "name": "Gold Wallpaper",
+  "asset_base_id": "14cebf04-5bd1-47f1-a47f-46ff0a7c516a",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 16002597,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/gold_wallpaper__14cebf04.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wallpaper",
+  "name": "Wallpaper",
+  "asset_base_id": "712e982d-36a6-49df-b490-04f3a42eb5a0",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 2309670,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wallpaper__712e982d.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wallpaper",
+  "name": "Wallpaper",
+  "asset_base_id": "573f3365-5f0f-47a3-914b-c7d2642116e0",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 2827124,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wallpaper__573f3365.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wallpaper",
+  "name": "Decorative yellow wallpaper",
+  "asset_base_id": "49ae54a3-7a61-4d31-bd2f-06d783ba6b51",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 42759311,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/decorative_yellow_wallpaper__49ae54a3.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wallpaper",
+  "name": "Very old vintage wallpaper",
+  "asset_base_id": "96af03e5-770a-43be-a6c5-2bdc07eec8a7",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 59794959,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/very_old_vintage_wallpaper__96af03e5.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "plaster wall white",
+  "name": "White stucco plaster",
+  "asset_base_id": "cb7b4ac7-03d2-45bd-b581-0b1c14e297ad",
+  "asset_type": "material",
+  "quality": 9.666666666666666,
+  "bytes": 59141624,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/white_stucco_plaster__cb7b4ac7.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "plaster wall white",
+  "name": "Wall designed white plaster",
+  "asset_base_id": "15c4866b-d4c6-4162-9b92-2e5084b6d5b8",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 1176410,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wall_designed_white_plaster__15c4866b.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "plaster wall white",
+  "name": "Damaged wall",
+  "asset_base_id": "f9204892-5d27-49fd-9122-9e2d121210a5",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 53544444,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/damaged_wall__f9204892.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "plaster wall white",
+  "name": "White Venetian Plaster Wall",
+  "asset_base_id": "a3243226-e10b-49bc-b581-0dc0a1178c1c",
+  "asset_type": "material",
+  "quality": 9.25,
+  "bytes": 39080761,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/white_venetian_plaster_wall__a3243226.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "plaster wall white",
+  "name": "White plaster",
+  "asset_base_id": "27242ad2-c7d0-4a98-853d-d24c65af8dc2",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 19771525,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/white_plaster__27242ad2.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "stucco wall",
+  "name": "Stucco painted wall",
+  "asset_base_id": "2066a454-1c99-46bc-b7a3-5505f292f963",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 72573684,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/stucco_painted_wall__2066a454.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "stucco wall",
+  "name": "Stucco blue wall",
+  "asset_base_id": "b228e786-058b-45c4-a2da-1f89a2fa7a42",
+  "asset_type": "material",
+  "quality": 9.666666666666666,
+  "bytes": 59800607,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/stucco_blue_wall__b228e786.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "stucco wall",
+  "name": "Stucco grey wall",
+  "asset_base_id": "7959f729-8899-4def-8e23-10ebb16f66b9",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 75282339,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/stucco_grey_wall__7959f729.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "stucco wall",
+  "name": "Yellow plaster stucco wall",
+  "asset_base_id": "6377ea0c-6bd2-43f8-bfb5-8ec9d0c682c7",
+  "asset_type": "material",
+  "quality": 9.666666666666666,
+  "bytes": 73733193,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/yellow_plaster_stucco_wall__6377ea0c.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "stucco wall",
+  "name": "Stucco painted wall",
+  "asset_base_id": "5f4e5e4d-23e7-4660-8971-4b05aa588983",
+  "asset_type": "material",
+  "quality": 9.4,
+  "bytes": 78057768,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/stucco_painted_wall__5f4e5e4d.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wood panel wall",
+  "name": "Wooden Panel",
+  "asset_base_id": "82799fba-adc5-44f1-b013-7c3fcbebc501",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 88139,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wooden_panel__82799fba.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wood panel wall",
+  "name": "Wall Panel",
+  "asset_base_id": "8bc94e08-b67a-482a-9514-55cf6f0bdaa2",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 94992,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wall_panel__8bc94e08.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wood panel wall",
+  "name": "Wooden panels",
+  "asset_base_id": "0b793baa-1dd2-4d64-ae2b-3d9a56dc192d",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 50510257,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wooden_panels__0b793baa.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wood panel wall",
+  "name": "Wooden panel",
+  "asset_base_id": "2872d694-d3be-4f09-a961-e1d47f8ed876",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 49164522,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wooden_panel__2872d694.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "wood panel wall",
+  "name": "Wooden panel",
+  "asset_base_id": "bbb0710d-4c0e-4861-8d21-c712ff142dad",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 51187353,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wooden_panel__bbb0710d.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "tiled wall",
+  "name": "Blue Tile Wall",
+  "asset_base_id": "09b0e63b-8881-42c4-99a0-78a90fa9c718",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 75009,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/blue_tile_wall__09b0e63b.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "tiled wall",
+  "name": "Wall Tile 45x95mm SoftMatte White",
+  "asset_base_id": "38062334-c45a-4fa0-905f-86f0f6f20180",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 18828267,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/wall_tile_45x95mm_softmatte_white__38062334.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "tiled wall",
+  "name": "Floral Wall Tile",
+  "asset_base_id": "0eb83a32-4e03-47db-bc94-5838ef5f86a9",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 5881478,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/floral_wall_tile__0eb83a32.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "tiled wall",
+  "name": "Trapezoid Wall Tile Charcoal Black",
+  "asset_base_id": "17a314ef-fedd-40a7-8dae-fd71acc72a98",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 22464304,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/trapezoid_wall_tile_charcoal_black__17a314ef.blend"
+ },
+ {
+  "cls": "mat_wall",
+  "query": "tiled wall",
+  "name": "Trapezoid Wall Tile Olive Green",
+  "asset_base_id": "076866cf-0eff-4631-a22f-01977a064e27",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 23937166,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_wall/trapezoid_wall_tile_olive_green__076866cf.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "grass ground",
+  "name": "Stylized Grass",
+  "asset_base_id": "94a5b72a-6401-44de-8580-29b636d42595",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 4366990,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/stylized_grass__94a5b72a.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "grass ground",
+  "name": "Stylized Grass And Dirt",
+  "asset_base_id": "4ec932e0-3255-4c00-80d5-12e572fb20e3",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 16347225,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/stylized_grass_and_dirt__4ec932e0.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "grass ground",
+  "name": "Dirt Ground",
+  "asset_base_id": "cc1df0b9-e0b9-4d80-99d2-208a94f6c6dd",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 25598913,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt_ground__cc1df0b9.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "grass ground",
+  "name": "Dirt Ground",
+  "asset_base_id": "f036bbfb-abbc-4af3-879d-2a0cc7380074",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 30964322,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt_ground__f036bbfb.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "grass ground",
+  "name": "Grass Ground",
+  "asset_base_id": "d31de4c9-c5de-483f-8744-e8aa69740fc4",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 27794745,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/grass_ground__d31de4c9.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dirt ground",
+  "name": "Ground Dirt Stone",
+  "asset_base_id": "8b302c98-1fcd-4c0f-8ffd-90afe7244ec6",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 21106701,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/ground_dirt_stone__8b302c98.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dirt ground",
+  "name": "Stylized Dirt Ground",
+  "asset_base_id": "0f81ad6d-573b-4270-99b3-0fa694a729c6",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 22826740,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/stylized_dirt_ground__0f81ad6d.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dirt ground",
+  "name": "Dirt Ground",
+  "asset_base_id": "cc1df0b9-e0b9-4d80-99d2-208a94f6c6dd",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 25598913,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt_ground__cc1df0b9.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dirt ground",
+  "name": "Stylized Dirt Ground",
+  "asset_base_id": "91fcf253-194b-4bce-845f-3b1c844e1831",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 19270023,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/stylized_dirt_ground__91fcf253.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dirt ground",
+  "name": "Dirt Ground",
+  "asset_base_id": "d067aa0f-f061-4bed-8f04-73cc14dabcb6",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 24494578,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt_ground__d067aa0f.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "gravel ground",
+  "name": "Ground Stones Gravel",
+  "asset_base_id": "bd15aeb0-2a55-429a-a75d-51b7efb24cd3",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 4904054,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/ground_stones_gravel__bd15aeb0.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "gravel ground",
+  "name": "Small Gravel Ground",
+  "asset_base_id": "4ccb831c-40a4-4d0e-bf7b-65c60c7c6094",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 13929671,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/small_gravel_ground__4ccb831c.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "gravel ground",
+  "name": "Gravel Ground Rough",
+  "asset_base_id": "d361adc1-e623-45b2-8f8f-64118c160428",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 35488063,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/gravel_ground_rough__d361adc1.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "gravel ground",
+  "name": "Fine Gravel Ground",
+  "asset_base_id": "1cdea031-51e9-408c-a892-1e872059c230",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 61580448,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/fine_gravel_ground__1cdea031.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "gravel ground",
+  "name": "Gravel Ground Slate",
+  "asset_base_id": "0f6cf3e3-16b7-44df-8189-33b5454a47ef",
+  "asset_type": "material",
+  "quality": 8.0,
+  "bytes": 36326022,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/gravel_ground_slate__0f6cf3e3.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "asphalt road",
+  "name": "Asphalt Procedural",
+  "asset_base_id": "0f2ec127-987c-49ab-9478-7f777bdde2d3",
+  "asset_type": "material",
+  "quality": 9.625,
+  "bytes": 95378,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/asphalt_procedural__0f2ec127.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "asphalt road",
+  "name": "Asphalt Road",
+  "asset_base_id": "7a11fbf6-29aa-45b9-9fc5-cd5dc01cec31",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 69928567,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/asphalt_road__7a11fbf6.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "asphalt road",
+  "name": "Cracked asphalt road",
+  "asset_base_id": "c6874d16-a358-4961-b4ca-43bf078f0c01",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 41050406,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/cracked_asphalt_road__c6874d16.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "asphalt road",
+  "name": "Asphalt road",
+  "asset_base_id": "d8dd0a65-457c-41a7-8adb-a74d1e97c0af",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 43285595,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/asphalt_road__d8dd0a65.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "asphalt road",
+  "name": "Asphalt Tarmac Road",
+  "asset_base_id": "9f919126-1600-41f2-a034-476b51a2fa6d",
+  "asset_type": "material",
+  "quality": 8.5,
+  "bytes": 17303487,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/asphalt_tarmac_road__9f919126.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "sand ground",
+  "name": "Stylized Stone Tiles with Sand",
+  "asset_base_id": "7a341731-40bd-4d56-9890-9617f0b877c3",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 22654284,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/stylized_stone_tiles_with_sand__7a341731.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "sand ground",
+  "name": "Rough Sand",
+  "asset_base_id": "e801ff7d-afb8-4b7f-b196-e7ee0b05b1a9",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 76183,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/rough_sand__e801ff7d.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "sand ground",
+  "name": "Stylized Sand",
+  "asset_base_id": "00b8befd-c3db-438c-abff-16928cbb30c6",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 15588438,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/stylized_sand__00b8befd.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "sand ground",
+  "name": "Dry Mud Ground",
+  "asset_base_id": "a2c6065c-c352-46ae-83d4-73f077cdd719",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 17864487,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dry_mud_ground__a2c6065c.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "sand ground",
+  "name": "Sand",
+  "asset_base_id": "78adb019-a560-4601-a015-15f5dbb801b9",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 70414838,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/sand__78adb019.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "forest floor",
+  "name": "Parquet Wood",
+  "asset_base_id": "3d5ea59c-462c-4255-b66d-d82c0af2c365",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 83338,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/parquet_wood__3d5ea59c.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "forest floor",
+  "name": "Wood Floor",
+  "asset_base_id": "477f9236-119f-4bac-9628-50f2250d1c2a",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 77933,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/wood_floor__477f9236.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "forest floor",
+  "name": "Procedural Wood Floor",
+  "asset_base_id": "26df7ae0-d53f-4e03-9b5e-2c416655028d",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 161949,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/procedural_wood_floor__26df7ae0.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "forest floor",
+  "name": "Wood Floor Dark Walnut",
+  "asset_base_id": "9194580e-df5c-4333-9e7d-d0517fb18eee",
+  "asset_type": "material",
+  "quality": 9.666666666666666,
+  "bytes": 26382171,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/wood_floor_dark_walnut__9194580e.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "forest floor",
+  "name": "Wood Floor Brown Maple",
+  "asset_base_id": "1b770475-c2b4-4191-b0d4-ee6c8531c709",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 25547773,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/wood_floor_brown_maple__1b770475.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dry earth",
+  "name": "Dirt",
+  "asset_base_id": "0908942f-5316-4ce6-8c4c-8193fae00b54",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 35188924,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt__0908942f.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dry earth",
+  "name": "Muddy Cracked Earth",
+  "asset_base_id": "7522e79f-779a-4bd8-b565-7deea94de772",
+  "asset_type": "material",
+  "quality": 9.5,
+  "bytes": 8446592,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/muddy_cracked_earth__7522e79f.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dry earth",
+  "name": "Dirt",
+  "asset_base_id": "93c62c12-4740-40f0-a3ac-d6e76b31aab9",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 45769700,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt__93c62c12.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dry earth",
+  "name": "Dirt",
+  "asset_base_id": "33b9d2e9-b6e9-4db6-aec7-ec853784388c",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 48237288,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dirt__33b9d2e9.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "dry earth",
+  "name": "Dry Forest Earth",
+  "asset_base_id": "5ee5ad48-6675-4fa7-bd18-58fdbd17db0a",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 82469084,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/dry_forest_earth__5ee5ad48.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "paving stones",
+  "name": "Paving stone",
+  "asset_base_id": "265bbdb3-b7bf-4067-b354-584d9bdf0271",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 23030904,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/paving_stone__265bbdb3.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "paving stones",
+  "name": "Paving Stones",
+  "asset_base_id": "01bc775d-22c3-4824-9e86-5c5071d2d66c",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 8393426,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/paving_stones__01bc775d.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "paving stones",
+  "name": "Paving stones",
+  "asset_base_id": "16febfb1-6a8a-4d71-b444-c92654659c4c",
+  "asset_type": "material",
+  "quality": 10.0,
+  "bytes": 63502229,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/paving_stones__16febfb1.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "paving stones",
+  "name": "Paving Stones",
+  "asset_base_id": "07488d31-e538-492b-b555-623f8ba9f8d6",
+  "asset_type": "material",
+  "quality": 8.5,
+  "bytes": 3643368,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/paving_stones__07488d31.blend"
+ },
+ {
+  "cls": "mat_ground",
+  "query": "paving stones",
+  "name": "Paving Stone",
+  "asset_base_id": "f29f1aa8-0420-4c48-ad58-3e018fc690e9",
+  "asset_type": "material",
+  "quality": 9.0,
+  "bytes": 40648819,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/mat_ground/paving_stone__f29f1aa8.blend"
+ },
+ {
+  "cls": "interior",
+  "query": "kitchen interior",
+  "name": "Modern Living and Kitchen Interior",
+  "asset_base_id": "f6521878-f84f-4939-9048-580e69e9bc77",
+  "asset_type": "scene",
+  "quality": 9.0,
+  "bytes": 67403430,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interior/modern_living_and_kitchen_interior__f6521878.blend"
+ },
+ {
+  "cls": "interior",
+  "query": "empty room interior",
+  "name": "Modern design room with sunlight",
+  "asset_base_id": "86d96500-fce9-4cb5-a73d-c15060a332c4",
+  "asset_type": "scene",
+  "quality": 9.5,
+  "bytes": 60378288,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interior/modern_design_room_with_sunlight__86d96500.blend"
+ },
+ {
+  "cls": "interior",
+  "query": "warehouse interior",
+  "name": "Car Studio",
+  "asset_base_id": "66893f80-9df6-487f-ac7c-4ea5a1ebac67",
+  "asset_type": "scene",
+  "quality": 9.571428571428571,
+  "bytes": 31124559,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interior/car_studio__66893f80.blend"
+ }
+]

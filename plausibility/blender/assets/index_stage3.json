@@ -1,0 +1,475 @@
+[
+ {
+  "cls": "hdri",
+  "name": "kloofendal_48d_partly_cloudy_puresky",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/kloofendal_48d_partly_cloudy_puresky_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "midday",
+   "partly cloudy",
+   "high contrast",
+   "natural light",
+   "pure skies"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "moonless_golf",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/moonless_golf_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "night",
+   "clear",
+   "medium contrast",
+   "natural light",
+   "artificial light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "brown_photostudio_02",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/brown_photostudio_02_2k.hdr",
+  "categories": [
+   "urban",
+   "studio",
+   "indoor",
+   "artificial light",
+   "natural light",
+   "medium contrast"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "lilienstein",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/lilienstein_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "sunrise-sunset",
+   "partly cloudy",
+   "medium contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "studio_small_09",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/studio_small_09_2k.hdr",
+  "categories": [
+   "medium contrast",
+   "indoor",
+   "urban",
+   "artificial light",
+   "studio"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "dikhololo_night",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/dikhololo_night_2k.hdr",
+  "categories": [
+   "outdoor",
+   "nature",
+   "night",
+   "clear",
+   "low contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "satara_night",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/satara_night_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "clear",
+   "night",
+   "high contrast",
+   "artificial light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "the_sky_is_on_fire",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/the_sky_is_on_fire_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "urban",
+   "sunrise-sunset",
+   "partly cloudy",
+   "medium contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "studio_small_08",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/studio_small_08_2k.hdr",
+  "categories": [
+   "low contrast",
+   "indoor",
+   "urban",
+   "artificial light",
+   "studio"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "kloppenheim_02",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/kloppenheim_02_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "night",
+   "clear",
+   "high contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "studio_small_03",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/studio_small_03_2k.hdr",
+  "categories": [
+   "indoor",
+   "urban",
+   "studio",
+   "high contrast",
+   "artificial light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "spruit_sunrise",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/spruit_sunrise_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "sunrise-sunset",
+   "clear",
+   "high contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "satara_night_no_lamps",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/satara_night_no_lamps_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "clear",
+   "night",
+   "low contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "canary_wharf",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/canary_wharf_2k.hdr",
+  "categories": [
+   "outdoor",
+   "urban",
+   "morning-afternoon",
+   "partly cloudy",
+   "low contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "kloppenheim_06_puresky",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/kloppenheim_06_puresky_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "sunrise-sunset",
+   "partly cloudy",
+   "low contrast",
+   "natural light",
+   "pure skies"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "wide_street_01",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/wide_street_01_2k.hdr",
+  "categories": [
+   "outdoor",
+   "urban",
+   "midday",
+   "clear",
+   "high contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "meadow_2",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/meadow_2_2k.hdr",
+  "categories": [
+   "outdoor",
+   "natural light",
+   "nature",
+   "partly cloudy",
+   "clear",
+   "high contrast",
+   "morning-afternoon"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "shanghai_bund",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/shanghai_bund_2k.hdr",
+  "categories": [
+   "outdoor",
+   "urban",
+   "night",
+   "partly cloudy",
+   "high contrast",
+   "artificial light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "kiara_1_dawn",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/kiara_1_dawn_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "sunrise-sunset",
+   "partly cloudy",
+   "medium contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "je_gray_02",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/je_gray_02_2k.hdr",
+  "categories": [
+   "outdoor",
+   "nature",
+   "morning-afternoon",
+   "natural light",
+   "high contrast"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "belfast_sunset_puresky",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/belfast_sunset_puresky_2k.hdr",
+  "categories": [
+   "natural light",
+   "outdoor",
+   "nature",
+   "low contrast",
+   "partly cloudy",
+   "sunrise-sunset",
+   "skies",
+   "pure skies"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "venice_sunset",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/venice_sunset_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "urban",
+   "sunrise-sunset",
+   "clear",
+   "medium contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "noon_grass",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/noon_grass_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "midday",
+   "clear",
+   "high contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "autumn_field_puresky",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/autumn_field_puresky_2k.hdr",
+  "categories": [
+   "outdoor",
+   "natural light",
+   "nature",
+   "skies",
+   "high contrast",
+   "clear",
+   "morning-afternoon",
+   "pure skies"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "photo_studio_01",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/photo_studio_01_2k.hdr",
+  "categories": [
+   "indoor",
+   "studio",
+   "urban",
+   "medium contrast",
+   "artificial light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "kloppenheim_06",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/kloppenheim_06_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "sunrise-sunset",
+   "partly cloudy",
+   "low contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "rooitou_park",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/rooitou_park_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "nature",
+   "sunrise-sunset",
+   "clear",
+   "high contrast",
+   "natural light"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "rural_asphalt_road",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/rural_asphalt_road_2k.hdr",
+  "categories": [
+   "outdoor",
+   "natural light",
+   "nature",
+   "skies",
+   "partly cloudy",
+   "high contrast",
+   "midday"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "golden_gate_hills",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/golden_gate_hills_2k.hdr",
+  "categories": [
+   "outdoor",
+   "natural light",
+   "nature",
+   "skies",
+   "partly cloudy",
+   "high contrast",
+   "midday",
+   "morning-afternoon"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "hdri",
+  "name": "overcast_soil_puresky",
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/hdri/overcast_soil_puresky_2k.hdr",
+  "categories": [
+   "outdoor",
+   "skies",
+   "natural light",
+   "nature",
+   "low contrast",
+   "overcast",
+   "morning-afternoon",
+   "pure skies"
+  ],
+  "license": "CC0"
+ },
+ {
+  "cls": "interior",
+  "query": "empty room",
+  "name": "Modern design room with sunlight",
+  "asset_base_id": "86d96500-fce9-4cb5-a73d-c15060a332c4",
+  "asset_type": "scene",
+  "quality": 9.5,
+  "bytes": 60378288,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interior/modern_design_room_with_sunlight__86d96500.blend"
+ },
+ {
+  "cls": "interior",
+  "query": "loft interior",
+  "name": "Industrial Loft",
+  "asset_base_id": "bcf8e796-e352-4c57-a580-982a8098c103",
+  "asset_type": "scene",
+  "quality": 9.0,
+  "bytes": 13325099,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interior/industrial_loft__bcf8e796.blend"
+ },
+ {
+  "cls": "interior",
+  "query": "classroom interior",
+  "name": "Classroom",
+  "asset_base_id": "5d9f28a3-89d6-4ba1-9ec7-072f055e7eda",
+  "asset_type": "scene",
+  "quality": 9.0,
+  "bytes": 45320425,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interior/classroom__5d9f28a3.blend"
+ }
+]

@@ -1,0 +1,78 @@
+# GPU-enabled Kubric image.
+# Uses Blender's own install_deps.sh to handle all library dependencies,
+# then compiles bpy with CUDA support.
+#
+# Build:
+#   podman build -t kubric-gpu -f Dockerfile.gpu .
+
+FROM docker.io/nvidia/cuda:11.8.0-devel-ubuntu22.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV BLENDER_TAG=v3.2.2
+
+# Base tools
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential cmake git ninja-build wget curl \
+        python3 python3-pip python3.10-dev \
+        libx11-dev libxxf86vm-dev libxcursor-dev libxi-dev \
+        libxrandr-dev libxinerama-dev libgl-dev libglu1-mesa-dev \
+        sudo && \
+    rm -rf /var/lib/apt/lists/*
+
+WORKDIR /build
+
+# Clone Blender source
+RUN git clone --depth 1 --branch ${BLENDER_TAG} \
+        https://projects.blender.org/blender/blender.git blender
+
+# Run Blender's dependency installer — ignore exit code since USD fails
+# but OIIO, OCIO, OSL, OpenEXR etc. all succeed before it
+RUN yes | bash blender/build_files/build_environment/install_deps.sh \
+        --no-confirm \
+        --with-all \
+        2>&1 || true
+
+# Install Embree from pre-built GitHub release (install_deps.sh exits before reaching it)
+RUN wget -q https://github.com/embree/embree/releases/download/v3.13.5/embree-3.13.5.x86_64.linux.tar.gz && \
+    tar -xzf embree-3.13.5.x86_64.linux.tar.gz && \
+    cp -r embree-3.13.5.x86_64.linux/lib/*     /opt/lib/embree/lib/ 2>/dev/null || \
+    mkdir -p /opt/lib/embree && \
+    tar -xzf embree-3.13.5.x86_64.linux.tar.gz && \
+    cp -r embree-3.13.5.x86_64.linux/lib     /opt/lib/embree/lib && \
+    cp -r embree-3.13.5.x86_64.linux/include /opt/lib/embree/include && \
+    rm -rf embree-3.13.5.x86_64.linux embree-3.13.5.x86_64.linux.tar.gz
+
+# Build bpy Python module with CUDA
+RUN mkdir blender-build && cd blender-build && \
+    cmake ../blender \
+        -C ../blender/build_files/cmake/config/bpy_module.cmake \
+        -DWITH_CYCLES_CUDA_BINARIES=ON \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DWITH_INSTALL_PORTABLE=OFF \
+        -DPYTHON_VERSION=3.10 \
+        -DWITH_USD=OFF \
+        -DWITH_CYCLES_OSL=OFF \
+        -DWITH_LLVM=OFF \
+        -DEMBREE_ROOT_DIR=/opt/lib/embree && \
+    make -j$(nproc) && \
+    make install && \
+    # Find where bpy was installed and ensure it's on the Python path
+    BPY=$(find /usr /opt /build -name "bpy*.so" 2>/dev/null | head -1) && \
+    echo "bpy found at: $BPY" && \
+    SITE=$(python3 -c "import site; print(site.getsitepackages()[0])") && \
+    cp "$BPY" "$SITE/" && \
+    BPY_DIR=$(dirname "$BPY") && \
+    if [ -d "$BPY_DIR/bpy" ]; then cp -r "$BPY_DIR/bpy" "$SITE/"; fi && \
+    echo "bpy installed to: $SITE"
+
+# Install Kubric and Python dependencies
+RUN pip3 install --no-cache-dir \
+        kubric \
+        imageio \
+        imageio-ffmpeg \
+        Pillow \
+        numpy \
+        pybullet
+
+ENV KUBRIC_USE_GPU=1
+ENV LD_LIBRARY_PATH=/opt/lib/embree/lib:/opt/lib/oiio/lib:/opt/lib/ocio/lib:/opt/lib/openexr/lib:/opt/lib/tbb/lib:/opt/lib/osd/lib:$LD_LIBRARY_PATH

@@ -1,0 +1,8822 @@
+[
+ {
+  "cls": "dressing",
+  "query": "wooden chair",
+  "name": "Scan Wooden Chair",
+  "asset_base_id": "da413138-ee04-4622-bb84-0fe1a767cd38",
+  "asset_type": "model",
+  "category": "regular-chair",
+  "tags": [
+   "Wooden",
+   "Chair",
+   "scan"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 19927104,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/scan_wooden_chair__da413138.blend",
+  "dims": [
+   0.45407,
+   0.44429,
+   0.64766
+  ],
+  "max_dim": 0.64766,
+  "tris": 59992,
+  "n_mesh": 1,
+  "collections": [
+   "Scan Wooden Chair"
+  ],
+  "object_names": [
+   "gao"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wooden chair",
+  "name": "Worned wooden chair",
+  "asset_base_id": "b29d83f7-57e9-493c-bc5d-01355074a61b",
+  "asset_type": "model",
+  "category": "regular-chair",
+  "tags": [
+   "chair",
+   "dining",
+   "soborg",
+   "wood",
+   "scandinavian",
+   "minimalist",
+   "kitchen"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 61822234,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/worned_wooden_chair__b29d83f7.blend",
+  "dims": [
+   0.53028,
+   0.49231,
+   0.80002
+  ],
+  "max_dim": 0.80002,
+  "tris": 7232,
+  "n_mesh": 1,
+  "collections": [
+   "Worned wooden chair"
+  ],
+  "object_names": [
+   "Soborg_3050.002"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wooden chair",
+  "name": "Wooden table and chair",
+  "asset_base_id": "d6f9e897-2206-4f0f-a024-be86f2118a38",
+  "asset_type": "model",
+  "category": "decoration",
+  "tags": [
+   "table",
+   "chair",
+   "wooden",
+   "lowpoly"
+  ],
+  "license": "royalty_free",
+  "quality": 9.8,
+  "bytes": 2537626,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wooden_table_and_chair__d6f9e897.blend",
+  "dims": [
+   2.11512,
+   1.04039,
+   0.55122
+  ],
+  "max_dim": 2.11512,
+  "tris": 284,
+  "n_mesh": 2,
+  "collections": [
+   "Wooden table and chair"
+  ],
+  "object_names": [
+   "Cube.002",
+   "Cylinder"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "office chair",
+  "name": "Ergonomic office chair",
+  "asset_base_id": "cc42c40c-da3d-4627-b479-7eb14ff2b5c9",
+  "asset_type": "model",
+  "category": "office-chair",
+  "tags": [
+   "chair",
+   "office",
+   "mesh",
+   "black",
+   "ergonomic",
+   "adjustable",
+   "wheels",
+   "swivel",
+   "furniture",
+   "pbr"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 9900947,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/ergonomic_office_chair__cc42c40c.blend",
+  "dims": [
+   0.69761,
+   3.11832,
+   1.04057
+  ],
+  "max_dim": 3.11832,
+  "tris": 26552,
+  "n_mesh": 3,
+  "collections": [
+   "Ergonomic office chair"
+  ],
+  "object_names": [
+   "Object018.001",
+   "Object018.003",
+   "Object018.004"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "office chair",
+  "name": "Office Chair",
+  "asset_base_id": "1e29cd60-661b-4943-ab3f-8f899c4a0787",
+  "asset_type": "model",
+  "category": "chair",
+  "tags": [
+   "officechair",
+   "ergonomicchair",
+   "furniture",
+   "chair",
+   "workspace",
+   "interior",
+   "pbr",
+   "lowpoly",
+   "office",
+   "3dmodel"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 16463789,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/office_chair__1e29cd60.blend",
+  "dims": [
+   0.696,
+   0.696,
+   1.06
+  ],
+  "max_dim": 1.06,
+  "tris": 111286,
+  "n_mesh": 1,
+  "collections": [
+   "Office Chair"
+  ],
+  "object_names": [
+   "Office Chair.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "office chair",
+  "name": "Office chair brown leather",
+  "asset_base_id": "7df4d725-12f2-4d47-b672-c6cf94aa3dd2",
+  "asset_type": "model",
+  "category": "office-chair",
+  "tags": [
+   "chair",
+   "office",
+   "interior",
+   "business",
+   "seat",
+   "typical",
+   "workplace",
+   "ergonomic",
+   "workspace",
+   "meeting"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 33532026,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/office_chair_brown_leather__7df4d725.blend",
+  "dims": [
+   0.56016,
+   0.56685,
+   0.9006
+  ],
+  "max_dim": 0.9006,
+  "tris": 15402,
+  "n_mesh": 1,
+  "collections": [
+   "Office chair brown leather"
+  ],
+  "object_names": [
+   "Office chair.002"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "office chair",
+  "name": "Harland Office Chair",
+  "asset_base_id": "96ef9688-57ca-47e6-88be-3bd5a2cafc99",
+  "asset_type": "model",
+  "category": "office-chair",
+  "tags": [
+   "office",
+   "furniture",
+   "interior",
+   "modern",
+   "leather",
+   "chair"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 58376003,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/harland_office_chair__96ef9688.blend",
+  "dims": [
+   0.85489,
+   0.88289,
+   1.34315
+  ],
+  "max_dim": 1.34315,
+  "tris": 40988,
+  "n_mesh": 1,
+  "collections": [
+   "Harland Office Chair"
+  ],
+  "object_names": [
+   "Office Chair"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "office chair",
+  "name": "Office chair black leather",
+  "asset_base_id": "5bc6c900-0aec-426f-810e-fa4a8381d5db",
+  "asset_type": "model",
+  "category": "office-chair",
+  "tags": [
+   "chair",
+   "office",
+   "interior",
+   "business",
+   "seat",
+   "typical",
+   "workplace",
+   "ergonomic",
+   "workspace",
+   "meeting"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 33241807,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/office_chair_black_leather__5bc6c900.blend",
+  "dims": [
+   0.56016,
+   0.56685,
+   0.9006
+  ],
+  "max_dim": 0.9006,
+  "tris": 15402,
+  "n_mesh": 1,
+  "collections": [
+   "Office chair black leather"
+  ],
+  "object_names": [
+   "Office chair"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "dining table",
+  "name": "Cancun Dining Table",
+  "asset_base_id": "8a877bf3-eba0-4643-9d01-69e89960aadb",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "diningtable",
+   "table",
+   "teaktable",
+   "teakwood",
+   "woodentable"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1603866,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/cancun_dining_table__8a877bf3.blend",
+  "dims": [
+   2.4,
+   1.0,
+   0.77474
+  ],
+  "max_dim": 2.4,
+  "tris": 2204,
+  "n_mesh": 4,
+  "collections": [
+   "Cancun Dining Table"
+  ],
+  "object_names": [
+   "caps",
+   "legs",
+   "supported bars",
+   "table top.002"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "dining table",
+  "name": "Oak dining table",
+  "asset_base_id": "8bb43753-8663-4cbe-a2e5-08960acacced",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "Oak",
+   "modern",
+   "diningtable",
+   "table",
+   "metal",
+   "wood"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 7357149,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/oak_dining_table__8bb43753.blend",
+  "dims": [
+   1.99676,
+   1.00015,
+   0.76002
+  ],
+  "max_dim": 1.99676,
+  "tris": 3862,
+  "n_mesh": 2,
+  "collections": [
+   "Oak dining table"
+  ],
+  "object_names": [
+   "Cube.006",
+   "Cylinder.005"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "coffee table",
+  "name": "Industrial Coffee Table",
+  "asset_base_id": "1a2474e6-2fce-480a-be98-0b12c6b696ab",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "metal",
+   "steel",
+   "rustic",
+   "workshop",
+   "metal_frame",
+   "garage",
+   "urban_loft",
+   "worn",
+   "wood",
+   "industrial"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 37843294,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/industrial_coffee_table__1a2474e6.blend",
+  "dims": [
+   0.77826,
+   0.75793,
+   0.63842
+  ],
+  "max_dim": 0.77826,
+  "tris": 41300,
+  "n_mesh": 1,
+  "collections": [
+   "Industrial Coffee Table"
+  ],
+  "object_names": [
+   "industrial_coffee_table"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "coffee table",
+  "name": "Coffee Table",
+  "asset_base_id": "8aad39e6-317c-48f9-b209-b1db958e7a7a",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "Table",
+   "Coffee",
+   "LivingRoom"
+  ],
+  "license": "royalty_free",
+  "quality": 9.666666666666666,
+  "bytes": 6368562,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/coffee_table__8aad39e6.blend",
+  "dims": [
+   0.9067,
+   0.38762,
+   0.39734
+  ],
+  "max_dim": 0.9067,
+  "tris": 21766,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee Table"
+  ],
+  "object_names": [
+   "CoffeeTable"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "coffee table",
+  "name": "Coffee Table",
+  "asset_base_id": "ddf36025-f012-43f8-88af-33c706c4db23",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "wood",
+   "coffee",
+   "table",
+   "drawers",
+   "storage",
+   "modern",
+   "elegant",
+   "walnut",
+   "minimal",
+   "livingroom"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 70277675,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/coffee_table__ddf36025.blend",
+  "dims": [
+   0.6,
+   1.0,
+   0.32
+  ],
+  "max_dim": 1.0,
+  "tris": 2442,
+  "n_mesh": 2,
+  "collections": [
+   "Coffee Table"
+  ],
+  "object_names": [
+   "Glass",
+   "Table"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "coffee table",
+  "name": "Round coffee table",
+  "asset_base_id": "1f6f80eb-be25-4dd7-a428-a86fa1ee0d4a",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "Table",
+   "Coffee_Table",
+   "round_Table",
+   "table"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 10689235,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/round_coffee_table__1f6f80eb.blend",
+  "dims": [
+   0.83579,
+   0.83549,
+   0.74416
+  ],
+  "max_dim": 0.83579,
+  "tris": 98442,
+  "n_mesh": 5,
+  "collections": [
+   "Round coffee table"
+  ],
+  "object_names": [
+   "books",
+   "table-base",
+   "table_lags",
+   "table_wood ",
+   "vase"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "coffee table",
+  "name": "Coffee Table",
+  "asset_base_id": "d5b1aa84-f649-4f1b-88c3-d4f6c0e0d342",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "japanese",
+   "stylish",
+   "woodwork",
+   "kumiko",
+   "wood",
+   "furniture",
+   "table",
+   "coffee",
+   "modern",
+   "cultural"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 12253943,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/coffee_table__d5b1aa84.blend",
+  "dims": [
+   1.1726,
+   1.1726,
+   0.38959
+  ],
+  "max_dim": 1.1726,
+  "tris": 109290,
+  "n_mesh": 3,
+  "collections": [
+   "Coffee Table"
+  ],
+  "object_names": [
+   "bottom",
+   "Coffee Table",
+   "pattern6"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "coffee table",
+  "name": "Wood Organizer Coffee Tables",
+  "asset_base_id": "10332164-9206-4cea-b248-f6cbe63f6905",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "Table",
+   "funiture",
+   "house",
+   "modern"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 56958566,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wood_organizer_coffee_tables__10332164.blend",
+  "dims": [
+   1.19854,
+   0.79686,
+   0.91534
+  ],
+  "max_dim": 1.19854,
+  "tris": 70656,
+  "n_mesh": 2,
+  "collections": [
+   "Wood Organizer Coffee Tables"
+  ],
+  "object_names": [
+   "_VRAY012",
+   "obj_0x80"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "sofa",
+  "name": "Daphne Lounge Sofa",
+  "asset_base_id": "eeae3590-b1f7-41de-a2f1-e7de60437f9e",
+  "asset_type": "model",
+  "category": "outdoor-furniture",
+  "tags": [
+   "lounge",
+   "lounging",
+   "outdoor",
+   "indoor",
+   "furniture",
+   "sofa",
+   "chair",
+   "bench",
+   "loungebench"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 14413456,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/daphne_lounge_sofa__eeae3590.blend",
+  "dims": [
+   2.04522,
+   1.18979,
+   0.75724
+  ],
+  "max_dim": 2.04522,
+  "tris": 215438,
+  "n_mesh": 3,
+  "collections": [
+   "Daphne Lounge Sofa"
+  ],
+  "object_names": [
+   "Caps",
+   "Fabric part",
+   "Wood part"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "sofa",
+  "name": "The Sofa Polly",
+  "asset_base_id": "bbdbdf59-333a-4bda-985d-2101de5c0aa5",
+  "asset_type": "model",
+  "category": "sofa",
+  "tags": [
+   "livingroom",
+   "sofa",
+   "furniture",
+   "modern",
+   "polly",
+   "Polly",
+   "kubecka"
+  ],
+  "license": "royalty_free",
+  "quality": 9.75,
+  "bytes": 8329573,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/the_sofa_polly__bbdbdf59.blend",
+  "dims": [
+   2.30764,
+   1.00975,
+   0.72187
+  ],
+  "max_dim": 2.30764,
+  "tris": 17586,
+  "n_mesh": 1,
+  "collections": [
+   "The Sofa Polly"
+  ],
+  "object_names": [
+   "The Sofa Polly"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bookshelf",
+  "name": "Zigzag Bookshelf",
+  "asset_base_id": "732a7e8a-d1f0-4d52-b7a5-c48d29ff940c",
+  "asset_type": "model",
+  "category": "bookcase",
+  "tags": [
+   "Zigzag Bookshelf",
+   "Bookshelf",
+   "divider",
+   "modern",
+   "cabinet"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 14877454,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/zigzag_bookshelf__732a7e8a.blend",
+  "dims": [
+   0.61,
+   0.2716,
+   1.78536
+  ],
+  "max_dim": 1.78536,
+  "tris": 7198,
+  "n_mesh": 5,
+  "collections": [
+   "Zigzag Bookshelf"
+  ],
+  "object_names": [
+   "Cube.001",
+   "Cube.002",
+   "Cube.004",
+   "Cylinder",
+   "Cylinder.009"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bookshelf",
+  "name": "Wooden bookshelf",
+  "asset_base_id": "c07e0551-e910-45e7-bceb-e2f908c66700",
+  "asset_type": "model",
+  "category": "bookcase",
+  "tags": [
+   "rattan",
+   "wood",
+   "bookshelf"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 53355403,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wooden_bookshelf__c07e0551.blend",
+  "dims": [
+   1.42972,
+   0.57566,
+   1.91035
+  ],
+  "max_dim": 1.91035,
+  "tris": 7012,
+  "n_mesh": 4,
+  "collections": [
+   "Wooden bookshelf"
+  ],
+  "object_names": [
+   "Circle",
+   "Circle.001",
+   "Circle.002",
+   "Circle.003"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bookshelf",
+  "name": "Classic wooden bookshelf",
+  "asset_base_id": "193a08d8-7b41-4459-96a9-b2429c150451",
+  "asset_type": "model",
+  "category": "interior",
+  "tags": [
+   "bookshelf",
+   "wood",
+   "brass",
+   "ladder",
+   "library",
+   "furniture",
+   "interior",
+   "classic",
+   "shelves",
+   "storage"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 11945264,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/classic_wooden_bookshelf__193a08d8.blend",
+  "dims": [
+   3.04996,
+   0.96086,
+   2.38771
+  ],
+  "max_dim": 3.04996,
+  "tris": 225652,
+  "n_mesh": 5,
+  "collections": [
+   "Classic wooden bookshelf"
+  ],
+  "object_names": [
+   "Cube.004",
+   "Cube.006",
+   "Cube.010",
+   "Cylinder",
+   "Ladder"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bookshelf",
+  "name": "Ikea Billy Library 40x106cm",
+  "asset_base_id": "57b492de-9db4-497d-9fbc-d29908321945",
+  "asset_type": "model",
+  "category": "office-storage",
+  "tags": [
+   "book",
+   "shelf",
+   "bookcase",
+   "bookshelf"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 59084036,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/ikea_billy_library_40x106cm__57b492de.blend",
+  "dims": [
+   0.4,
+   0.28021,
+   1.06021
+  ],
+  "max_dim": 1.06021,
+  "tris": 152,
+  "n_mesh": 1,
+  "collections": [
+   "Ikea Billy Library 40x106cm"
+  ],
+  "object_names": [
+   "Ikea Billy Library 40x106cm"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bookshelf",
+  "name": "Ikea Billy Bookshelf 80x202cm",
+  "asset_base_id": "b738e944-c964-46f8-8c84-09afe95c4ea1",
+  "asset_type": "model",
+  "category": "office-storage",
+  "tags": [
+   "book",
+   "shelf",
+   "bookcase",
+   "bookshelf"
+  ],
+  "license": "royalty_free",
+  "quality": 9.25,
+  "bytes": 59120344,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/ikea_billy_bookshelf_80x202cm__b738e944.blend",
+  "dims": [
+   0.8,
+   0.28021,
+   2.02021
+  ],
+  "max_dim": 2.02021,
+  "tris": 196,
+  "n_mesh": 1,
+  "collections": [
+   "Ikea Billy Bookshelf 80x202cm"
+  ],
+  "object_names": [
+   "Ikea Billy Bookshelf 80x202cm"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bookshelf",
+  "name": "Ikea Billy Bookshelf 40x237cm",
+  "asset_base_id": "44694394-2916-44fb-8c7c-46e83735ba8d",
+  "asset_type": "model",
+  "category": "office-storage",
+  "tags": [
+   "book",
+   "shelf",
+   "bookcase",
+   "bookshelf"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 59113446,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/ikea_billy_bookshelf_40x237cm__44694394.blend",
+  "dims": [
+   0.4,
+   0.28021,
+   2.37021
+  ],
+  "max_dim": 2.37021,
+  "tris": 208,
+  "n_mesh": 1,
+  "collections": [
+   "Ikea Billy Bookshelf 40x237cm"
+  ],
+  "object_names": [
+   "Ikea Billy Bookshelf 40x237cm"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "cabinet",
+  "name": "Bathroom Cabinet With Sink 02",
+  "asset_base_id": "21c36258-9617-4eb7-a021-cf9b36d0a267",
+  "asset_type": "model",
+  "category": "bathroomfurniture-furniture-set",
+  "tags": [
+   "bathroom",
+   "cabinet",
+   "faucent",
+   "sink",
+   "ceramic",
+   "furniture",
+   "power",
+   "wood",
+   "modern",
+   "stylish"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 35407813,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/bathroom_cabinet_with_sink_02__21c36258.blend",
+  "dims": [
+   0.8,
+   0.83038,
+   0.48205
+  ],
+  "max_dim": 0.83038,
+  "tris": 38126,
+  "n_mesh": 4,
+  "collections": [
+   "Bathroom Cabinet With Sink 02"
+  ],
+  "object_names": [
+   "Cabinet",
+   "Faucent-base",
+   "Faucent-top",
+   "SAT Infinito 50x30"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "cabinet",
+  "name": "Kitchen cabinet 2",
+  "asset_base_id": "66588a67-75b3-4ca6-bc88-24e05cdb63ce",
+  "asset_type": "model",
+  "category": "architecture",
+  "tags": [
+   "kitchen",
+   "cabinet",
+   "white",
+   "modern",
+   "interior",
+   "architecture"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 3946844,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/kitchen_cabinet_2__66588a67.blend",
+  "dims": [
+   3.09633,
+   0.63025,
+   3.05508
+  ],
+  "max_dim": 3.09633,
+  "tris": 60868,
+  "n_mesh": 9,
+  "collections": [
+   "Kitchen cabinet 2"
+  ],
+  "object_names": [
+   "Backplate",
+   "base",
+   "Dwon_doors",
+   "Electric_oven",
+   "Fauset",
+   "Microwave",
+   "stand",
+   "Surf_&_sink",
+   "Top_doors"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "cabinet",
+  "name": "Tv cabinet A",
+  "asset_base_id": "fdffdd4d-0ac4-4e6a-8be9-316d8bbac29d",
+  "asset_type": "model",
+  "category": "tv-cabinets",
+  "tags": [
+   "tv cabinet",
+   "cabinet",
+   "living",
+   "room",
+   "living room",
+   "tv",
+   "console",
+   "tv stand"
+  ],
+  "license": "royalty_free",
+  "quality": 9.75,
+  "bytes": 79352539,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/tv_cabinet_a__fdffdd4d.blend",
+  "dims": [
+   2.0,
+   0.42116,
+   0.31
+  ],
+  "max_dim": 2.0,
+  "tris": 788,
+  "n_mesh": 27,
+  "collections": [
+   "Tv cabinet A"
+  ],
+  "object_names": [
+   "backboard",
+   "cabinet",
+   "drawer's",
+   "drawer_1",
+   "drawer_2",
+   "drawer_3",
+   "drawer_4",
+   "drawer_L",
+   "drawer_LL",
+   "drawer_RR",
+   "leg_1",
+   "leg_2",
+   "leg_3",
+   "leg_4",
+   "leg_5",
+   "leg_6",
+   "separator_1",
+   "separator_2",
+   "separator_3",
+   "side desk_l",
+   "side desk_l.001",
+   "support",
+   "support.001",
+   "support.002",
+   "support.003",
+   "top desk",
+   "top desk.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "cabinet",
+  "name": "Old Tin Cabinet",
+  "asset_base_id": "284f2a6a-b717-48fc-b205-83f611fc6215",
+  "asset_type": "model",
+  "category": "utility-industrial",
+  "tags": [
+   "box",
+   "cube",
+   "rusty",
+   "metal",
+   "storage",
+   "cabinet",
+   "lacquer"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 74717429,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/old_tin_cabinet__284f2a6a.blend",
+  "dims": [
+   0.80249,
+   0.37247,
+   0.66661
+  ],
+  "max_dim": 0.80249,
+  "tris": 17992,
+  "n_mesh": 1,
+  "collections": [
+   "Old Tin Cabinet"
+  ],
+  "object_names": [
+   "Old Tin Cabinet"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wooden desk",
+  "name": "Pedestal Wooden Desk Table",
+  "asset_base_id": "43607d5f-9c77-4e2d-ba23-7a259f02d155",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "Modern",
+   "Office",
+   "Desk",
+   "Wooden"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 2237372,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/pedestal_wooden_desk_table__43607d5f.blend",
+  "dims": [
+   1.1989,
+   0.59967,
+   0.7569
+  ],
+  "max_dim": 1.1989,
+  "tris": 5372,
+  "n_mesh": 1,
+  "collections": [
+   "Pedestal Wooden Desk Table"
+  ],
+  "object_names": [
+   "Pedestal Wooden Desk Table"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "stool",
+  "name": "Small Wooden Stool",
+  "asset_base_id": "1d3dd324-cf91-4a9a-997e-9a75b92f475c",
+  "asset_type": "model",
+  "category": "interior",
+  "tags": [
+   "stool",
+   "wooden",
+   "wood",
+   "footstool",
+   "sitting",
+   "old",
+   "rustic",
+   "camping"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 4638271,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/small_wooden_stool__1d3dd324.blend",
+  "dims": [
+   0.55664,
+   0.36206,
+   0.43846
+  ],
+  "max_dim": 0.55664,
+  "tris": 816,
+  "n_mesh": 1,
+  "collections": [
+   "Small Wooden Stool"
+  ],
+  "object_names": [
+   "Small Wooden Stool"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "stool",
+  "name": "Stools Alta Allana",
+  "asset_base_id": "8227b4f8-b05d-4d10-afb2-6105be9df3ff",
+  "asset_type": "model",
+  "category": "bar-chair",
+  "tags": [
+   "chair",
+   "stool",
+   "kitchen",
+   "counter",
+   "bench",
+   "bar",
+   "decoration"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 1161299,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/stools_alta_allana__8227b4f8.blend",
+  "dims": [
+   0.44353,
+   0.55649,
+   1.11824
+  ],
+  "max_dim": 1.11824,
+  "tris": 10692,
+  "n_mesh": 1,
+  "collections": [
+   "Stools Alta Allana"
+  ],
+  "object_names": [
+   "Stools Alta Allana"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "stool",
+  "name": "Bar Stool",
+  "asset_base_id": "35507f4b-7275-4150-be3d-2854dd168201",
+  "asset_type": "model",
+  "category": "bar-chair",
+  "tags": [
+   "bar",
+   "stool",
+   "archviz"
+  ],
+  "license": "royalty_free",
+  "quality": 9.375,
+  "bytes": 13733621,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/bar_stool__35507f4b.blend",
+  "dims": [
+   0.46198,
+   0.42448,
+   0.76135
+  ],
+  "max_dim": 0.76135,
+  "tris": 26784,
+  "n_mesh": 1,
+  "collections": [
+   "Bar Stool"
+  ],
+  "object_names": [
+   "Bar Stool"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "stool",
+  "name": "Wooden dining stool",
+  "asset_base_id": "877f5ce5-1749-43f7-b826-00b0fbe878ba",
+  "asset_type": "model",
+  "category": "chair",
+  "tags": [
+   "chair",
+   "comfortable",
+   "dark",
+   "decoration",
+   "design",
+   "dining",
+   "furniture",
+   "seat",
+   "stool",
+   "wood"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 5756006,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wooden_dining_stool__877f5ce5.blend",
+  "dims": [
+   0.52,
+   0.44963,
+   0.487
+  ],
+  "max_dim": 0.52,
+  "tris": 236,
+  "n_mesh": 2,
+  "collections": [
+   "Wooden dining stool"
+  ],
+  "object_names": [
+   "Seater",
+   "Wooden dining stool"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "stool",
+  "name": "Stool",
+  "asset_base_id": "81f9761f-78e5-4ade-bd41-64213fdf60d0",
+  "asset_type": "model",
+  "category": "bar-chair",
+  "tags": [
+   "Stool",
+   "Hoker",
+   "Metal",
+   "leather",
+   "Bar_Stool",
+   "Furniture",
+   "Sitting"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 2125824,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/stool__81f9761f.blend",
+  "dims": [
+   0.40728,
+   0.40888,
+   0.68965
+  ],
+  "max_dim": 0.68965,
+  "tris": 17396,
+  "n_mesh": 1,
+  "collections": [
+   "Stool"
+  ],
+  "object_names": [
+   "Stool"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "sideboard",
+  "name": "Sideboard  with decoration and pictures",
+  "asset_base_id": "58e7d1e0-189e-47bb-b3cf-9ea970092170",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "Sideboard",
+   "shelf",
+   "console",
+   "decoration",
+   "pictures",
+   "minimalistic",
+   "vase",
+   "deco vase",
+   "design",
+   "books",
+   "frames",
+   "picture frames",
+   "design furniture",
+   "minmalistic",
+   "furniture",
+   "elegant",
+   "modern",
+   "decoration set",
+   "furniture",
+   "decoration",
+   "set"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 16881730,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/sideboard_with_decoration_and_pictures__58e7d1e0.blend",
+  "dims": [
+   1.99801,
+   0.37703,
+   1.76524
+  ],
+  "max_dim": 1.99801,
+  "tris": 138470,
+  "n_mesh": 50,
+  "collections": [
+   "Sideboard  with decoration and pictures"
+  ],
+  "object_names": [
+   "Apples",
+   "ball",
+   "ball.001",
+   "ball.002",
+   "Book 01",
+   "Book 02",
+   "Book 03",
+   "Book 04",
+   "Book 05",
+   "Book 06",
+   "Book 07",
+   "Bowl",
+   "connectors",
+   "feet",
+   "Frame",
+   "Frame.001",
+   "Frame.002",
+   "Frame.003",
+   "Frame.004",
+   "Frame.005",
+   "Glass",
+   "glass vase 01",
+   "glass vase 02",
+   "glass vase 03",
+   "Glass.001",
+   "Glass.002",
+   "Glass.003",
+   "Glass.004",
+   "Glass.005",
+   "Magazine 01",
+   "Magazine 02",
+   "Magazine 03",
+   "Magazine 04",
+   "Magazine 05",
+   "Magazine 06",
+   "Passepartout",
+   "Passepartout.001",
+   "Passepartout.002",
+   "Passepartout.003",
+   "Passepartout.004"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "armchair",
+  "name": "Bilbao Armchair",
+  "asset_base_id": "b2937796-03e8-42a3-b8ec-e2cc1b5dd7c7",
+  "asset_type": "model",
+  "category": "furniture",
+  "tags": [
+   "armchair",
+   "sofa",
+   "furniture",
+   "interior",
+   "chair"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8977225,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/bilbao_armchair__b2937796.blend",
+  "dims": [
+   0.81891,
+   0.82515,
+   0.85374
+  ],
+  "max_dim": 0.85374,
+  "tris": 104480,
+  "n_mesh": 1,
+  "collections": [
+   "Bilbao Armchair"
+  ],
+  "object_names": [
+   "Bilbao Armchair.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "armchair",
+  "name": "Akiko Lounge Armchair",
+  "asset_base_id": "13eda7aa-75b5-4d04-8e4c-5a9d11686c30",
+  "asset_type": "model",
+  "category": "furniture",
+  "tags": [
+   "armchair",
+   "chair",
+   "lounge"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 9017806,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/akiko_lounge_armchair__13eda7aa.blend",
+  "dims": [
+   0.80746,
+   0.82278,
+   0.73342
+  ],
+  "max_dim": 0.82278,
+  "tris": 51584,
+  "n_mesh": 5,
+  "collections": [
+   "Akiko Lounge Armchair"
+  ],
+  "object_names": [
+   "akiko11.001",
+   "akiko12.001",
+   "akiko13.001",
+   "akiko14.001",
+   "akiko15.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "armchair",
+  "name": "Wanek Recliner Sofa Armchair",
+  "asset_base_id": "e22d3a41-8bb3-445b-aa6f-9f3de69dbbed",
+  "asset_type": "model",
+  "category": "sofa",
+  "tags": [
+   "sofa",
+   "armchair",
+   "furniture",
+   "interior"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 49449543,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wanek_recliner_sofa_armchair__e22d3a41.blend",
+  "dims": [
+   0.8605,
+   0.92462,
+   0.9889
+  ],
+  "max_dim": 0.9889,
+  "tris": 211272,
+  "n_mesh": 1,
+  "collections": [
+   "Wanek Recliner Sofa Armchair"
+  ],
+  "object_names": [
+   "Wanek Recliner Sofa Armchair"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "armchair",
+  "name": "Foyer Armchair",
+  "asset_base_id": "cbfb7a5d-78a3-4d39-9159-f9eb1aee6b05",
+  "asset_type": "model",
+  "category": "furniture",
+  "tags": [
+   "armchair",
+   "diningchair",
+   "furniture"
+  ],
+  "license": "royalty_free",
+  "quality": 9.8,
+  "bytes": 47914155,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/foyer_armchair__cbfb7a5d.blend",
+  "dims": [
+   0.59127,
+   0.64368,
+   0.90013
+  ],
+  "max_dim": 0.90013,
+  "tris": 57588,
+  "n_mesh": 3,
+  "collections": [
+   "Foyer Armchair"
+  ],
+  "object_names": [
+   "Leg",
+   "Levellers",
+   "Seat part"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "armchair",
+  "name": "Leather Armchair with Ottoman",
+  "asset_base_id": "07267ccb-c51f-4c9a-9afb-56ebb6f8ad1a",
+  "asset_type": "model",
+  "category": "furniture",
+  "tags": [
+   "Armchair",
+   "chair",
+   "living",
+   "home"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 25823141,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/leather_armchair_with_ottoman__07267ccb.blend",
+  "dims": [
+   0.93953,
+   1.6824,
+   0.99064
+  ],
+  "max_dim": 1.6824,
+  "tris": 326544,
+  "n_mesh": 2,
+  "collections": [
+   "Leather Armchair with Ottoman"
+  ],
+  "object_names": [
+   "de Sede DS-31 chair",
+   "DS-31 foot stool.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "armchair",
+  "name": "Ulan Dining Armchair",
+  "asset_base_id": "2104acb8-e3bf-4a3d-8f26-f72f260b14e3",
+  "asset_type": "model",
+  "category": "furniture",
+  "tags": [
+   "armchair",
+   "diningchair",
+   "indoor",
+   "outdoor",
+   "furniture",
+   "upholstery",
+   "chair"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 52173664,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/ulan_dining_armchair__2104acb8.blend",
+  "dims": [
+   0.56993,
+   0.59818,
+   0.80128
+  ],
+  "max_dim": 0.80128,
+  "tris": 17432,
+  "n_mesh": 3,
+  "collections": [
+   "Ulan Dining Armchair"
+  ],
+  "object_names": [
+   "Cylinder",
+   "leg",
+   "seat"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "tv stand",
+  "name": "TV stand",
+  "asset_base_id": "8cd5017b-c8c1-4166-8a6a-9996535afd8c",
+  "asset_type": "model",
+  "category": "video",
+  "tags": [
+   "TV",
+   "television",
+   "oled",
+   "4k",
+   "stand",
+   "legs"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 10859829,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/tv_stand__8cd5017b.blend",
+  "dims": [
+   0.95524,
+   0.39099,
+   0.99994
+  ],
+  "max_dim": 0.99994,
+  "tris": 9710,
+  "n_mesh": 5,
+  "collections": [
+   "TV stand"
+  ],
+  "object_names": [
+   "BACK",
+   "border",
+   "newspaper",
+   "screen",
+   "tv_LG"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "tv stand",
+  "name": "Mercer41 Glam Tv Stand",
+  "asset_base_id": "0e1536b8-c80d-4284-9357-9da3cad060ce",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "stand",
+   "nightstand",
+   "console",
+   "drawers",
+   "tvstand",
+   "tv",
+   "interior",
+   "black",
+   "modern",
+   "sideboard"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 2032339,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/mercer41_glam_tv_stand__0e1536b8.blend",
+  "dims": [
+   1.7961,
+   0.40183,
+   0.46348
+  ],
+  "max_dim": 1.7961,
+  "tris": 11788,
+  "n_mesh": 1,
+  "collections": [
+   "Mercer41 Glam Tv Stand"
+  ],
+  "object_names": [
+   "Cube.003"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "tv stand",
+  "name": "Mercer41 Glam Tv Stand",
+  "asset_base_id": "e71c803d-0a5a-4d30-9f9f-67e6245a558a",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "stand",
+   "nightstand",
+   "console",
+   "drawers",
+   "tvstand",
+   "tv",
+   "interior",
+   "black",
+   "modern",
+   "sideboard"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 8639355,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/mercer41_glam_tv_stand__e71c803d.blend",
+  "dims": [
+   1.7961,
+   0.40183,
+   0.46348
+  ],
+  "max_dim": 1.7961,
+  "tris": 11788,
+  "n_mesh": 1,
+  "collections": [
+   "Mercer41 Glam Tv Stand"
+  ],
+  "object_names": [
+   "Cube.003"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "tv stand",
+  "name": "Wovent Walnut TV Stand",
+  "asset_base_id": "7b14c8da-b75c-4608-8d3b-68943cf908c0",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "Sideboard",
+   "Console",
+   "Tv",
+   "stand",
+   "Night",
+   "cabinet",
+   "Buffet",
+   "Furniture"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 5168235,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wovent_walnut_tv_stand__7b14c8da.blend",
+  "dims": [
+   2.01502,
+   0.45501,
+   0.64606
+  ],
+  "max_dim": 2.01502,
+  "tris": 33534,
+  "n_mesh": 174,
+  "collections": [
+   "Wovent Walnut TV Stand"
+  ],
+  "object_names": [
+   "Bootom Part",
+   "Bootom Slab",
+   "Counter Top",
+   "Cylinder.001",
+   "Cylinder.002",
+   "Cylinder.003",
+   "Cylinder.004",
+   "Cylinder.005",
+   "Cylinder.006",
+   "Cylinder.007",
+   "Cylinder.008",
+   "Cylinder.009",
+   "Cylinder.010",
+   "Cylinder.011",
+   "Cylinder.012",
+   "Cylinder.013",
+   "Cylinder.014",
+   "Cylinder.015",
+   "Cylinder.016",
+   "Cylinder.017",
+   "Cylinder.018",
+   "Cylinder.019",
+   "Cylinder.020",
+   "Cylinder.021",
+   "Cylinder.022",
+   "Cylinder.023",
+   "Cylinder.024",
+   "Cylinder.025",
+   "Cylinder.026",
+   "Cylinder.027",
+   "Cylinder.028",
+   "Cylinder.029",
+   "Cylinder.030",
+   "Cylinder.031",
+   "Cylinder.032",
+   "Cylinder.033",
+   "Cylinder.034",
+   "Cylinder.035",
+   "Cylinder.036",
+   "Cylinder.037"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "tv stand",
+  "name": "Mercer41 Glam Tv Stand",
+  "asset_base_id": "f61e82b6-b852-40c2-b53c-27a60f5eb843",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "stand",
+   "nightstand",
+   "console",
+   "drawers",
+   "tvstand",
+   "tv",
+   "interior",
+   "black",
+   "modern",
+   "sideboard"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 8784753,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/mercer41_glam_tv_stand__f61e82b6.blend",
+  "dims": [
+   1.7961,
+   0.40183,
+   0.46348
+  ],
+  "max_dim": 1.7961,
+  "tris": 11788,
+  "n_mesh": 1,
+  "collections": [
+   "Mercer41 Glam Tv Stand"
+  ],
+  "object_names": [
+   "Cube.003"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "shelf unit",
+  "name": "IKEA Boaxel shelving unit system",
+  "asset_base_id": "6a4f7845-8660-4d21-b879-a84e71f1d9b7",
+  "asset_type": "model",
+  "category": "shelving",
+  "tags": [
+   "ikea",
+   "boaxel",
+   "shelf",
+   "shelving",
+   "unit system algot",
+   "algot",
+   "system"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1171504,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/ikea_boaxel_shelving_unit_system__6a4f7845.blend",
+  "dims": [
+   1.22038,
+   2.0,
+   0.41127
+  ],
+  "max_dim": 2.0,
+  "tris": 71058,
+  "n_mesh": 18,
+  "collections": [
+   "IKEA Boaxel shelving unit system"
+  ],
+  "object_names": [
+   "Cube.001",
+   "Cube.002",
+   "Cube.003",
+   "Cube.004",
+   "Cube.005",
+   "Cube.012",
+   "KONZOLA.001",
+   "KONZOLA.002",
+   "KONZOLA.003",
+   "KONZOLA.004",
+   "KONZOLA.005",
+   "KONZOLA.006",
+   "KONZOLA.007",
+   "KONZOLA.008",
+   "KONZOLA.009",
+   "montazni lista.001",
+   "montazni lista.002",
+   "montazni lista.006"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "shelf unit",
+  "name": "Modern Modular Shelving Unit",
+  "asset_base_id": "87998977-b989-4db1-9370-0886aedd0302",
+  "asset_type": "model",
+  "category": "office-storage",
+  "tags": [
+   "shelving",
+   "modular",
+   "furniture",
+   "contemporary",
+   "interior",
+   "storage",
+   "minimalist",
+   "metal",
+   "shelves"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 506694,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/modern_modular_shelving_unit__87998977.blend",
+  "dims": [
+   1.01625,
+   1.11431,
+   1.97599
+  ],
+  "max_dim": 1.97599,
+  "tris": 1700,
+  "n_mesh": 4,
+  "collections": [
+   "Modern Modular Shelving Unit"
+  ],
+  "object_names": [
+   "low_industrial_shelving",
+   "shelf",
+   "shelf_wood",
+   "tall_industrial_shelving"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "shelf unit",
+  "name": "Gaming Desk with Shelves",
+  "asset_base_id": "47d5a092-d00e-45df-ba07-2ba862bd5a09",
+  "asset_type": "model",
+  "category": "desk",
+  "tags": [
+   "gaming",
+   "desk",
+   "table",
+   "office",
+   "computer",
+   "modern",
+   "furniture",
+   "interior",
+   "haykol"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 47145594,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/gaming_desk_with_shelves__47d5a092.blend",
+  "dims": [
+   1.52297,
+   0.53797,
+   1.54502
+  ],
+  "max_dim": 1.54502,
+  "tris": 15996,
+  "n_mesh": 55,
+  "collections": [
+   "Gaming Desk with Shelves"
+  ],
+  "object_names": [
+   "Light",
+   "Metal bar_001",
+   "Metal bar_002",
+   "Metal bar_003",
+   "Metal bar_004",
+   "Metal bar_005",
+   "Metal bar_006",
+   "Metal bar_007",
+   "Metal bar_008",
+   "Metal bar_009",
+   "Metal bar_009.001",
+   "Metal bar_010",
+   "Metal bar_011",
+   "Metal bar_012",
+   "Metal bar_013",
+   "Metal bar_014",
+   "Metal bar_015",
+   "Metal bar_016",
+   "Metal bar_017",
+   "Metal bar_018",
+   "Metal bar_019",
+   "Metal bar_020",
+   "Metal bar_021",
+   "Metal bar_022",
+   "Metal bar_023",
+   "Metal bar_024",
+   "Metal bar_025",
+   "Metal bar_026",
+   "Metal bar_027",
+   "Metal bar_028",
+   "Metal bar_029",
+   "Metal bar_030",
+   "Metal bar_031",
+   "Metal bar_032",
+   "Metal bar_033",
+   "Rubber_001",
+   "Rubber_002",
+   "Rubber_003",
+   "Rubber_004",
+   "Rubber_005"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wardrobe",
+  "name": "Modern Wardrobe White",
+  "asset_base_id": "117f5d4b-9232-43e3-b33f-8f26c926e59d",
+  "asset_type": "model",
+  "category": "wardrobe",
+  "tags": [
+   "Modern",
+   "Wardrobe",
+   "White",
+   "Shelf",
+   "wood",
+   "bedroom"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 67299,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/modern_wardrobe_white__117f5d4b.blend",
+  "dims": [
+   1.36,
+   0.56441,
+   1.97
+  ],
+  "max_dim": 1.97,
+  "tris": 208,
+  "n_mesh": 1,
+  "collections": [
+   "Modern Wardrobe White"
+  ],
+  "object_names": [
+   "Modern Wardrobe White"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wardrobe",
+  "name": "Emotion armario",
+  "asset_base_id": "b421af0d-38b8-4d6f-b51a-bcbe9060b8b2",
+  "asset_type": "model",
+  "category": "wardrobe",
+  "tags": [
+   "wardrobe",
+   "wood",
+   "expensive",
+   "luxurius",
+   "bedroom",
+   "bed",
+   "fabric",
+   "clothes",
+   "closet"
+  ],
+  "license": "royalty_free",
+  "quality": 9.75,
+  "bytes": 5754771,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/emotion_armario__b421af0d.blend",
+  "dims": [
+   3.19532,
+   2.68774,
+   2.40034
+  ],
+  "max_dim": 3.19532,
+  "tris": 14744,
+  "n_mesh": 73,
+  "collections": [
+   "Emotion armario"
+  ],
+  "object_names": [
+   "barra",
+   "barra.001",
+   "barra.002",
+   "barra.003",
+   "barres",
+   "Cube",
+   "Cube.001",
+   "Cube.003",
+   "Cube.004",
+   "Cube.005",
+   "Cube.006",
+   "Cube.007",
+   "Cube.008",
+   "Cube.009",
+   "Cube.010",
+   "Cube.011",
+   "Cube.012",
+   "Cube.013",
+   "Cube.014",
+   "Cube.015",
+   "Cube.016",
+   "Cube.017",
+   "Cube.018",
+   "Cube.019",
+   "Cube.020",
+   "Cube.021",
+   "Cube.022",
+   "Cube.023",
+   "Cube.024",
+   "Cube.025",
+   "Cube.026",
+   "Cube.027",
+   "Cube.028",
+   "Cube.029",
+   "Cube.030",
+   "Cube.031",
+   "Cube.032",
+   "Cube.033",
+   "Cube.034",
+   "Cube.035"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wardrobe",
+  "name": "Decorative Wardrobe and bookcase",
+  "asset_base_id": "d21dc354-8653-4cb3-9285-6d2cb3729f96",
+  "asset_type": "model",
+  "category": "photo",
+  "tags": [
+   "wardrobe",
+   "decorative",
+   "boockase",
+   "interior",
+   "decor",
+   "book",
+   "candle"
+  ],
+  "license": "royalty_free",
+  "quality": 9.4,
+  "bytes": 14860566,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/decorative_wardrobe_and_bookcase__d21dc354.blend",
+  "dims": [
+   1.38,
+   0.35835,
+   2.2
+  ],
+  "max_dim": 2.2,
+  "tris": 239962,
+  "n_mesh": 105,
+  "collections": [
+   "Decorative Wardrobe and bookcase"
+  ],
+  "object_names": [
+   "Decorative_Wardrobe_12_001",
+   "Decorative_Wardrobe_12_020",
+   "Decorative_Wardrobe_12_021",
+   "Decorative_Wardrobe_12_023",
+   "Decorative_Wardrobe_12_024",
+   "Decorative_Wardrobe_12_026",
+   "Decorative_Wardrobe_12_027",
+   "Decorative_Wardrobe_12_028",
+   "Decorative_Wardrobe_12_029",
+   "Decorative_Wardrobe_12_030",
+   "Decorative_Wardrobe_12_032",
+   "Decorative_Wardrobe_12_033",
+   "Decorative_Wardrobe_12_035",
+   "Decorative_Wardrobe_12_036",
+   "Decorative_Wardrobe_12_037",
+   "Decorative_Wardrobe_12_038",
+   "Decorative_Wardrobe_12_039",
+   "Decorative_Wardrobe_12_040",
+   "Decorative_Wardrobe_12_041",
+   "Decorative_Wardrobe_12_042.001",
+   "Decorative_Wardrobe_12_043",
+   "Decorative_Wardrobe_12_044",
+   "Decorative_Wardrobe_12_045",
+   "Decorative_Wardrobe_12_046",
+   "Decorative_Wardrobe_12_047",
+   "Decorative_Wardrobe_12_048",
+   "Decorative_Wardrobe_12_049",
+   "Decorative_Wardrobe_12_050",
+   "Decorative_Wardrobe_12_051",
+   "Decorative_Wardrobe_12_052",
+   "Decorative_Wardrobe_12_053",
+   "Decorative_Wardrobe_12_054",
+   "Decorative_Wardrobe_12_055",
+   "Decorative_Wardrobe_12_056",
+   "Decorative_Wardrobe_12_057",
+   "Decorative_Wardrobe_12_058",
+   "Decorative_Wardrobe_12_059",
+   "Decorative_Wardrobe_12_060",
+   "Decorative_Wardrobe_12_061",
+   "Decorative_Wardrobe_12_062"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wardrobe",
+  "name": "Wardrobe classic",
+  "asset_base_id": "06b08148-cceb-45a2-9c02-01a66cdea697",
+  "asset_type": "model",
+  "category": "wardrobe",
+  "tags": [
+   "wood",
+   "metal",
+   "wardrobe",
+   "house",
+   "bedroom",
+   "clothes",
+   "storage"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 4604020,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wardrobe_classic__06b08148.blend",
+  "dims": [
+   2.0,
+   0.6,
+   2.06
+  ],
+  "max_dim": 2.06,
+  "tris": 1372,
+  "n_mesh": 1,
+  "collections": [
+   "Wardrobe classic"
+  ],
+  "object_names": [
+   "Wardrobe classic"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wardrobe",
+  "name": "Wardrobe Closet",
+  "asset_base_id": "6ac3d98e-cd9f-49d3-b84e-351e56c9cad5",
+  "asset_type": "model",
+  "category": "wardrobe",
+  "tags": [
+   "Wardrobe",
+   "cupboard",
+   "UV",
+   "open",
+   "door",
+   "Closet"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 20496726,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wardrobe_closet__6ac3d98e.blend",
+  "dims": [
+   1.41606,
+   0.92543,
+   2.06085
+  ],
+  "max_dim": 2.06085,
+  "tris": 12696,
+  "n_mesh": 3,
+  "collections": [
+   "Wardrobe Closet"
+  ],
+  "object_names": [
+   "Cupboard.001",
+   "Door_L",
+   "Door_R"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "wardrobe",
+  "name": "Wardrobe with Bench Hub",
+  "asset_base_id": "a3313677-1668-4dae-baff-c6b6ee01e229",
+  "asset_type": "model",
+  "category": "wardrobe",
+  "tags": [
+   "wardrobe",
+   "chair",
+   "bench",
+   "hub",
+   "closet",
+   "cabinets",
+   "cabinet",
+   "clothes",
+   "shelves",
+   "shelf",
+   "armchair"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 70237507,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wardrobe_with_bench_hub__a3313677.blend",
+  "dims": [
+   2.83505,
+   0.63844,
+   3.3
+  ],
+  "max_dim": 3.3,
+  "tris": 5676,
+  "n_mesh": 7,
+  "collections": [
+   "Wardrobe with Bench Hub"
+  ],
+  "object_names": [
+   "Bottom Drawer",
+   "Cabinet 1",
+   "Cabinet 1 Bleeding",
+   "Cabinet 2",
+   "Cabinet 2 Bleeding",
+   "Cushion ",
+   "Middle Cabinet"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "bench seat",
+  "name": "Stylish bench",
+  "asset_base_id": "7b945ebc-4ad9-4812-80a2-ed478802813d",
+  "asset_type": "model",
+  "category": "bench",
+  "tags": [
+   "Exterior",
+   "metal",
+   "bench",
+   "seating",
+   "seat",
+   "decoration",
+   "sit",
+   "chair"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 48109040,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/stylish_bench__7b945ebc.blend",
+  "dims": [
+   2.08376,
+   0.85784,
+   1.16097
+  ],
+  "max_dim": 2.08376,
+  "tris": 36204,
+  "n_mesh": 1,
+  "collections": [
+   "Stylish bench"
+  ],
+  "object_names": [
+   "Stylish bench"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "kitchen counter",
+  "name": "Kitchen Counter",
+  "asset_base_id": "1fd95882-4c5a-4661-a40e-4222aca06c11",
+  "asset_type": "model",
+  "category": "storage",
+  "tags": [
+   "Kitchen",
+   "Counter",
+   "Modern",
+   "non-manifold",
+   "uv",
+   "non-manifold",
+   "uv",
+   "non-manifold",
+   "uv",
+   "non-manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 127548,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/kitchen_counter__1fd95882.blend",
+  "dims": [
+   0.9,
+   3.5,
+   1.36059
+  ],
+  "max_dim": 3.5,
+  "tris": 1614,
+  "n_mesh": 8,
+  "collections": [
+   "Kitchen Counter"
+  ],
+  "object_names": [
+   "Cube.001",
+   "Cube.002",
+   "Cube.003",
+   "Cube.004",
+   "Cube.005",
+   "Cylinder.003",
+   "Faucet",
+   "Kitchen Counter"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "kitchen counter",
+  "name": "Stools Alta Allana",
+  "asset_base_id": "8227b4f8-b05d-4d10-afb2-6105be9df3ff",
+  "asset_type": "model",
+  "category": "bar-chair",
+  "tags": [
+   "chair",
+   "stool",
+   "kitchen",
+   "counter",
+   "bench",
+   "bar",
+   "decoration"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 1161299,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/stools_alta_allana__8227b4f8.blend",
+  "dims": [
+   0.44353,
+   0.55649,
+   1.11824
+  ],
+  "max_dim": 1.11824,
+  "tris": 10692,
+  "n_mesh": 1,
+  "collections": [
+   "Stools Alta Allana"
+  ],
+  "object_names": [
+   "Stools Alta Allana"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "kitchen counter",
+  "name": "Sink",
+  "asset_base_id": "ddad9e0f-8bda-4c16-a7d8-0a808e74dad9",
+  "asset_type": "model",
+  "category": "architecture",
+  "tags": [
+   "sink",
+   "kitchen",
+   "conuter"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 1158702,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/sink__ddad9e0f.blend",
+  "dims": [
+   1.94006,
+   0.52021,
+   0.99282
+  ],
+  "max_dim": 1.94006,
+  "tris": 65344,
+  "n_mesh": 27,
+  "collections": [
+   "Sink"
+  ],
+  "object_names": [
+   "Bathroom faucet",
+   "Cube.014",
+   "Cube.023",
+   "Cube.024",
+   "Cube.025",
+   "Cube.026",
+   "Cube.027",
+   "Cube.028",
+   "Cube.029",
+   "Cube.030",
+   "Cylinder.001",
+   "Cylinder.002",
+   "Cylinder.003",
+   "Cylinder.004",
+   "Cylinder.005",
+   "Cylinder.006",
+   "Cylinder.007",
+   "Cylinder.008",
+   "Cylinder.009",
+   "Cylinder.010",
+   "Cylinder.011",
+   "Cylinder.012",
+   "Plane.019",
+   "Plane.020",
+   "Torus",
+   "Torus.001",
+   "Torus.002"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "kitchen counter",
+  "name": "Kitchen Counter 001",
+  "asset_base_id": "44c6eed7-c308-4071-bfc6-0aaaa7b709a2",
+  "asset_type": "model",
+  "category": "storage",
+  "tags": [
+   "Kitchen",
+   "Counter",
+   "Bar",
+   "Countertop",
+   "Kitchen Counter",
+   "non-manifold",
+   "uv",
+   "non-manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 8.75,
+  "bytes": 8599633,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/kitchen_counter_001__44c6eed7.blend",
+  "dims": [
+   2.0,
+   0.91264,
+   1.1
+  ],
+  "max_dim": 2.0,
+  "tris": 5924,
+  "n_mesh": 1,
+  "collections": [
+   "Kitchen Counter 001"
+  ],
+  "object_names": [
+   "Kitchen Counter 001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "nightstand",
+  "name": "Kensington Wood Fluted Nightstand",
+  "asset_base_id": "c2ab67b6-948c-4217-b050-b9e4ef6c6297",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "nightstand",
+   "bedroom_furniture",
+   "interior_design",
+   "modern_furniture",
+   "bedside_table",
+   "archviz",
+   "wooden"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 3141318,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/kensington_wood_fluted_nightstand__c2ab67b6.blend",
+  "dims": [
+   0.724,
+   0.5355,
+   0.559
+  ],
+  "max_dim": 0.724,
+  "tris": 14716,
+  "n_mesh": 4,
+  "collections": [
+   "Kensington Wood Fluted Nightstand"
+  ],
+  "object_names": [
+   "Drawer_1",
+   "Drawer_2",
+   "Feet",
+   "Frame_Wood.003"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "nightstand",
+  "name": "Minimalist wooden nightstand",
+  "asset_base_id": "ad91639d-884c-454c-b9c0-b466b35d8af5",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "nightstand",
+   "Bedsite_table",
+   "drawer",
+   "commode",
+   "wooden_furniture",
+   "minimalist",
+   "cabinet",
+   "oak_table",
+   "bedroom_furniture",
+   "3d_furniture"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 2233856,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/minimalist_wooden_nightstand__ad91639d.blend",
+  "dims": [
+   0.4,
+   0.30262,
+   0.416
+  ],
+  "max_dim": 0.416,
+  "tris": 660,
+  "n_mesh": 6,
+  "collections": [
+   "Minimalist wooden nightstand"
+  ],
+  "object_names": [
+   "Cube.001",
+   "Cube.002",
+   "Cube.003",
+   "Cube.004",
+   "Cube.005",
+   "Cube.006"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "nightstand",
+  "name": "A luxurious navy-blue nightstand",
+  "asset_base_id": "95cda12e-a8d0-4a7e-9f3d-8a38a21091d9",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "Cabinet",
+   "sideboard",
+   "drawers",
+   "nightstand",
+   "wood",
+   "interior",
+   "bedroom",
+   "furniture"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 3429536,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/a_luxurious_navy_blue_nightstand__95cda12e.blend",
+  "dims": [
+   0.66034,
+   0.38208,
+   0.74258
+  ],
+  "max_dim": 0.74258,
+  "tris": 38632,
+  "n_mesh": 2,
+  "collections": [
+   "A luxurious navy-blue nightstand"
+  ],
+  "object_names": [
+   "Knob",
+   "Wood"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "dresser",
+  "name": "Tate Tall Dresser",
+  "asset_base_id": "e1ea0153-c872-406d-bf1e-fdf1a6c7a67f",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "tate",
+   "wooden",
+   "cabinet",
+   "furniture",
+   "tall",
+   "dresser",
+   "drawer"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 3589998,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/tate_tall_dresser__e1ea0153.blend",
+  "dims": [
+   0.812,
+   0.523,
+   1.289
+  ],
+  "max_dim": 1.289,
+  "tris": 2668,
+  "n_mesh": 7,
+  "collections": [
+   "Tate Tall Dresser"
+  ],
+  "object_names": [
+   "Drawer_1",
+   "Drawer_2",
+   "Drawer_3",
+   "Drawer_4",
+   "Drawer_5",
+   "Feet",
+   "Wood_Frame"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "dresser",
+  "name": "Oak dresser",
+  "asset_base_id": "79f09b56-3b0c-43ea-a62a-8f89c8c7cca2",
+  "asset_type": "model",
+  "category": "commode",
+  "tags": [
+   "oak",
+   "modern",
+   "buffet",
+   "dresser",
+   "diningroom",
+   "plate",
+   "metal",
+   "wood"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 7372306,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/oak_dresser__79f09b56.blend",
+  "dims": [
+   1.65,
+   0.47,
+   0.82672
+  ],
+  "max_dim": 1.65,
+  "tris": 5105,
+  "n_mesh": 3,
+  "collections": [
+   "Oak dresser"
+  ],
+  "object_names": [
+   "Cube.015",
+   "Cube.018",
+   "Cylinder.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "dresser",
+  "name": "Elegant Rococo dresser",
+  "asset_base_id": "dee05541-9108-4562-94da-ca4aa4d02c3e",
+  "asset_type": "model",
+  "category": "commode",
+  "tags": [
+   "flowers",
+   "rococo",
+   "dresser",
+   "commode"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 53467967,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/elegant_rococo_dresser__dee05541.blend",
+  "dims": [
+   1.00197,
+   0.55935,
+   0.82975
+  ],
+  "max_dim": 1.00197,
+  "tris": 89928,
+  "n_mesh": 13,
+  "collections": [
+   "Elegant Rococo dresser"
+  ],
+  "object_names": [
+   "CurlyCurve.002",
+   "CurlyCurve.014",
+   "drawer.001",
+   "drawer.002",
+   "drawer.003",
+   "leav",
+   "Rococo dresser",
+   "Sphere.005",
+   "Sphere.007",
+   "Sphere.008",
+   "Sphere.009",
+   "Sphere.010",
+   "Sphere.011"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "filing cabinet",
+  "name": "File cabinets 02",
+  "asset_base_id": "b600cbf2-cfb7-4abb-b7f8-86c83cad5ad4",
+  "asset_type": "model",
+  "category": "bookcase",
+  "tags": [
+   "File",
+   "cabinets",
+   "02"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 7948326,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/file_cabinets_02__b600cbf2.blend",
+  "dims": [
+   0.57731,
+   0.41114,
+   0.67769
+  ],
+  "max_dim": 0.67769,
+  "tris": 57068,
+  "n_mesh": 1,
+  "collections": [
+   "File cabinets 02"
+  ],
+  "object_names": [
+   "wenjianaigui.001"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "filing cabinet",
+  "name": "Vintage Wooden Drawer 01",
+  "asset_base_id": "ae7be0ed-df97-47c3-ba22-200bcb79f8e1",
+  "asset_type": "model",
+  "category": "commode",
+  "tags": [
+   "old",
+   "filing",
+   "office",
+   "worn",
+   "cabinet",
+   "wood",
+   "brass",
+   "shelves",
+   "table",
+   "vintage"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 66447316,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/vintage_wooden_drawer_01__ae7be0ed.blend",
+  "dims": [
+   0.85756,
+   0.45741,
+   0.54542
+  ],
+  "max_dim": 0.85756,
+  "tris": 5184,
+  "n_mesh": 7,
+  "collections": [
+   "Vintage Wooden Drawer 01",
+   "vintage_wooden_drawer_01_body.001"
+  ],
+  "object_names": [
+   "vintage_wooden_drawer_01_body",
+   "vintage_wooden_drawer_01_drawer01",
+   "vintage_wooden_drawer_01_drawer02",
+   "vintage_wooden_drawer_01_drawer03",
+   "vintage_wooden_drawer_01_drawer04",
+   "vintage_wooden_drawer_01_drawer05",
+   "vintage_wooden_drawer_01_drawer06"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "console table",
+  "name": "Listerby Console table",
+  "asset_base_id": "d8cee56a-ae54-4b9d-9f11-ef17bb8c0b55",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "Table",
+   "interior",
+   "livingroom",
+   "office",
+   "food",
+   "Tv"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 2094571,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/listerby_console_table__d8cee56a.blend",
+  "dims": [
+   0.91858,
+   0.42403,
+   0.71186
+  ],
+  "max_dim": 0.91858,
+  "tris": 2744,
+  "n_mesh": 4,
+  "collections": [
+   "Listerby Console table"
+  ],
+  "object_names": [
+   "Cube.003",
+   "Cube.004",
+   "Cylinder",
+   "Cylinder.002"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "console table",
+  "name": "Calypso Storage Console Table",
+  "asset_base_id": "0acf3a3b-0321-4fa3-969a-2fc16a1006b6",
+  "asset_type": "model",
+  "category": "bedroom",
+  "tags": [
+   "console",
+   "table",
+   "wood",
+   "storage",
+   "calypso",
+   "living",
+   "room"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 2219265,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/calypso_storage_console_table__0acf3a3b.blend",
+  "dims": [
+   1.829,
+   0.436,
+   0.737
+  ],
+  "max_dim": 1.829,
+  "tris": 844,
+  "n_mesh": 5,
+  "collections": [
+   "Calypso Storage Console Table"
+  ],
+  "object_names": [
+   "Drawer_1",
+   "Drawer_2",
+   "Drawer_3",
+   "Feet",
+   "Wood_Frame"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "console table",
+  "name": "Simple Modern Console Table",
+  "asset_base_id": "7849e301-9472-4d06-9d14-d9ae2a245d56",
+  "asset_type": "model",
+  "category": "hall",
+  "tags": [
+   "simplemodern",
+   "consoletable",
+   "woodentable",
+   "ar3designs",
+   "ar3d"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 3829552,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/simple_modern_console_table__7849e301.blend",
+  "dims": [
+   1.6256,
+   0.508,
+   0.762
+  ],
+  "max_dim": 1.6256,
+  "tris": 88,
+  "n_mesh": 1,
+  "collections": [
+   "Simple Modern Console Table"
+  ],
+  "object_names": [
+   "Simple Modern Console Table"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "console table",
+  "name": "Tribesigns Narrow Console Table",
+  "asset_base_id": "c974935c-9b3c-4e5f-bf21-bb9618d4d2d6",
+  "asset_type": "model",
+  "category": "bedroom",
+  "tags": [
+   "wood",
+   "ornate",
+   "elegant",
+   "farmhouse",
+   "french_country",
+   "cottage"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 4785101,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/tribesigns_narrow_console_table__c974935c.blend",
+  "dims": [
+   1.79946,
+   0.29972,
+   0.84988
+  ],
+  "max_dim": 1.79946,
+  "tris": 22472,
+  "n_mesh": 5,
+  "collections": [
+   "Tribesigns Narrow Console Table"
+  ],
+  "object_names": [
+   "corners",
+   "legs",
+   "ornate_panels",
+   "shelf",
+   "top"
+  ]
+ },
+ {
+  "cls": "dressing",
+  "query": "console table",
+  "name": "Wriver Console",
+  "asset_base_id": "6e4c299f-3245-4207-a160-25994f4f92cc",
+  "asset_type": "model",
+  "category": "bedroom",
+  "tags": [
+   "console_table",
+   "entryway_table",
+   "hallway_console",
+   "sculptural_furniture",
+   "modern_table",
+   "luxury_interior",
+   "wooden_console",
+   "contemporary_furniture",
+   "archviz",
+   "3d_furniture"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 6679942,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/dressing/wriver_console__6e4c299f.blend",
+  "dims": [
+   1.75,
+   0.4,
+   0.75
+  ],
+  "max_dim": 1.75,
+  "tris": 140,
+  "n_mesh": 1,
+  "collections": [
+   "Wriver Console"
+  ],
+  "object_names": [
+   "Wriver Console"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "cardboard box",
+  "name": "Cardboard box",
+  "asset_base_id": "6cb06514-c565-47b9-8a1b-e44efc194775",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "box",
+   "container",
+   "art",
+   "decoration",
+   "3D",
+   "photogrammetry",
+   "cardboard box",
+   "realistic modeling",
+   "textures",
+   "everyday object",
+   "versatility",
+   "packaging design",
+   "educational",
+   "visuals",
+   "low",
+   "poly",
+   "lowpoly",
+   "low-poly",
+   "cardboard",
+   "amazon",
+   "ebay"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 12630135,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/cardboard_box__6cb06514.blend",
+  "dims": [
+   0.61353,
+   0.85667,
+   0.53176
+  ],
+  "max_dim": 0.85667,
+  "tris": 5380,
+  "n_mesh": 1,
+  "collections": [
+   "Cardboard box"
+  ],
+  "object_names": [
+   "Cardboard box"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "tin can",
+  "name": "Rusty Tin Can",
+  "asset_base_id": "54522b25-636d-4d33-953a-a36ca2ba40e2",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "can",
+   "rusty",
+   "rusty_can",
+   "tin_can",
+   "old"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 33983484,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/rusty_tin_can__54522b25.blend",
+  "dims": [
+   0.04643,
+   0.04578,
+   0.07379
+  ],
+  "max_dim": 0.07379,
+  "tris": 19202,
+  "n_mesh": 1,
+  "collections": [
+   "Rusty Tin Can"
+  ],
+  "object_names": [
+   "Rusty Tin Can"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "tin can",
+  "name": "Tin Can",
+  "asset_base_id": "f52953ee-cb81-434d-a6ac-0008bff15508",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "tin",
+   "can",
+   "scan",
+   "scanned"
+  ],
+  "license": "royalty_free",
+  "quality": 7.0,
+  "bytes": 4007976,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/tin_can__f52953ee.blend",
+  "dims": [
+   0.10762,
+   0.20823,
+   0.21669
+  ],
+  "max_dim": 0.21669,
+  "tris": 15082,
+  "n_mesh": 1,
+  "collections": [
+   "Tin Can"
+  ],
+  "object_names": [
+   "3DModel_LowPoly"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic bottle",
+  "name": "Plastic Bottle",
+  "asset_base_id": "e6546e92-b585-4a91-9681-657ae5275e90",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "Plasticbottle",
+   "architecture",
+   "kitchenware",
+   "food",
+   "drinks",
+   "volticbottle",
+   "drinkingwater",
+   "bottle",
+   "plastic",
+   "photorealism"
+  ],
+  "license": "royalty_free",
+  "quality": 8.666666666666666,
+  "bytes": 239808,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/plastic_bottle__e6546e92.blend",
+  "dims": [
+   0.07227,
+   0.07227,
+   0.23002
+  ],
+  "max_dim": 0.23002,
+  "tris": 7548,
+  "n_mesh": 1,
+  "collections": [
+   "Plastic Bottle"
+  ],
+  "object_names": [
+   "Plastic bottle"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic bottle",
+  "name": "Gallon Cleaner Plastic Bottle",
+  "asset_base_id": "7eb4ffb0-b199-48f1-908b-958e349608ed",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "gallon",
+   "cleaner",
+   "bottle",
+   "plastic",
+   "disposable"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 1563537,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/gallon_cleaner_plastic_bottle__7eb4ffb0.blend",
+  "dims": [
+   0.15771,
+   0.15674,
+   0.30431
+  ],
+  "max_dim": 0.30431,
+  "tris": 18956,
+  "n_mesh": 3,
+  "collections": [
+   "Gallon Cleaner Plastic Bottle"
+  ],
+  "object_names": [
+   "bottle",
+   "cap",
+   "label"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic bottle",
+  "name": "Toilet Cleaner Plastic Bottle",
+  "asset_base_id": "6f0b331e-205d-41f5-82f5-891794970030",
+  "asset_type": "model",
+  "category": "utility",
+  "tags": [
+   "Toilet",
+   "cleaner",
+   "bathroom",
+   "supermarket",
+   "bottle",
+   "product",
+   "water",
+   "killer",
+   "harpic"
+  ],
+  "license": "cc_zero",
+  "quality": 8.5,
+  "bytes": 4611093,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/toilet_cleaner_plastic_bottle__6f0b331e.blend",
+  "dims": [
+   0.10313,
+   0.0536,
+   0.28906
+  ],
+  "max_dim": 0.28906,
+  "tris": 7972,
+  "n_mesh": 3,
+  "collections": [
+   "Toilet Cleaner Plastic Bottle"
+  ],
+  "object_names": [
+   "polySurface5.003",
+   "polySurface6.003",
+   "polySurface7.003"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic bottle",
+  "name": "2 plastic bottle",
+  "asset_base_id": "69db5484-f0c6-41f4-bc8e-ddb0c3a3e070",
+  "asset_type": "model",
+  "category": "medical",
+  "tags": [
+   "medicine",
+   "shampoo",
+   "white",
+   "plastic",
+   "crushed"
+  ],
+  "license": "royalty_free",
+  "quality": 7.0,
+  "bytes": 2243832,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/2_plastic_bottle__69db5484.blend",
+  "dims": [
+   0.08507,
+   0.13688,
+   0.11955
+  ],
+  "max_dim": 0.13688,
+  "tris": 93286,
+  "n_mesh": 8,
+  "collections": [
+   "2 plastic bottle"
+  ],
+  "object_names": [
+   "body botle1",
+   "body botle2",
+   "label1.1",
+   "label1.2",
+   "label2.1",
+   "label2.2",
+   "toop open.001",
+   "toop1"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "glass bottle",
+  "name": "Whisky bottle and glass with ice",
+  "asset_base_id": "e0f43930-7ca5-487e-aba7-d2193579a78d",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "whisky",
+   "whiskey",
+   "scotch",
+   "malt",
+   "alcohol",
+   "glass",
+   "ice",
+   "bottle",
+   "drink",
+   "botlle"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 671954,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/whisky_bottle_and_glass_with_ice__e0f43930.blend",
+  "dims": [
+   0.19916,
+   0.0989,
+   0.22991
+  ],
+  "max_dim": 0.22991,
+  "tris": 9736,
+  "n_mesh": 2,
+  "collections": [
+   "Whisky bottle and glass with ice"
+  ],
+  "object_names": [
+   "bottle_wisky",
+   "glass_whisky"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "glass bottle",
+  "name": "Glass Bottle",
+  "asset_base_id": "9940420b-a3bb-43bd-afdb-b276b947b1f8",
+  "asset_type": "model",
+  "category": "decoration",
+  "tags": [
+   "Glass",
+   "Bottle",
+   "yellow",
+   "brown"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 23299972,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/glass_bottle__9940420b.blend",
+  "dims": [
+   0.06892,
+   0.06998,
+   0.1621
+  ],
+  "max_dim": 0.1621,
+  "tris": 1148,
+  "n_mesh": 1,
+  "collections": [
+   "Glass Bottle"
+  ],
+  "object_names": [
+   "Glass Bottle"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "glass bottle",
+  "name": "Green Glass Bottle",
+  "asset_base_id": "6f084362-4a07-4902-b0b1-307f92bfb169",
+  "asset_type": "model",
+  "category": "container",
+  "tags": [
+   "Glass",
+   "Bottle",
+   "Wiskey",
+   "Brandy"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 1263810,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/green_glass_bottle__6f084362.blend",
+  "dims": [
+   0.10595,
+   0.14193,
+   0.27169
+  ],
+  "max_dim": 0.27169,
+  "tris": 11954,
+  "n_mesh": 2,
+  "collections": [
+   "Green Glass Bottle"
+  ],
+  "object_names": [
+   "Bottle Green",
+   "Lid"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "glass bottle",
+  "name": "Premium Glass Water Bottle",
+  "asset_base_id": "8c1125af-9771-447d-8da8-853ac984d572",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "bottle",
+   "water",
+   "mineral",
+   "glass",
+   "beverage",
+   "drink",
+   "office",
+   "meeting"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 19643116,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/premium_glass_water_bottle__8c1125af.blend",
+  "dims": [
+   0.07533,
+   0.07533,
+   0.22876
+  ],
+  "max_dim": 0.22876,
+  "tris": 4408,
+  "n_mesh": 1,
+  "collections": [
+   "Premium Glass Water Bottle"
+  ],
+  "object_names": [
+   "Glass_Water"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Old Harcover Book",
+  "asset_base_id": "200db761-9ffa-4b16-b998-0ede34801f4f",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "Book",
+   "hardcover",
+   "notes",
+   "paper",
+   "leather",
+   "embossed",
+   "prop"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 16781556,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/old_harcover_book__200db761.blend",
+  "dims": [
+   0.20235,
+   0.2411,
+   0.03659
+  ],
+  "max_dim": 0.2411,
+  "tris": 4876,
+  "n_mesh": 6,
+  "collections": [
+   "Old Harcover Book"
+  ],
+  "object_names": [
+   "Book_00",
+   "Cube.041",
+   "Plane.093",
+   "Plane.095",
+   "Plane.096",
+   "Plane.097"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Vintage Marbled Recordkeeping Book",
+  "asset_base_id": "c4bfb930-ced0-47b1-8e0a-8749831ceab9",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "book",
+   "office",
+   "business",
+   "recordkeeping",
+   "ledger",
+   "records",
+   "old",
+   "vintage",
+   "antique"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 54979674,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/vintage_marbled_recordkeeping_book__c4bfb930.blend",
+  "dims": [
+   0.14878,
+   0.25417,
+   0.01597
+  ],
+  "max_dim": 0.25417,
+  "tris": 1534,
+  "n_mesh": 1,
+  "collections": [
+   "Vintage Marbled Recordkeeping Book"
+  ],
+  "object_names": [
+   "Vintage Marbled Recordkeeping Book.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Stacked set of books",
+  "asset_base_id": "55486511-6374-4c64-ab5b-76dfb0c6e2a4",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "books",
+   "book set",
+   "decor",
+   "room",
+   "bedroom",
+   "table",
+   "coffee table",
+   "leisure area",
+   "office"
+  ],
+  "license": "royalty_free",
+  "quality": 9.181818181818182,
+  "bytes": 547525,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/stacked_set_of_books__55486511.blend",
+  "dims": [
+   0.23948,
+   0.19228,
+   0.06681
+  ],
+  "max_dim": 0.23948,
+  "tris": 2520,
+  "n_mesh": 3,
+  "collections": [
+   "Stacked set of books"
+  ],
+  "object_names": [
+   "Cover book-01",
+   "Cover book-02",
+   "Cover book-03"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Antique Bible Book",
+  "asset_base_id": "84f4f995-5e39-448d-80ac-095b411dec21",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "book",
+   "bible",
+   "holy_bible",
+   "new_testament",
+   "religion",
+   "old",
+   "vintage",
+   "antique"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 57655748,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/antique_bible_book__84f4f995.blend",
+  "dims": [
+   0.15157,
+   0.23032,
+   0.10033
+  ],
+  "max_dim": 0.23032,
+  "tris": 3044,
+  "n_mesh": 1,
+  "collections": [
+   "Antique Bible Book"
+  ],
+  "object_names": [
+   "Antique Bible Book.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Vintage Marbled Office Book Blue",
+  "asset_base_id": "badf9490-1311-49d3-a677-4c3330808ef3",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "book",
+   "office",
+   "business",
+   "recordkeeping",
+   "ledger",
+   "records",
+   "old",
+   "vintage",
+   "antique"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 55248283,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/vintage_marbled_office_book_blue__badf9490.blend",
+  "dims": [
+   0.14878,
+   0.25417,
+   0.01686
+  ],
+  "max_dim": 0.25417,
+  "tris": 1534,
+  "n_mesh": 1,
+  "collections": [
+   "Vintage Marbled Office Book Blue"
+  ],
+  "object_names": [
+   "Vintage Marbled Office Book Blue.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Old Book",
+  "asset_base_id": "fff2f538-af1e-4ce1-972e-6504d4f922b7",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "Old",
+   "Book",
+   "red"
+  ],
+  "license": "cc_zero",
+  "quality": 9.1,
+  "bytes": 16028706,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/old_book__fff2f538.blend",
+  "dims": [
+   0.21824,
+   0.16395,
+   0.04014
+  ],
+  "max_dim": 0.21824,
+  "tris": 7324,
+  "n_mesh": 1,
+  "collections": [
+   "Old Book"
+  ],
+  "object_names": [
+   "Old Book-Freepoly.org"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "book",
+  "name": "Vintage Office Cash Records Book",
+  "asset_base_id": "22ceca3d-0315-4d6c-a3ab-14bd59ce7c6c",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "book",
+   "office",
+   "records",
+   "business",
+   "recordkeeping",
+   "cash",
+   "old",
+   "vintage",
+   "antique"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 58398873,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/vintage_office_cash_records_book__22ceca3d.blend",
+  "dims": [
+   0.15415,
+   0.27365,
+   0.03902
+  ],
+  "max_dim": 0.27365,
+  "tris": 2161,
+  "n_mesh": 1,
+  "collections": [
+   "Vintage Office Cash Records Book"
+  ],
+  "object_names": [
+   "Vintage Office Cash Records Book.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "coffee mug",
+  "name": "Coffee Mugs On Tree by DJH",
+  "asset_base_id": "b915bb5a-ded5-4d08-a050-e565080f5276",
+  "asset_type": "model",
+  "category": "storage",
+  "tags": [
+   "Coffe",
+   "Cup",
+   "Mug",
+   "Kitchen"
+  ],
+  "license": "royalty_free",
+  "quality": 9.444444444444445,
+  "bytes": 10646860,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_mugs_on_tree_by_djh__b915bb5a.blend",
+  "dims": [
+   0.28839,
+   0.29016,
+   0.48893
+  ],
+  "max_dim": 0.48893,
+  "tris": 20668,
+  "n_mesh": 7,
+  "collections": [
+   "Coffee Mugs On Tree by DJH"
+  ],
+  "object_names": [
+   "Lizard Mug 01",
+   "Lizard Mug 02",
+   "Mug Tree2.0",
+   "Sayagata Mug 01",
+   "Sayagata Mug 02",
+   "Y-Block Mug 01",
+   "Y-Block Mug 02"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "coffee mug",
+  "name": "Arabic mug",
+  "asset_base_id": "e54ba0ac-1855-423a-8fbe-6613bd277afb",
+  "asset_type": "model",
+  "category": "tableware-set",
+  "tags": [
+   "mug",
+   "arabic",
+   "arabic_mug",
+   "coffee",
+   "game_ready",
+   "lowpoly"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 14260187,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/arabic_mug__e54ba0ac.blend",
+  "dims": [
+   11.44436,
+   11.51868,
+   8.10546
+  ],
+  "max_dim": 11.51868,
+  "tris": 2340,
+  "n_mesh": 2,
+  "collections": [
+   "Arabic mug"
+  ],
+  "object_names": [
+   "Cylinder.002_stash_0",
+   "mug"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "coffee mug",
+  "name": "Coffee Mugs",
+  "asset_base_id": "87bf2003-3b76-4647-8b3e-cc1e691c1c1d",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "camping",
+   "coffee",
+   "metal",
+   "aluminum"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 79499236,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_mugs__87bf2003.blend",
+  "dims": [
+   0.08139,
+   0.08139,
+   0.05927
+  ],
+  "max_dim": 0.08139,
+  "tris": 19996,
+  "n_mesh": 3,
+  "collections": [
+   "Coffee Mugs"
+  ],
+  "object_names": [
+   "Coffee Mugs",
+   "Cylinder.004",
+   "Icosphere.003"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "coffee mug",
+  "name": "Coffee Mug",
+  "asset_base_id": "47876be5-5857-400e-85c3-274f171d6a3d",
+  "asset_type": "model",
+  "category": "kitchen-set",
+  "tags": [
+   "mug",
+   "coffee",
+   "cup",
+   "espreso",
+   "cafe",
+   "teaspoon"
+  ],
+  "license": "royalty_free",
+  "quality": 7.142857142857143,
+  "bytes": 661172,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_mug__47876be5.blend",
+  "dims": [
+   0.15304,
+   0.15453,
+   0.07848
+  ],
+  "max_dim": 0.15453,
+  "tris": 8790,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee Mug"
+  ],
+  "object_names": [
+   "Plane.002"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "vase",
+  "name": "Parabolic vase",
+  "asset_base_id": "db77b562-cdbd-453e-99b1-b27d551e189b",
+  "asset_type": "model",
+  "category": "drawing",
+  "tags": [
+   "decoration",
+   "vase",
+   "ceramic",
+   "interior",
+   "plant",
+   "flower",
+   "pottery"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 7200683,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/parabolic_vase__db77b562.blend",
+  "dims": [
+   0.32964,
+   0.37073,
+   0.71033
+  ],
+  "max_dim": 0.71033,
+  "tris": 54517,
+  "n_mesh": 5,
+  "collections": [
+   "Parabolic vase"
+  ],
+  "object_names": [
+   "inside vase",
+   "outside vase",
+   "Pollinium_0",
+   "Small_Branch",
+   "soil",
+   "Soil_Pieces"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "vase",
+  "name": "Decorative plant with vase",
+  "asset_base_id": "1aedf265-1b67-4434-9fc0-d9bab15e0796",
+  "asset_type": "model",
+  "category": "nature-indoor",
+  "tags": [
+   "plant",
+   "vase",
+   "furniture",
+   "interior",
+   "decoration"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 5705266,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/decorative_plant_with_vase__1aedf265.blend",
+  "dims": [
+   1.67897,
+   1.48974,
+   1.50628
+  ],
+  "max_dim": 1.67897,
+  "tris": 33420,
+  "n_mesh": 2,
+  "collections": [
+   "Decorative plant with vase"
+  ],
+  "object_names": [
+   "Decorative plant with vase",
+   "plant"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "vase",
+  "name": "Painted Ceramic Vase Set",
+  "asset_base_id": "29dda48c-2fda-478f-908e-62eae58d1047",
+  "asset_type": "model",
+  "category": "photo",
+  "tags": [
+   "dar",
+   "gray",
+   "painted",
+   "ceramic",
+   "vase",
+   "set",
+   "black",
+   "dark"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 94643,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/painted_ceramic_vase_set__29dda48c.blend",
+  "dims": [
+   0.51812,
+   0.45121,
+   0.43489
+  ],
+  "max_dim": 0.51812,
+  "tris": 864,
+  "n_mesh": 3,
+  "collections": [
+   "Painted Ceramic Vase Set"
+  ],
+  "object_names": [
+   "Painted ceramic vase Medium",
+   "Painted ceramic vase Short",
+   "Painted ceramic vase Tall"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "wicker basket",
+  "name": "Wicker basket",
+  "asset_base_id": "7302438e-83d7-4224-ab6f-3c2c51bfb518",
+  "asset_type": "model",
+  "category": "fruitvegetable",
+  "tags": [
+   "wicker",
+   "basket",
+   "rice",
+   "grain",
+   "potato",
+   "apple",
+   "orange",
+   "marketplace",
+   "decor",
+   "shop"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 66478789,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/wicker_basket__7302438e.blend",
+  "dims": [
+   0.37292,
+   0.2875,
+   0.12029
+  ],
+  "max_dim": 0.37292,
+  "tris": 7848,
+  "n_mesh": 1,
+  "collections": [
+   "Wicker basket"
+  ],
+  "object_names": [
+   "Wicker basket.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "wicker basket",
+  "name": "Wicker basket whale",
+  "asset_base_id": "c29a7ff7-e886-4b1e-af70-e50994c6c0e9",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "basket",
+   "wicker",
+   "wicker basket",
+   "storage",
+   "whale",
+   "kids",
+   "toys",
+   "non-manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 6850863,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/wicker_basket_whale__c29a7ff7.blend",
+  "dims": [
+   0.69091,
+   0.42569,
+   0.47986
+  ],
+  "max_dim": 0.69091,
+  "tris": 275480,
+  "n_mesh": 6,
+  "collections": [
+   "Wicker basket whale"
+  ],
+  "object_names": [
+   "whale_Tessellation_fins",
+   "whale_Tessellation_head",
+   "whale_Tessellation_mouth_3_inner",
+   "whale_Tessellation_mouth_3_outer",
+   "whale_Tessellation_mouth_6",
+   "whale_Tessellation_tail"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "wicker basket",
+  "name": "Wicker basket unicorn",
+  "asset_base_id": "f9a25dfb-0cef-4d10-acf4-74e39417a4c9",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "basket",
+   "wicker",
+   "wicker basket",
+   "storage",
+   "unicorn",
+   "horse",
+   "kids",
+   "toys",
+   "non-manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 4480630,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/wicker_basket_unicorn__f9a25dfb.blend",
+  "dims": [
+   0.48209,
+   0.70682,
+   0.79787
+  ],
+  "max_dim": 0.79787,
+  "tris": 167588,
+  "n_mesh": 18,
+  "collections": [
+   "Wicker basket unicorn"
+  ],
+  "object_names": [
+   "unicorn_curve_feet",
+   "unicorn_curve_feet_back",
+   "unicorn_curve_feet_front",
+   "unicorn_curve_feet_left_right",
+   "unicorn_curve_top",
+   "unicorn_head_ears",
+   "unicorn_head_ears_flat",
+   "unicorn_head_horn",
+   "unicorn_head_horn_flat",
+   "unicorn_spring_feet",
+   "unicorn_spring_feet_back",
+   "unicorn_spring_feet_front",
+   "unicorn_spring_feet_left_right",
+   "unicorn_spring_top",
+   "unicorn_Tessellation_inner",
+   "unicorn_Tessellation_inner_flat",
+   "unicorn_Tessellation_main",
+   "unicorn_Tessellation_main_flat"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "flower pot",
+  "name": "Cat flower pot",
+  "asset_base_id": "bb37785c-2f56-4095-8dd2-f35d7747d552",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "pot",
+   "potty",
+   "flower",
+   "cat",
+   "decoration",
+   "sculpture",
+   "vase",
+   "mug",
+   "animal"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 27179630,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/cat_flower_pot__bb37785c.blend",
+  "dims": [
+   0.15934,
+   0.17129,
+   0.1231
+  ],
+  "max_dim": 0.17129,
+  "tris": 18142,
+  "n_mesh": 1,
+  "collections": [
+   "Cat flower pot"
+  ],
+  "object_names": [
+   "Cat shaped flower pot"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "paint bucket",
+  "name": "Lowpoly Construction Worker",
+  "asset_base_id": "39e5a9db-1cc7-4114-9ad8-01309db6af93",
+  "asset_type": "model",
+  "category": "woman",
+  "tags": [
+   "female",
+   "woman",
+   "girl",
+   "standing",
+   "people",
+   "casual",
+   "human",
+   "lowpoly",
+   "bucket",
+   "paint"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 151779,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/lowpoly_construction_worker__39e5a9db.blend",
+  "dims": [
+   0.63568,
+   0.47192,
+   1.5839
+  ],
+  "max_dim": 1.5839,
+  "tris": 2998,
+  "n_mesh": 1,
+  "collections": [
+   "Lowpoly Construction Worker"
+  ],
+  "object_names": [
+   "Lowpoly Construction Worker"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "paint bucket",
+  "name": "Debris Bucket",
+  "asset_base_id": "9aed40a9-10d6-45d9-a272-9152ead70ba5",
+  "asset_type": "model",
+  "category": "decoration",
+  "tags": [
+   "bucket",
+   "rubble",
+   "debrie",
+   "construction",
+   "trash",
+   "dirt",
+   "environment"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 12317294,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/debris_bucket__9aed40a9.blend",
+  "dims": [
+   0.31117,
+   0.32048,
+   0.41346
+  ],
+  "max_dim": 0.41346,
+  "tris": 219942,
+  "n_mesh": 1,
+  "collections": [
+   "Debris Bucket"
+  ],
+  "object_names": [
+   "Bucket_01"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "paint bucket",
+  "name": "Paint Bucket with Rollers",
+  "asset_base_id": "dd7f7906-ffec-4e73-bcb9-894cd109c185",
+  "asset_type": "model",
+  "category": "decoration",
+  "tags": [
+   "bucket",
+   "paint",
+   "roller",
+   "scan",
+   "photogrammetry",
+   "construction",
+   "tools",
+   "renovation"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 17112809,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/paint_bucket_with_rollers__dd7f7906.blend",
+  "dims": [
+   0.3394,
+   0.33465,
+   0.5039
+  ],
+  "max_dim": 0.5039,
+  "tris": 29812,
+  "n_mesh": 1,
+  "collections": [
+   "Paint Bucket with Rollers"
+  ],
+  "object_names": [
+   "bucket"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "wooden crate small",
+  "name": "Dovetail-Jointed Wooden Crate",
+  "asset_base_id": "e3a26521-22ed-4250-9dc1-588ad3d5fffa",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "crate",
+   "wooden",
+   "old_crate",
+   "old",
+   "vintage",
+   "antique"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 14998510,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/dovetail_jointed_wooden_crate__e3a26521.blend",
+  "dims": [
+   0.37732,
+   0.61454,
+   0.30138
+  ],
+  "max_dim": 0.61454,
+  "tris": 6142,
+  "n_mesh": 1,
+  "collections": [
+   "Dovetail-Jointed Wooden Crate"
+  ],
+  "object_names": [
+   "Dovetail-Jointed Wooden Crate.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "wooden crate small",
+  "name": "Open Top Wooden Crate",
+  "asset_base_id": "adfcdaa5-f4b9-4d02-863a-45a731d8fbf0",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "crate",
+   "box",
+   "container",
+   "construction",
+   "dirty",
+   "wooden",
+   "metal",
+   "rusty"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 4464735,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/open_top_wooden_crate__adfcdaa5.blend",
+  "dims": [
+   0.77081,
+   0.64319,
+   0.43577
+  ],
+  "max_dim": 0.77081,
+  "tris": 4568,
+  "n_mesh": 1,
+  "collections": [
+   "Open Top Wooden Crate"
+  ],
+  "object_names": [
+   "Open Top Wooden Crate"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "wooden crate small",
+  "name": "Wooden Crate",
+  "asset_base_id": "135252a5-c00c-4bb1-ac1c-9c43d26f0b66",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "crate",
+   "box",
+   "container",
+   "wooden",
+   "wood",
+   "industrial",
+   "old",
+   "worn",
+   "storage"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 18119130,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/wooden_crate__135252a5.blend",
+  "dims": [
+   0.8442,
+   0.57485,
+   0.52075
+  ],
+  "max_dim": 0.8442,
+  "tris": 860,
+  "n_mesh": 1,
+  "collections": [
+   "Wooden Crate"
+  ],
+  "object_names": [
+   "Wooden Crate"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "soda can",
+  "name": "Soda Pop Can Cherry",
+  "asset_base_id": "84151b1e-1980-4bcc-9cb7-9d4d5120be25",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "soda",
+   "can",
+   "cherry",
+   "drink",
+   "beverage",
+   "pop",
+   "aluminum",
+   "gameasset",
+   "fizzy",
+   "softdrink"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 393309,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/soda_pop_can_cherry__84151b1e.blend",
+  "dims": [
+   0.06872,
+   0.06918,
+   0.1241
+  ],
+  "max_dim": 0.1241,
+  "tris": 4477,
+  "n_mesh": 1,
+  "collections": [
+   "Soda Pop Can Cherry"
+  ],
+  "object_names": [
+   "Soda Pop Can Cherry"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "cereal box",
+  "name": "Corn Flakes Cereal Box",
+  "asset_base_id": "42699bec-8df1-4333-a572-7a940c505acb",
+  "asset_type": "model",
+  "category": "food",
+  "tags": [
+   "cereal",
+   "cornflakes",
+   "box",
+   "packaging",
+   "breakfast",
+   "food",
+   "supermarket",
+   "kitchen",
+   "lowpoly",
+   "decoration"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 147582,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/corn_flakes_cereal_box__42699bec.blend",
+  "dims": [
+   0.34698,
+   0.10624,
+   0.5427
+  ],
+  "max_dim": 0.5427,
+  "tris": 348,
+  "n_mesh": 1,
+  "collections": [
+   "Corn Flakes Cereal Box"
+  ],
+  "object_names": [
+   "box"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "cereal box",
+  "name": "Oat Cereal Boxes Set",
+  "asset_base_id": "63150154-3a27-4628-bc86-c3f4661534e9",
+  "asset_type": "model",
+  "category": "food",
+  "tags": [
+   "oats",
+   "cereal",
+   "box",
+   "packaging",
+   "food",
+   "supermarket",
+   "kitchen",
+   "lowpoly",
+   "retail",
+   "aveia"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 652135,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/oat_cereal_boxes_set__63150154.blend",
+  "dims": [
+   0.85274,
+   0.26862,
+   0.5427
+  ],
+  "max_dim": 0.85274,
+  "tris": 1044,
+  "n_mesh": 3,
+  "collections": [
+   "Oat Cereal Boxes Set"
+  ],
+  "object_names": [
+   "box",
+   "box 02",
+   "box 03"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "cereal box",
+  "name": "Corn Flakes Box",
+  "asset_base_id": "6d632a17-1062-47ea-b6b0-357d35ccb3ee",
+  "asset_type": "model",
+  "category": "food",
+  "tags": [
+   "corn",
+   "flakes",
+   "food",
+   "box",
+   "doze",
+   "kitchen"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 344375,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/corn_flakes_box__6d632a17.blend",
+  "dims": [
+   0.07193,
+   0.21365,
+   0.30201
+  ],
+  "max_dim": 0.30201,
+  "tris": 1844,
+  "n_mesh": 1,
+  "collections": [
+   "Corn Flakes Box"
+  ],
+  "object_names": [
+   "Plane"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "cereal box",
+  "name": "Chocolate Cereal Boxes Set",
+  "asset_base_id": "1c416aa1-1cc6-4f61-a5a3-8c4c9ede8a7f",
+  "asset_type": "model",
+  "category": "food",
+  "tags": [
+   "cereal",
+   "chocolate",
+   "box",
+   "packaging",
+   "food",
+   "breakfast",
+   "supermarket",
+   "kitchen",
+   "lowpoly",
+   "decoration"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 245663,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/chocolate_cereal_boxes_set__1c416aa1.blend",
+  "dims": [
+   0.63569,
+   0.25736,
+   0.5427
+  ],
+  "max_dim": 0.63569,
+  "tris": 696,
+  "n_mesh": 2,
+  "collections": [
+   "Chocolate Cereal Boxes Set"
+  ],
+  "object_names": [
+   "box",
+   "box 02"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "cereal box",
+  "name": "Mermaid Cereal Box",
+  "asset_base_id": "8026e73c-c92f-4a4c-9488-6ce1ff46d496",
+  "asset_type": "model",
+  "category": "food",
+  "tags": [
+   "cereal",
+   "box",
+   "packaging",
+   "supermarket",
+   "kitchen",
+   "food",
+   "decoration",
+   "grocery",
+   "breakfast",
+   "mermaid"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 1044639,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/mermaid_cereal_box__8026e73c.blend",
+  "dims": [
+   0.2606,
+   0.07979,
+   0.40759
+  ],
+  "max_dim": 0.40759,
+  "tris": 348,
+  "n_mesh": 1,
+  "collections": [
+   "Mermaid Cereal Box"
+  ],
+  "object_names": [
+   "box"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "toy block",
+  "name": "Female minifigure",
+  "asset_base_id": "81b6c1b5-c067-4039-8bab-3ea02f9486cf",
+  "asset_type": "model",
+  "category": "woman",
+  "tags": [
+   "lego",
+   "figurine",
+   "minifigure",
+   "female",
+   "toy",
+   "stylized",
+   "character",
+   "cartoon",
+   "plastic",
+   "redoutfit"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 2138531,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/female_minifigure__81b6c1b5.blend",
+  "dims": [
+   0.81236,
+   0.4507,
+   1.51694
+  ],
+  "max_dim": 1.51694,
+  "tris": 6276,
+  "n_mesh": 1,
+  "collections": [
+   "Female minifigure"
+  ],
+  "object_names": [
+   "Female minifigure"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "toy block",
+  "name": "Super Mario Toy Blocks set",
+  "asset_base_id": "7f286d3f-a260-44a5-afe5-c0ad143e2cec",
+  "asset_type": "model",
+  "category": "sports",
+  "tags": [
+   "mario",
+   "blocks",
+   "toy",
+   "retro",
+   "gaming",
+   "pow",
+   "kids",
+   "plastic"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 27887827,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/super_mario_toy_blocks_set__7f286d3f.blend",
+  "dims": [
+   0.3903,
+   0.26709,
+   0.4
+  ],
+  "max_dim": 0.4,
+  "tris": 9580,
+  "n_mesh": 10,
+  "collections": [
+   "Super Mario Toy Blocks set"
+  ],
+  "object_names": [
+   "bricks.001",
+   "bricks.002",
+   "bricks.003",
+   "bricks.004",
+   "bricks.005",
+   "dice.001",
+   "pow.001",
+   "pow.002",
+   "question.001",
+   "surprise.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "toy block",
+  "name": "Polyfacial: 20-Faced Lego Minifigure",
+  "asset_base_id": "1ba0becc-71c2-400b-9aef-beaf84a5545c",
+  "asset_type": "model",
+  "category": "people",
+  "tags": [
+   "minifigure",
+   "toy",
+   "stylized",
+   "block",
+   "character",
+   "lowpoly",
+   "collectible",
+   "playful",
+   "prop",
+   "figure"
+  ],
+  "license": "royalty_free",
+  "quality": 7.5,
+  "bytes": 63440928,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/polyfacial_20_faced_lego_minifigure__1ba0becc.blend",
+  "dims": [
+   0.06354,
+   0.04764,
+   0.04303
+  ],
+  "max_dim": 0.06354,
+  "tris": 113054,
+  "n_mesh": 11,
+  "collections": [
+   "Polyfacial: 20-Faced Lego Minifigure"
+  ],
+  "object_names": [
+   "Base Plate",
+   "Head",
+   "Hips",
+   "Left Arm",
+   "Left Hand",
+   "Left Leg",
+   "Mug",
+   "Right Arm",
+   "Right Hand",
+   "Right Leg",
+   "Torso"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "picture frame",
+  "name": "Retro picture frame",
+  "asset_base_id": "0d303e42-99a9-443e-a500-6d8578629aee",
+  "asset_type": "model",
+  "category": "painting",
+  "tags": [
+   "Retro",
+   "picture",
+   "frame",
+   "4k",
+   "texture"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 26418335,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/retro_picture_frame__0d303e42.blend",
+  "dims": [
+   1.17755,
+   1.76877,
+   0.08782
+  ],
+  "max_dim": 1.76877,
+  "tris": 385346,
+  "n_mesh": 1,
+  "collections": [
+   "Retro picture frame"
+  ],
+  "object_names": [
+   "Retro picture frame.004"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "food can",
+  "name": "Vintage Cat Food Can",
+  "asset_base_id": "324e689f-bc1d-4c74-a611-52b6920f7c5e",
+  "asset_type": "model",
+  "category": "decoration",
+  "tags": [
+   "container",
+   "vintage",
+   "old",
+   "tin",
+   "decor",
+   "supplies",
+   "product",
+   "props",
+   "fillers",
+   "rust"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 9501111,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/vintage_cat_food_can__324e689f.blend",
+  "dims": [
+   0.10418,
+   0.10418,
+   0.15419
+  ],
+  "max_dim": 0.15419,
+  "tris": 2048,
+  "n_mesh": 1,
+  "collections": [
+   "Vintage Cat Food Can"
+  ],
+  "object_names": [
+   "Circle.084"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "food can",
+  "name": "Food can",
+  "asset_base_id": "ef2681e6-d1f0-4bfa-910b-ddc81d9ca197",
+  "asset_type": "model",
+  "category": "industrial",
+  "tags": [
+   "food",
+   "can",
+   "touna",
+   "product"
+  ],
+  "license": "royalty_free",
+  "quality": 6.5,
+  "bytes": 449231,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/food_can__ef2681e6.blend",
+  "dims": [
+   0.07758,
+   0.07758,
+   0.03013
+  ],
+  "max_dim": 0.07758,
+  "tris": 13550,
+  "n_mesh": 2,
+  "collections": [
+   "Food can"
+  ],
+  "object_names": [
+   "can_mesh",
+   "ringpull_mesh"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Coffee Cupwith Lid",
+  "asset_base_id": "4db04c19-e38a-483a-9260-c1aa76a7abc1",
+  "asset_type": "model",
+  "category": "restaurant-bar",
+  "tags": [
+   "PBR",
+   "Textures",
+   "Optimized",
+   "Game",
+   "Ready",
+   "Model",
+   "Coffee",
+   "Cup",
+   "Takeaway",
+   "Beverage"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 3616027,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_cupwith_lid__4db04c19.blend",
+  "dims": [
+   0.08898,
+   0.08912,
+   0.1071
+  ],
+  "max_dim": 0.1071,
+  "tris": 3808,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee Cupwith Lid"
+  ],
+  "object_names": [
+   "Coffee Cupwith Lid"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Coffee to go paper cup red",
+  "asset_base_id": "760d89f1-288b-4736-b695-bbceaa685dae",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "coffee",
+   "coffeecup",
+   "papercup",
+   "takeaway",
+   "disposable",
+   "eco"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 35680582,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_to_go_paper_cup_red__760d89f1.blend",
+  "dims": [
+   0.09432,
+   0.09432,
+   0.12603
+  ],
+  "max_dim": 0.12603,
+  "tris": 2390,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee to go paper cup red"
+  ],
+  "object_names": [
+   "coffee_cup.003"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Coffee to go paper cup green",
+  "asset_base_id": "4d9fd085-ffca-4c6f-be00-c961c6ed5597",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "coffee",
+   "coffeecup",
+   "papercup",
+   "takeaway",
+   "disposable",
+   "eco"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 36802765,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_to_go_paper_cup_green__4d9fd085.blend",
+  "dims": [
+   0.09432,
+   0.09432,
+   0.12603
+  ],
+  "max_dim": 0.12603,
+  "tris": 2390,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee to go paper cup green"
+  ],
+  "object_names": [
+   "coffee_cup.004"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Plastic Thermos",
+  "asset_base_id": "a2bf15d0-ad49-49d2-ad16-f7004468e59b",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "clean",
+   "green",
+   "70s",
+   "vintage",
+   "worn",
+   "props",
+   "containers",
+   "plastic",
+   "flask",
+   "food"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 24811471,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/plastic_thermos__a2bf15d0.blend",
+  "dims": [
+   0.14057,
+   0.1093,
+   0.32041
+  ],
+  "max_dim": 0.32041,
+  "tris": 5514,
+  "n_mesh": 1,
+  "collections": [
+   "Plastic Thermos"
+  ],
+  "object_names": [
+   "plastic_thermos"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Paper Coffee Cup",
+  "asset_base_id": "18bce63b-9694-479e-924a-0f1ca6647274",
+  "asset_type": "model",
+  "category": "shopping-retail",
+  "tags": [
+   "coffee",
+   "takeout",
+   "cup",
+   "disposable",
+   "paper",
+   "drink",
+   "beverage",
+   "travel",
+   "plastic",
+   "lid",
+   "fast",
+   "food",
+   "container",
+   "soda",
+   "water",
+   "espresso",
+   "cafe",
+   "cappucino",
+   "mocha",
+   "takeaway"
+  ],
+  "license": "royalty_free",
+  "quality": 8.666666666666666,
+  "bytes": 20973457,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/paper_coffee_cup__18bce63b.blend",
+  "dims": [
+   0.10087,
+   0.10087,
+   0.1483
+  ],
+  "max_dim": 0.1483,
+  "tris": 15242,
+  "n_mesh": 2,
+  "collections": [
+   "Paper Coffee Cup"
+  ],
+  "object_names": [
+   "Cap.001",
+   "Cup.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Coffee to go paper cup",
+  "asset_base_id": "af6bdbba-6d12-46b2-9de9-652e33a73b30",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "coffee",
+   "coffeecup",
+   "papercup",
+   "takeaway",
+   "disposable",
+   "eco"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 38000907,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_to_go_paper_cup__af6bdbba.blend",
+  "dims": [
+   0.09432,
+   0.09432,
+   0.12603
+  ],
+  "max_dim": 0.12603,
+  "tris": 2390,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee to go paper cup"
+  ],
+  "object_names": [
+   "coffee_cup.001"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "plastic cup",
+  "name": "Coffee to go paper cup blue",
+  "asset_base_id": "68c9a07a-4dff-40e3-81a7-cd253ee6719e",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "coffee",
+   "coffeecup",
+   "papercup",
+   "takeaway",
+   "disposable",
+   "eco"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 37097981,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/coffee_to_go_paper_cup_blue__68c9a07a.blend",
+  "dims": [
+   0.09432,
+   0.09432,
+   0.12603
+  ],
+  "max_dim": 0.12603,
+  "tris": 2390,
+  "n_mesh": 1,
+  "collections": [
+   "Coffee to go paper cup blue"
+  ],
+  "object_names": [
+   "coffee_cup.002"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "storage bin",
+  "name": "Metal Storage Bin",
+  "asset_base_id": "4d563770-a268-428b-a978-92a52b73af11",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "metal_storage_bin",
+   "industrial",
+   "warehouse",
+   "container",
+   "crate",
+   "equipment",
+   "storage",
+   "heavy_duty",
+   "lowpoly",
+   "pbr"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1784330,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/metal_storage_bin__4d563770.blend",
+  "dims": [
+   0.89786,
+   0.69702,
+   0.65636
+  ],
+  "max_dim": 0.89786,
+  "tris": 5040,
+  "n_mesh": 1,
+  "collections": [
+   "Metal Storage Bin"
+  ],
+  "object_names": [
+   "Metal Storage Bin.007"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "storage bin",
+  "name": "Plastic Container",
+  "asset_base_id": "be248a58-1f7b-4c4d-bdd2-2079123d9591",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "stackable",
+   "worn",
+   "props",
+   "rectangular_bin",
+   "storage_bin",
+   "storage",
+   "box",
+   "crate",
+   "plastic",
+   "containers"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 17299827,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/plastic_container__be248a58.blend",
+  "dims": [
+   0.89508,
+   0.62636,
+   0.42969
+  ],
+  "max_dim": 0.89508,
+  "tris": 4070,
+  "n_mesh": 1,
+  "collections": [
+   "Plastic Container"
+  ],
+  "object_names": [
+   "plastic_container"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "watering can",
+  "name": "Painted Watering Can",
+  "asset_base_id": "3c971617-bacf-4cfb-a3a0-bdaacefb718a",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "Decor",
+   "Flowers",
+   "Art",
+   "Painted"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1196230,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/painted_watering_can__3c971617.blend",
+  "dims": [
+   0.25,
+   0.44863,
+   0.31612
+  ],
+  "max_dim": 0.44863,
+  "tris": 14352,
+  "n_mesh": 1,
+  "collections": [
+   "Painted Watering Can"
+  ],
+  "object_names": [
+   "WateringCan"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "watering can",
+  "name": "Old rusty watering can",
+  "asset_base_id": "c86424a7-78a0-4903-9e1f-3380d4766712",
+  "asset_type": "model",
+  "category": "handtools",
+  "tags": [
+   "old",
+   "rusty",
+   "watering",
+   "can",
+   "metal",
+   "pbr",
+   "low",
+   "garden",
+   "gardening",
+   "irrigation",
+   "soil",
+   "tool",
+   "flower",
+   "non-manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 24788390,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/old_rusty_watering_can__c86424a7.blend",
+  "dims": [
+   0.13503,
+   0.30071,
+   0.18965
+  ],
+  "max_dim": 0.30071,
+  "tris": 19012,
+  "n_mesh": 1,
+  "collections": [
+   "Old rusty watering can"
+  ],
+  "object_names": [
+   "Old rusty watering can"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "thermos",
+  "name": "Plastic Thermos",
+  "asset_base_id": "a2bf15d0-ad49-49d2-ad16-f7004468e59b",
+  "asset_type": "model",
+  "category": "drink",
+  "tags": [
+   "clean",
+   "green",
+   "70s",
+   "vintage",
+   "worn",
+   "props",
+   "containers",
+   "plastic",
+   "flask",
+   "food"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 24811471,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/plastic_thermos__a2bf15d0.blend",
+  "dims": [
+   0.14057,
+   0.1093,
+   0.32041
+  ],
+  "max_dim": 0.32041,
+  "tris": 5514,
+  "n_mesh": 1,
+  "collections": [
+   "Plastic Thermos"
+  ],
+  "object_names": [
+   "plastic_thermos"
+  ]
+ },
+ {
+  "cls": "interactable",
+  "query": "thermos",
+  "name": "Thermos",
+  "asset_base_id": "4b8a3a4d-5601-48f3-96d4-7bbe00aa0148",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "thermos",
+   "tea thernos",
+   "hot bottle",
+   "metal thermos"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 646730,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/interactable/thermos__4b8a3a4d.blend",
+  "dims": [
+   0.06593,
+   0.06593,
+   0.22296
+  ],
+  "max_dim": 0.22296,
+  "tris": 8306,
+  "n_mesh": 10,
+  "collections": [
+   "Thermos"
+  ],
+  "object_names": [
+   "body",
+   "cap",
+   "cap2",
+   "flap",
+   "holder",
+   "pouer",
+   "seal",
+   "spacer",
+   "spring",
+   "switch"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "soccer ball",
+  "name": "Soccer / football ball - old and new",
+  "asset_base_id": "de9ed2a6-0397-476e-8771-55778519fc63",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "soccer",
+   "ball",
+   "soccer ball",
+   "old soccer ball",
+   "new soccer ball",
+   "sport",
+   "football"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 296837,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/soccer_football_ball_old_and_new__de9ed2a6.blend",
+  "dims": [
+   0.225,
+   0.225,
+   0.225
+  ],
+  "max_dim": 0.225,
+  "tris": 12960,
+  "n_mesh": 1,
+  "collections": [
+   "Soccer / football ball - old and new"
+  ],
+  "object_names": [
+   "soccer ball clean"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "soccer ball",
+  "name": "Soccer Ball",
+  "asset_base_id": "389df0bc-9a4b-499a-9e53-b2ed30e3db88",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Soccer",
+   "VR",
+   "AR",
+   "Old",
+   "New",
+   "football"
+  ],
+  "license": "royalty_free",
+  "quality": 9.142857142857142,
+  "bytes": 19882791,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/soccer_ball__389df0bc.blend",
+  "dims": [
+   0.22984,
+   0.22984,
+   0.22984
+  ],
+  "max_dim": 0.22984,
+  "tris": 768,
+  "n_mesh": 1,
+  "collections": [
+   "Soccer Ball"
+  ],
+  "object_names": [
+   "Soccer Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "basketball",
+  "name": "Basketball Ball",
+  "asset_base_id": "00153004-2660-4970-9b3c-ae5773aa24c2",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Basketball",
+   "Game",
+   "Sports"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 2736093,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/basketball_ball__00153004.blend",
+  "dims": [
+   0.23972,
+   0.24,
+   0.2395
+  ],
+  "max_dim": 0.24,
+  "tris": 1824,
+  "n_mesh": 1,
+  "collections": [
+   "Basketball Ball"
+  ],
+  "object_names": [
+   "Basketball Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "basketball",
+  "name": "BasketBall",
+  "asset_base_id": "e2af40ff-4d82-445b-b1be-789c1f70d7dc",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "sports",
+   "basketball",
+   "basquetbol",
+   "ball",
+   "equipement",
+   "NBA",
+   "Jordan"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 9829456,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/basketball__e2af40ff.blend",
+  "dims": [
+   0.23759,
+   0.238,
+   0.23759
+  ],
+  "max_dim": 0.238,
+  "tris": 2576,
+  "n_mesh": 1,
+  "collections": [
+   "BasketBall"
+  ],
+  "object_names": [
+   "Ballon"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowling Ball",
+  "asset_base_id": "ace3c744-1e11-4bf8-a38a-5a5c7a6e6464",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Rolling",
+   "strike",
+   "spare",
+   "lane",
+   "hook",
+   "curve"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1119276,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowling_ball__ace3c744.blend",
+  "dims": [
+   0.21525,
+   0.21525,
+   0.21525
+  ],
+  "max_dim": 0.21525,
+  "tris": 3210,
+  "n_mesh": 1,
+  "collections": [
+   "Bowling Ball"
+  ],
+  "object_names": [
+   "Bowling Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowling Ball and Pin",
+  "asset_base_id": "71bf97c4-3098-4013-b8cb-24dc28c94ff3",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "sport",
+   "hobby",
+   "bowling",
+   "indoor",
+   "pin",
+   "ball"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 185477,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowling_ball_and_pin__71bf97c4.blend",
+  "dims": [
+   0.38327,
+   0.2921,
+   0.42224
+  ],
+  "max_dim": 0.42224,
+  "tris": 4254,
+  "n_mesh": 2,
+  "collections": [
+   "Bowling Ball and Pin"
+  ],
+  "object_names": [
+   "Bowling Ball",
+   "Bowling Pin"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowling Bottle and ball",
+  "asset_base_id": "668a8b0b-083c-4283-bdb7-156c871529a9",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Bowling",
+   "Ball",
+   "Bottle",
+   "sport"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 2081384,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowling_bottle_and_ball__668a8b0b.blend",
+  "dims": [
+   0.71629,
+   0.87526,
+   0.37968
+  ],
+  "max_dim": 0.87526,
+  "tris": 47888,
+  "n_mesh": 11,
+  "collections": [
+   "Bowling Bottle and ball"
+  ],
+  "object_names": [
+   "BowlingBall",
+   "BowlingBottle",
+   "BowlingBottle.001",
+   "BowlingBottle.003",
+   "BowlingBottle.004",
+   "BowlingBottle.005",
+   "BowlingBottle.006",
+   "BowlingBottle.007",
+   "BowlingBottle.008",
+   "BowlingBottle.009",
+   "BowlingBottle.010"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowling Pin",
+  "asset_base_id": "5e6f2646-fc33-49b6-bb45-ff99e05c11f2",
+  "asset_type": "model",
+  "category": "sports",
+  "tags": [
+   "bowling",
+   "pin",
+   "old",
+   "wheathered",
+   "game",
+   "hobby",
+   "sport"
+  ],
+  "license": "royalty_free",
+  "quality": 9.333333333333334,
+  "bytes": 30167794,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowling_pin__5e6f2646.blend",
+  "dims": [
+   0.13534,
+   0.13534,
+   0.38135
+  ],
+  "max_dim": 0.38135,
+  "tris": 1406,
+  "n_mesh": 1,
+  "collections": [
+   "Bowling Pin"
+  ],
+  "object_names": [
+   "Bowling Pin"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowling Ball",
+  "asset_base_id": "32dc55fd-9aef-4842-bb41-4939251b189a",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Bowling Ball",
+   "Ball",
+   "Sports",
+   "Game",
+   "manifold",
+   "uv",
+   "manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 9.4,
+  "bytes": 20926767,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowling_ball__32dc55fd.blend",
+  "dims": [
+   0.2181,
+   0.21817,
+   0.2181
+  ],
+  "max_dim": 0.21817,
+  "tris": 15508,
+  "n_mesh": 1,
+  "collections": [
+   "Bowling Ball"
+  ],
+  "object_names": [
+   "Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowling ball return",
+  "asset_base_id": "0c835f9e-6c96-44ad-9433-1e4c7bf416cc",
+  "asset_type": "model",
+  "category": "exercise",
+  "tags": [
+   "bowling",
+   "sports",
+   "ball return",
+   "ball",
+   "return",
+   "ball machine",
+   "bowling machine"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 2995182,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowling_ball_return__0c835f9e.blend",
+  "dims": [
+   2.78177,
+   0.457,
+   0.87993
+  ],
+  "max_dim": 2.78177,
+  "tris": 10236,
+  "n_mesh": 5,
+  "collections": [
+   "Bowling ball return"
+  ],
+  "object_names": [
+   "Bowling ball return",
+   "joints",
+   "leather",
+   "machine",
+   "racks"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bowling ball",
+  "name": "Bowl L Hermitage Cinza e Bege",
+  "asset_base_id": "c652cf0f-d2eb-44bd-9e68-a2ceca698591",
+  "asset_type": "model",
+  "category": "table",
+  "tags": [
+   "kitchen",
+   "decoration",
+   "fruit tree",
+   "fruit bowl",
+   "bowl",
+   "glass",
+   "food"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 971424,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bowl_l_hermitage_cinza_e_bege__c652cf0f.blend",
+  "dims": [
+   0.13041,
+   0.13042,
+   0.0704
+  ],
+  "max_dim": 0.13042,
+  "tris": 26368,
+  "n_mesh": 1,
+  "collections": [
+   "Bowl L Hermitage Cinza e Bege"
+  ],
+  "object_names": [
+   "Bowl L Hermitage Cinza e Bege"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "tennis ball",
+  "name": "Table Tennis Ball",
+  "asset_base_id": "7a934f78-dfda-4081-97ee-c39a5367753b",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "ping",
+   "pong",
+   "sports",
+   "equipment",
+   "indoor",
+   "games",
+   "Tennis"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 199569,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/table_tennis_ball__7a934f78.blend",
+  "dims": [
+   0.04012,
+   0.04012,
+   0.04012
+  ],
+  "max_dim": 0.04012,
+  "tris": 3072,
+  "n_mesh": 1,
+  "collections": [
+   "Table Tennis Ball"
+  ],
+  "object_names": [
+   "Table Tennis Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "tennis ball",
+  "name": "Tennis ball",
+  "asset_base_id": "dfbf0b6c-b34d-4ccf-bf71-c1b6054857b6",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Tennis",
+   "ball",
+   "game",
+   "sport"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 276423,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/tennis_ball__dfbf0b6c.blend",
+  "dims": [
+   0.06613,
+   0.06617,
+   0.06617
+  ],
+  "max_dim": 0.06617,
+  "tris": 6656,
+  "n_mesh": 1,
+  "collections": [
+   "Tennis ball"
+  ],
+  "object_names": [
+   "ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "tennis ball",
+  "name": "Tennis racket",
+  "asset_base_id": "40ea1fd9-924d-408a-9faa-4b408ad3000e",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "tennis",
+   "racket",
+   "sport",
+   "game"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 2464389,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/tennis_racket__40ea1fd9.blend",
+  "dims": [
+   0.27213,
+   0.72144,
+   0.05468
+  ],
+  "max_dim": 0.72144,
+  "tris": 147754,
+  "n_mesh": 4,
+  "collections": [
+   "Tennis racket"
+  ],
+  "object_names": [
+   "Circle",
+   "Circle.002",
+   "Circle.003",
+   "Cylinder.002"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "beach ball",
+  "name": "Waboba Ball",
+  "asset_base_id": "cffb51b0-0c63-4515-bcad-877aaf191635",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Waboba",
+   "Ball",
+   "beach",
+   "water",
+   "sports",
+   "outdoor",
+   "games",
+   "bouncing",
+   "fun"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 251099,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/waboba_ball__cffb51b0.blend",
+  "dims": [
+   0.04206,
+   0.04206,
+   0.04206
+  ],
+  "max_dim": 0.04206,
+  "tris": 3072,
+  "n_mesh": 1,
+  "collections": [
+   "Waboba Ball"
+  ],
+  "object_names": [
+   "Waboba Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy car",
+  "name": "Ferrari F8 Lego toy car",
+  "asset_base_id": "0b53d2cc-3fea-4477-b1e5-3e307dbbab46",
+  "asset_type": "model",
+  "category": "toy",
+  "tags": [
+   "automobile",
+   "vehicle",
+   "auto",
+   "ride",
+   "transport",
+   "car",
+   "racing",
+   "lego",
+   "brick",
+   "toy"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1424209,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/ferrari_f8_lego_toy_car__0b53d2cc.blend",
+  "dims": [
+   0.08365,
+   0.14992,
+   0.04137
+  ],
+  "max_dim": 0.14992,
+  "tris": 155900,
+  "n_mesh": 268,
+  "collections": [
+   "Ferrari F8 Lego toy car"
+  ],
+  "object_names": [
+   "242026",
+   "242026.001",
+   "242026.002",
+   "242026.003",
+   "242026.004",
+   "242026.005",
+   "242026.006",
+   "242026.007",
+   "243121",
+   "243226",
+   "243226.001",
+   "300426",
+   "300426.001",
+   "302026",
+   "302026.001",
+   "302026.002",
+   "302026.003",
+   "302126",
+   "302326",
+   "302326.001",
+   "302326.002",
+   "302326.003",
+   "302326.004",
+   "302326.005",
+   "302326.006",
+   "302326.007",
+   "302326.008",
+   "302326.009",
+   "302326.010",
+   "302326.011",
+   "302326.012",
+   "302326.013",
+   "302326.014",
+   "306826",
+   "306926",
+   "306926.001",
+   "306926.002",
+   "306926.003",
+   "306926.004",
+   "306926.005"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy car",
+  "name": "Cartoon wagon Car",
+  "asset_base_id": "be6a33b9-158a-4a7c-baa9-835514c4c672",
+  "asset_type": "model",
+  "category": "car",
+  "tags": [
+   "car",
+   "funny",
+   "cartoon",
+   "toy",
+   "animation",
+   "buggy",
+   "family",
+   "wagon"
+  ],
+  "license": "royalty_free",
+  "quality": 9.666666666666666,
+  "bytes": 223817,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/cartoon_wagon_car__be6a33b9.blend",
+  "dims": [
+   1.91156,
+   3.94693,
+   1.83347
+  ],
+  "max_dim": 3.94693,
+  "tris": 5498,
+  "n_mesh": 22,
+  "collections": [
+   "Cartoon wagon Car"
+  ],
+  "object_names": [
+   "back handle",
+   "bomper front",
+   "bottom",
+   "bumper back",
+   "chasis",
+   "door back",
+   "door side",
+   "handle",
+   "interior",
+   "light back",
+   "light front",
+   "logo",
+   "mirror",
+   "motor",
+   "plate back",
+   "plate fornt",
+   "radiadotr",
+   "seat",
+   "smoke",
+   "sterring wheel",
+   "wheels",
+   "wheels.001"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy car",
+  "name": "Cartoon Car / toy car",
+  "asset_base_id": "b24f0fab-da30-4a85-bdec-c3b2fced3bb7",
+  "asset_type": "model",
+  "category": "car",
+  "tags": [
+   "car",
+   "funny",
+   "cartoon",
+   "toy",
+   "animation",
+   "buggy"
+  ],
+  "license": "royalty_free",
+  "quality": 9.75,
+  "bytes": 278116,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/cartoon_car_toy_car__b24f0fab.blend",
+  "dims": [
+   1.91345,
+   3.95086,
+   1.83374
+  ],
+  "max_dim": 3.95086,
+  "tris": 11686,
+  "n_mesh": 25,
+  "collections": [
+   "Cartoon Car / toy car"
+  ],
+  "object_names": [
+   "bulb",
+   "bulb.001",
+   "cotxe base",
+   "cotxe base.002",
+   "cotxe base.003",
+   "cotxe base.005",
+   "cotxe base.006",
+   "cotxe base.007",
+   "Cylinder.003",
+   "Cylinder.004",
+   "faros",
+   "interior",
+   "interior.001",
+   "llums",
+   "manetes",
+   "matricula",
+   "matrucula",
+   "miralls",
+   "parachoc",
+   "paraxoc trase",
+   "porta malaterao",
+   "reixeta redidaor",
+   "tub escapament",
+   "vidres",
+   "volant"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy car",
+  "name": "80's Cartoon Car",
+  "asset_base_id": "d93bc35f-f0d0-4854-841d-23f9f20c0d74",
+  "asset_type": "model",
+  "category": "car",
+  "tags": [
+   "car",
+   "funny",
+   "cartoon",
+   "toy",
+   "animation",
+   "buggy",
+   "sedan",
+   "america"
+  ],
+  "license": "royalty_free",
+  "quality": 8.6,
+  "bytes": 237472,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/80_s_cartoon_car__d93bc35f.blend",
+  "dims": [
+   1.91156,
+   4.35427,
+   1.83347
+  ],
+  "max_dim": 4.35427,
+  "tris": 6460,
+  "n_mesh": 26,
+  "collections": [
+   "80's Cartoon Car"
+  ],
+  "object_names": [
+   "back door",
+   "backlihght",
+   "bottom car",
+   "bumper",
+   "chasis",
+   "door.001",
+   "escape",
+   "ext light",
+   "f. bumper",
+   "front door",
+   "glass light",
+   "handle",
+   "handle  back-door",
+   "handle.001",
+   "interior",
+   "Logo",
+   "mirror",
+   "motor",
+   "Plate",
+   "plate back",
+   "radiadotr",
+   "seat",
+   "seat Back",
+   "stering wheel",
+   "wheel 1",
+   "wheel 1.001"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "rubber ball",
+  "name": "Racquetball Ball",
+  "asset_base_id": "e74993de-12e7-44df-b037-37e277a05707",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "ball",
+   "paced",
+   "intense",
+   "strategy",
+   "agility",
+   "fitness",
+   "court",
+   "game"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 369542,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/racquetball_ball__e74993de.blend",
+  "dims": [
+   0.05571,
+   0.05571,
+   0.05571
+  ],
+  "max_dim": 0.05571,
+  "tris": 3072,
+  "n_mesh": 1,
+  "collections": [
+   "Racquetball Ball"
+  ],
+  "object_names": [
+   "Racquetball Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "marble sphere",
+  "name": "Vintage Marbled Recordkeeping Book",
+  "asset_base_id": "c4bfb930-ced0-47b1-8e0a-8749831ceab9",
+  "asset_type": "model",
+  "category": "literature",
+  "tags": [
+   "book",
+   "office",
+   "business",
+   "recordkeeping",
+   "ledger",
+   "records",
+   "old",
+   "vintage",
+   "antique"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 54979674,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/vintage_marbled_recordkeeping_book__c4bfb930.blend",
+  "dims": [
+   0.14878,
+   0.25417,
+   0.01597
+  ],
+  "max_dim": 0.25417,
+  "tris": 1534,
+  "n_mesh": 1,
+  "collections": [
+   "Vintage Marbled Recordkeeping Book"
+  ],
+  "object_names": [
+   "Vintage Marbled Recordkeeping Book.001"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "marble sphere",
+  "name": "Bathtub marble + Tub Filler set",
+  "asset_base_id": "cefaedaf-693b-488d-b063-4dd23cf7e166",
+  "asset_type": "model",
+  "category": "bathhub",
+  "tags": [
+   "bath",
+   "bathhub",
+   "bathtub",
+   "marble",
+   "bathroom",
+   "interior",
+   "set",
+   "filler",
+   "furniture"
+  ],
+  "license": "royalty_free",
+  "quality": 8.5,
+  "bytes": 17198853,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/bathtub_marble_tub_filler_set__cefaedaf.blend",
+  "dims": [
+   1.85906,
+   0.7201,
+   0.99652
+  ],
+  "max_dim": 1.85906,
+  "tris": 272094,
+  "n_mesh": 2,
+  "collections": [
+   "Bathtub marble + Tub Filler set"
+  ],
+  "object_names": [
+   "marblbath",
+   "TubFiller"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "marble sphere",
+  "name": "Ornate Marble Vase",
+  "asset_base_id": "e9e1bb46-a56e-43a8-a535-1a6807ddfebe",
+  "asset_type": "model",
+  "category": "drawing",
+  "tags": [
+   "scan",
+   "vase",
+   "marble",
+   "ornate",
+   "decorative",
+   "floral",
+   "stone",
+   "decor",
+   "realistic",
+   "object"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 21363381,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/ornate_marble_vase__e9e1bb46.blend",
+  "dims": [
+   0.36108,
+   0.3833,
+   0.69103
+  ],
+  "max_dim": 0.69103,
+  "tris": 295300,
+  "n_mesh": 1,
+  "collections": [
+   "Ornate Marble Vase"
+  ],
+  "object_names": [
+   "vase"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "marble sphere",
+  "name": "Blue Marble Ceramic Vase",
+  "asset_base_id": "6e475888-4bb0-44d5-933f-4b6f207112cc",
+  "asset_type": "model",
+  "category": "drawing",
+  "tags": [
+   "vase",
+   "ceramic",
+   "marble",
+   "blue",
+   "white",
+   "decor",
+   "modern",
+   "minimal",
+   "elegant",
+   "interior"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 6539429,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/blue_marble_ceramic_vase__6e475888.blend",
+  "dims": [
+   0.25618,
+   0.25618,
+   0.22982
+  ],
+  "max_dim": 0.25618,
+  "tris": 1422,
+  "n_mesh": 1,
+  "collections": [
+   "Blue Marble Ceramic Vase"
+  ],
+  "object_names": [
+   "Vase"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "marble sphere",
+  "name": "Owl Carved Marble Vessel",
+  "asset_base_id": "c69ab76d-46b3-4992-8f4e-aeb09eb8afdb",
+  "asset_type": "model",
+  "category": "drawing",
+  "tags": [
+   "scan",
+   "owl",
+   "vessel",
+   "marble",
+   "sculpture",
+   "carved",
+   "decorative",
+   "stone",
+   "decor",
+   "realistic"
+  ],
+  "license": "royalty_free",
+  "quality": 9.0,
+  "bytes": 19250166,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/owl_carved_marble_vessel__c69ab76d.blend",
+  "dims": [
+   0.12521,
+   0.12692,
+   0.16158
+  ],
+  "max_dim": 0.16158,
+  "tris": 277255,
+  "n_mesh": 1,
+  "collections": [
+   "Owl Carved Marble Vessel"
+  ],
+  "object_names": [
+   "owl"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "marble sphere",
+  "name": "Green Marble Mortar",
+  "asset_base_id": "37ed5add-f82a-4c10-9cf0-e35d8a4ccdc5",
+  "asset_type": "model",
+  "category": "decoration",
+  "tags": [
+   "mortar",
+   "green",
+   "marble",
+   "kitchen",
+   "decoration",
+   "design",
+   "utensil",
+   "cooking",
+   "cook"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 10705380,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/green_marble_mortar__37ed5add.blend",
+  "dims": [
+   0.10168,
+   0.10221,
+   0.14015
+  ],
+  "max_dim": 0.14015,
+  "tris": 8000,
+  "n_mesh": 1,
+  "collections": [
+   "Green Marble Mortar"
+  ],
+  "object_names": [
+   "Green Marble Mortar"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "wooden barrel",
+  "name": "MK-Wooden barrel-012",
+  "asset_base_id": "f7eec281-f012-47fc-af7d-46e38cb9218b",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "wood",
+   "wooden",
+   "create",
+   "woodencreate",
+   "barrel",
+   "game",
+   "asset",
+   "interior",
+   "enviroment"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8672141,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/mk_wooden_barrel_012__f7eec281.blend",
+  "dims": [
+   0.79688,
+   0.80583,
+   0.33429
+  ],
+  "max_dim": 0.80583,
+  "tris": 70286,
+  "n_mesh": 1,
+  "collections": [
+   "MK-Wooden barrel-012"
+  ],
+  "object_names": [
+   "MK-Wooden barrel-012.001"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "metal barrel",
+  "name": "Weathered Corroded Oil Drum",
+  "asset_base_id": "9e700b70-16ff-4123-89b1-025650b88839",
+  "asset_type": "model",
+  "category": "construction",
+  "tags": [
+   "barrel",
+   "oildrum",
+   "rust",
+   "industrial",
+   "waste",
+   "corroded",
+   "metal",
+   "storage"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1035186,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/weathered_corroded_oil_drum__9e700b70.blend",
+  "dims": [
+   0.70692,
+   0.69618,
+   1.0625
+  ],
+  "max_dim": 1.0625,
+  "tris": 540,
+  "n_mesh": 1,
+  "collections": [
+   "Weathered Corroded Oil Drum"
+  ],
+  "object_names": [
+   "Weathered Corroded Oil Drum"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "car wheel",
+  "name": "Realistic Rigged Car Tire",
+  "asset_base_id": "a0df6d89-397d-4482-b886-75f68e02c24b",
+  "asset_type": "model",
+  "category": "part-vehicle",
+  "tags": [
+   "tire",
+   "tires",
+   "wheel",
+   "wheels",
+   "car",
+   "transport"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 3676829,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/realistic_rigged_car_tire__a0df6d89.blend",
+  "dims": [
+   2.27624,
+   5.24936,
+   0.87631
+  ],
+  "max_dim": 5.24936,
+  "tris": 199864,
+  "n_mesh": 71,
+  "collections": [
+   "Realistic Rigged Car Tire"
+  ],
+  "object_names": [
+   "brake_caliper_1",
+   "brake_caliper_2",
+   "brake_caliper__1.1",
+   "brake_caliper__1.2",
+   "brake_caliper__1.3",
+   "brake_caliper__1.4",
+   "brake_caliper__1.5",
+   "brake_caliper__1.6",
+   "brake_caliper__1.7",
+   "brake_caliper__1.8",
+   "brake_caliper__2.1",
+   "brake_caliper__2.2",
+   "brake_caliper__2.3",
+   "brake_caliper__2.4",
+   "brake_caliper__2.5",
+   "brake_caliper__2.6",
+   "brake_caliper__2.7",
+   "brake_caliper__2.8",
+   "brake_caliper__3.1",
+   "brake_caliper__3.2",
+   "brake_caliper__3.3",
+   "brake_caliper__4.1",
+   "brake_caliper__4.2",
+   "brake_caliper__4.3",
+   "Car_Main_CTRL",
+   "Drive_CTRL",
+   "logo__1.1",
+   "logo__1.2",
+   "logo__1.3",
+   "logo__1.4",
+   "rear brake caliper_3.4",
+   "rear brake caliper_4.4",
+   "rear_brake_caliper__3.5",
+   "rear_brake_caliper__3.6",
+   "rear_brake_caliper__3.7",
+   "rear_brake_caliper__3.8",
+   "rear_brake_caliper__3.9",
+   "rear_brake_caliper__4.5",
+   "rear_brake_caliper__4.6",
+   "rear_brake_caliper__4.7"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "skateboard",
+  "name": "Cartoon Skateboard",
+  "asset_base_id": "615fdad0-2207-45a4-abaa-4e5d5e59bf9c",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "cartoon",
+   "extreme",
+   "sports",
+   "skate",
+   "skateboard"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 5657673,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/cartoon_skateboard__615fdad0.blend",
+  "dims": [
+   0.32947,
+   1.21822,
+   0.1993
+  ],
+  "max_dim": 1.21822,
+  "tris": 26088,
+  "n_mesh": 1,
+  "collections": [
+   "Cartoon Skateboard"
+  ],
+  "object_names": [
+   "Cartoon Skateboard"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "skateboard",
+  "name": "Skateboard",
+  "asset_base_id": "a27b7908-b514-4f58-a8ec-044df812e605",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "skateboard",
+   "board",
+   "skate",
+   "skater"
+  ],
+  "license": "cc_zero",
+  "quality": 9.666666666666666,
+  "bytes": 1003091,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/skateboard__a27b7908.blend",
+  "dims": [
+   0.19535,
+   0.72721,
+   0.11979
+  ],
+  "max_dim": 0.72721,
+  "tris": 54974,
+  "n_mesh": 10,
+  "collections": [
+   "Skateboard"
+  ],
+  "object_names": [
+   "achse",
+   "achse.schrauben",
+   "brett",
+   "kugellager",
+   "kugellager.001",
+   "lager",
+   "lager.bolt",
+   "metall",
+   "metall.schrauben",
+   "rollen"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "billiard ball",
+  "name": "Billards Ball",
+  "asset_base_id": "6113494c-016a-4b7a-b089-1c69c30cd0bf",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "pool",
+   "snooker",
+   "billiards",
+   "spherical",
+   "precision",
+   "gameplay",
+   "accessories"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 212495,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/billards_ball__6113494c.blend",
+  "dims": [
+   0.05003,
+   0.05003,
+   0.05003
+  ],
+  "max_dim": 0.05003,
+  "tris": 3072,
+  "n_mesh": 1,
+  "collections": [
+   "Billards Ball"
+  ],
+  "object_names": [
+   "Billards Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "billiard ball",
+  "name": "Billiards",
+  "asset_base_id": "8e9afce8-6719-4434-b43f-4790f5c8764c",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "billiards",
+   "pool",
+   "sport"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 1785560,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/billiards__8e9afce8.blend",
+  "dims": [
+   0.32851,
+   0.40751,
+   0.05954
+  ],
+  "max_dim": 0.40751,
+  "tris": 67232,
+  "n_mesh": 17,
+  "collections": [
+   "Billiards"
+  ],
+  "object_names": [
+   "Ball.001",
+   "Ball.002",
+   "Ball.003",
+   "Ball.004",
+   "Ball.005",
+   "Ball.006",
+   "Ball.007",
+   "Ball.008",
+   "Ball.009",
+   "Ball.010",
+   "Ball.011",
+   "Ball.012",
+   "Ball.013",
+   "Ball.014",
+   "Ball.015",
+   "Billiards Triangle Frame",
+   "whiteBall"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "baseball",
+  "name": "Baseball Ball",
+  "asset_base_id": "83faebca-4154-4960-95d5-6b5d976bb04a",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Baseball",
+   "Game",
+   "Sport"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 2825676,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/baseball_ball__83faebca.blend",
+  "dims": [
+   0.06873,
+   0.06784,
+   0.06809
+  ],
+  "max_dim": 0.06873,
+  "tris": 1624,
+  "n_mesh": 1,
+  "collections": [
+   "Baseball Ball"
+  ],
+  "object_names": [
+   "Baseball Ball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "volleyball",
+  "name": "Volleyball",
+  "asset_base_id": "b27e95c6-d7cc-475d-b95a-e3f6f02a03ab",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "Sport",
+   "Volleyball",
+   "Ball",
+   "Game",
+   "Match",
+   "Wilson",
+   "Gym"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 21155190,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/volleyball__b27e95c6.blend",
+  "dims": [
+   0.26621,
+   0.26621,
+   0.26621
+  ],
+  "max_dim": 0.26621,
+  "tris": 2224,
+  "n_mesh": 1,
+  "collections": [
+   "Volleyball"
+  ],
+  "object_names": [
+   "Cube"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "volleyball",
+  "name": "Volleyball",
+  "asset_base_id": "639954b1-2b67-4dde-8401-3f34aff50ecf",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "volleyball",
+   "ball",
+   "sport"
+  ],
+  "license": "royalty_free",
+  "quality": 9.5,
+  "bytes": 364121,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/volleyball__639954b1.blend",
+  "dims": [
+   0.21,
+   0.21,
+   0.21
+  ],
+  "max_dim": 0.21,
+  "tris": 9408,
+  "n_mesh": 1,
+  "collections": [
+   "Volleyball"
+  ],
+  "object_names": [
+   "volleyball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "volleyball",
+  "name": "Mikasa Volleyball",
+  "asset_base_id": "2d6cdde5-96b8-4286-af3c-3873108d4d2a",
+  "asset_type": "model",
+  "category": "extreme",
+  "tags": [
+   "ball",
+   "volley",
+   "volleyball",
+   "mikasa",
+   "sports"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 23618600,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/mikasa_volleyball__2d6cdde5.blend",
+  "dims": [
+   0.21005,
+   0.21005,
+   0.21005
+  ],
+  "max_dim": 0.21005,
+  "tris": 2880,
+  "n_mesh": 1,
+  "collections": [
+   "Mikasa Volleyball"
+  ],
+  "object_names": [
+   "Retro Mikasa Volleyball"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy truck",
+  "name": "Toy Truck",
+  "asset_base_id": "5b24a490-0499-4869-be25-1af091a0e19b",
+  "asset_type": "model",
+  "category": "toy",
+  "tags": [
+   "toy",
+   "truck",
+   "majorette",
+   "children",
+   "child",
+   "play",
+   "metal",
+   "car",
+   "toys",
+   "model",
+   "decoration",
+   "archviz"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 11470064,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/toy_truck__5b24a490.blend",
+  "dims": [
+   0.03156,
+   0.05775,
+   0.02669
+  ],
+  "max_dim": 0.05775,
+  "tris": 99872,
+  "n_mesh": 2,
+  "collections": [
+   "Toy Truck"
+  ],
+  "object_names": [
+   "Toy Truck",
+   "toytruck_bed"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy truck",
+  "name": "Wood Cement Truck Toy",
+  "asset_base_id": "f940aaec-1b23-440a-9136-062c12d32020",
+  "asset_type": "model",
+  "category": "toy",
+  "tags": [
+   "Cement",
+   "Truck",
+   "Construction",
+   "Wood",
+   "Contrast",
+   "Timber",
+   "Vehicle",
+   "Toy",
+   "Miniature",
+   "Natural"
+  ],
+  "license": "royalty_free",
+  "quality": 3.0,
+  "bytes": 19043059,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/wood_cement_truck_toy__f940aaec.blend",
+  "dims": [
+   0.12763,
+   0.25418,
+   0.13637
+  ],
+  "max_dim": 0.25418,
+  "tris": 5116,
+  "n_mesh": 4,
+  "collections": [
+   "Wood Cement Truck Toy"
+  ],
+  "object_names": [
+   "Barrel",
+   "Cab",
+   "Frame",
+   "Wheels"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "toy truck",
+  "name": "Cheap plastic toy truck",
+  "asset_base_id": "d88a5596-1a62-4f70-bb60-d81edb63aa82",
+  "asset_type": "model",
+  "category": "toy",
+  "tags": [
+   "plastic",
+   "toy",
+   "truck",
+   "manifold",
+   "uv",
+   "manifold",
+   "uv"
+  ],
+  "license": "royalty_free",
+  "quality": 6.0,
+  "bytes": 609499,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/cheap_plastic_toy_truck__d88a5596.blend",
+  "dims": [
+   0.05118,
+   0.08621,
+   0.03981
+  ],
+  "max_dim": 0.08621,
+  "tris": 21176,
+  "n_mesh": 1,
+  "collections": [
+   "Cheap plastic toy truck"
+  ],
+  "object_names": [
+   "Truck"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bouncy ball",
+  "name": "Anime Spawn FX",
+  "asset_base_id": "b0277703-3e84-4e3c-9f99-e6e9b3ebca02",
+  "asset_type": "model",
+  "category": "modifier",
+  "tags": [
+   "anime",
+   "stylized",
+   "realtime",
+   "effects",
+   "fx",
+   "spawn",
+   "magic",
+   "fire"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 109055,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/anime_spawn_fx__b0277703.blend",
+  "dims": [
+   0.0,
+   0.0,
+   3.78
+  ],
+  "max_dim": 3.78,
+  "tris": 2,
+  "n_mesh": 1,
+  "collections": [
+   "Anime Spawn FX"
+  ],
+  "object_names": [
+   "Anime Spawn FX"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bouncy ball",
+  "name": "Female Bob Haircut",
+  "asset_base_id": "fef6fe5f-e169-4d7b-9e6e-e48397922003",
+  "asset_type": "model",
+  "category": "head",
+  "tags": [
+   "female",
+   "haircut",
+   "hair",
+   "bob",
+   "head",
+   "headhair",
+   "woman",
+   "realtime"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 45273203,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/female_bob_haircut__fef6fe5f.blend",
+  "dims": [
+   0.20361,
+   0.20787,
+   0.27344
+  ],
+  "max_dim": 0.27344,
+  "tris": 32640,
+  "n_mesh": 1,
+  "collections": [
+   "Female Bob Haircut"
+  ],
+  "object_names": [
+   "Female_Bob_Haircut"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bouncy ball",
+  "name": "Selunae",
+  "asset_base_id": "0941f2e7-98e9-49a3-8c6a-6a99e7be222d",
+  "asset_type": "model",
+  "category": "woman",
+  "tags": [
+   "bust",
+   "girl",
+   "woman",
+   "goth",
+   "gothgirl",
+   "realtime",
+   "realistic",
+   "female"
+  ],
+  "license": "cc_zero",
+  "quality": 9.75,
+  "bytes": 81159500,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/selunae__0941f2e7.blend",
+  "dims": [
+   12.44265,
+   9.22817,
+   2.25337
+  ],
+  "max_dim": 12.44265,
+  "tris": 84539,
+  "n_mesh": 54,
+  "collections": [
+   "Selunae"
+  ],
+  "object_names": [
+   "bone_shape_flat_round",
+   "c_spine_03.x|rig",
+   "cs_arrow_cross",
+   "cs_arrow_twist",
+   "cs_base_finger",
+   "cs_base_finger_end",
+   "cs_box",
+   "cs_circle_head",
+   "cs_circle_squashed",
+   "cs_curve",
+   "cs_foot.l",
+   "cs_foot.r",
+   "cs_foot_roll",
+   "cs_half_circle",
+   "cs_hand",
+   "cs_line",
+   "cs_pos",
+   "cs_sphere",
+   "cs_spine",
+   "cs_torus_02",
+   "cs_torus_03",
+   "cs_torus_04",
+   "cs_user_c_arm_fk.l",
+   "cs_user_c_arm_fk.r",
+   "cs_user_c_arm_ik.r",
+   "cs_user_c_leg_fk.l",
+   "cs_user_c_leg_fk.r",
+   "cs_user_c_shoulder.l",
+   "cs_user_c_shoulder.r",
+   "cs_user_c_spine_03.x",
+   "cs_user_c_thigh_fk.l",
+   "cs_user_c_thigh_fk.r",
+   "Selunae Body",
+   "WGT_arrow_lips_up",
+   "WGT_box",
+   "WGT_box2D",
+   "WGT_box_small",
+   "WGT_cheekPuff_txt",
+   "WGT_circle",
+   "WGT_circle_big"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "bouncy ball",
+  "name": "Female Bob Haircut with Bangs",
+  "asset_base_id": "6c661dfe-755a-4089-aebe-d4a0575d6cb8",
+  "asset_type": "model",
+  "category": "head",
+  "tags": [
+   "haircut",
+   "hair",
+   "female",
+   "bangs",
+   "headhair",
+   "woman",
+   "realtime"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 45449778,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/female_bob_haircut_with_bangs__6c661dfe.blend",
+  "dims": [
+   0.1896,
+   0.22502,
+   0.25751
+  ],
+  "max_dim": 0.25751,
+  "tris": 38040,
+  "n_mesh": 1,
+  "collections": [
+   "Female Bob Haircut with Bangs"
+  ],
+  "object_names": [
+   "Female_Bob_with_bangs_Haricut"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "melon",
+  "name": "Kadu scan",
+  "asset_base_id": "1151accc-a45b-4062-b7a3-307c7b13690f",
+  "asset_type": "model",
+  "category": "fruitvegetable",
+  "tags": [
+   "kadu",
+   "Melon",
+   "Gourd",
+   "Fruit",
+   "Vegetable",
+   "Pale",
+   "Round",
+   "Organic",
+   "Food"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8775173,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/kadu_scan__1151accc.blend",
+  "dims": [
+   0.20601,
+   0.20579,
+   0.17803
+  ],
+  "max_dim": 0.20601,
+  "tris": 46138,
+  "n_mesh": 1,
+  "collections": [
+   "Kadu scan"
+  ],
+  "object_names": [
+   "Retopo_3DModel"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "melon",
+  "name": "Winter Melon",
+  "asset_base_id": "d57c5456-91e0-44a1-8fcc-2ba8dab63c3e",
+  "asset_type": "model",
+  "category": "fruitvegetable",
+  "tags": [
+   "Winter",
+   "Melon",
+   "Gourd",
+   "Vegetable",
+   "Food",
+   "Scan",
+   "Photogrammetry",
+   "Organic"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 17936165,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/winter_melon__d57c5456.blend",
+  "dims": [
+   0.30117,
+   0.21432,
+   0.23026
+  ],
+  "max_dim": 0.30117,
+  "tris": 18894,
+  "n_mesh": 1,
+  "collections": [
+   "Winter Melon"
+  ],
+  "object_names": [
+   "Retopo_3DModel"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "melon",
+  "name": "Kiwano Melon Fruit",
+  "asset_base_id": "09a18b3b-d8be-4f38-a9ab-8cb15f6831f6",
+  "asset_type": "model",
+  "category": "fruitvegetable",
+  "tags": [
+   "Kiwano",
+   "Melon",
+   "Fruit",
+   "snack",
+   "sweet",
+   "exotic",
+   "kitchen",
+   "shop",
+   "box",
+   "realistic",
+   "melano"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 59612295,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/kiwano_melon_fruit__09a18b3b.blend",
+  "dims": [
+   0.15269,
+   0.0987,
+   0.09257
+  ],
+  "max_dim": 0.15269,
+  "tris": 34334,
+  "n_mesh": 2,
+  "collections": [
+   "Kiwano Melon Fruit"
+  ],
+  "object_names": [
+   "box",
+   "owoc_low"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "pumpkin",
+  "name": "Pumpkin Green Kabocha (Photoscanned)",
+  "asset_base_id": "9bc09b2a-59eb-4d8b-8d6b-8b2d795e0282",
+  "asset_type": "model",
+  "category": "fruitvegetable",
+  "tags": [
+   "pumpkin",
+   "green",
+   "kabocha",
+   "fruit",
+   "vegetable",
+   "food",
+   "photoscan",
+   "scan",
+   "autumn",
+   "halloween",
+   "decoration",
+   "kitchen"
+  ],
+  "license": "cc_zero",
+  "quality": 10.0,
+  "bytes": 11611008,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/pumpkin_green_kabocha_photoscanned__9bc09b2a.blend",
+  "dims": [
+   0.18273,
+   0.17853,
+   0.14766
+  ],
+  "max_dim": 0.18273,
+  "tris": 10000,
+  "n_mesh": 1,
+  "collections": [
+   "Pumpkin Green Kabocha (Photoscanned)"
+  ],
+  "object_names": [
+   "Pumpkin Green Kabocha (Photoscanned)"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "pumpkin",
+  "name": "Dry Pumpkin",
+  "asset_base_id": "2465488c-5c20-41d5-9276-a5c4b9e4c330",
+  "asset_type": "model",
+  "category": "art",
+  "tags": [
+   "Pumpkin",
+   "Decor",
+   "Old",
+   "StillLife"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 47061245,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/dry_pumpkin__2465488c.blend",
+  "dims": [
+   0.17431,
+   0.33959,
+   0.15218
+  ],
+  "max_dim": 0.33959,
+  "tris": 29918,
+  "n_mesh": 1,
+  "collections": [
+   "Dry Pumpkin"
+  ],
+  "object_names": [
+   "DryPumpkin_L"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "pumpkin",
+  "name": "Stylized cute baby girl , Halloween",
+  "asset_base_id": "52e770be-b1c6-4be3-a805-fe2e38e28754",
+  "asset_type": "model",
+  "category": "character",
+  "tags": [
+   "Stylized",
+   "cute",
+   "baby",
+   "girl",
+   "Halloween",
+   "Rigged",
+   "Rigify",
+   "Pumpkin"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 82691317,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/stylized_cute_baby_girl_halloween__52e770be.blend",
+  "dims": [
+   1.30972,
+   1.30972,
+   1.13399
+  ],
+  "max_dim": 1.30972,
+  "tris": 101530,
+  "n_mesh": 239,
+  "collections": [
+   "Stylized cute baby girl , Halloween"
+  ],
+  "object_names": [
+   "Body_Retop",
+   "Dress",
+   "Hair",
+   "Shoes",
+   "WGT-rig_breast.L",
+   "WGT-rig_breast.R",
+   "WGT-rig_brow.B.L",
+   "WGT-rig_brow.B.L.001",
+   "WGT-rig_brow.B.L.002",
+   "WGT-rig_brow.B.L.003",
+   "WGT-rig_brow.B.L.004",
+   "WGT-rig_brow.B.R",
+   "WGT-rig_brow.B.R.001",
+   "WGT-rig_brow.B.R.002",
+   "WGT-rig_brow.B.R.003",
+   "WGT-rig_brow.B.R.004",
+   "WGT-rig_brow.T.L",
+   "WGT-rig_brow.T.L.001",
+   "WGT-rig_brow.T.L.002",
+   "WGT-rig_brow.T.L.003",
+   "WGT-rig_brow.T.R",
+   "WGT-rig_brow.T.R.001",
+   "WGT-rig_brow.T.R.002",
+   "WGT-rig_brow.T.R.003",
+   "WGT-rig_cheek.B.L.001",
+   "WGT-rig_cheek.B.R.001",
+   "WGT-rig_cheek.T.L.001",
+   "WGT-rig_cheek.T.R.001",
+   "WGT-rig_chest",
+   "WGT-rig_chin",
+   "WGT-rig_chin.001",
+   "WGT-rig_chin.L",
+   "WGT-rig_chin.R",
+   "WGT-rig_chin_end.001",
+   "WGT-rig_ear.L",
+   "WGT-rig_ear.L.001",
+   "WGT-rig_ear.L.002",
+   "WGT-rig_ear.L.003",
+   "WGT-rig_ear.L.004",
+   "WGT-rig_ear.R"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "cannonball",
+  "name": "Tank PL01",
+  "asset_base_id": "821d4abe-f307-4752-9447-463f0c060f1d",
+  "asset_type": "model",
+  "category": "ground",
+  "tags": [
+   "tank",
+   "military",
+   "futuristic",
+   "scifi",
+   "modern",
+   "tracks",
+   "army",
+   "pl01",
+   "cannon",
+   "turret"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 13961611,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/tank_pl01__821d4abe.blend",
+  "dims": [
+   3.8172,
+   8.49268,
+   3.45068
+  ],
+  "max_dim": 8.49268,
+  "tris": 172081,
+  "n_mesh": 132,
+  "collections": [
+   "Tank PL01"
+  ],
+  "object_names": [
+   "Base",
+   "Base.001",
+   "BaseFront",
+   "CamCovers",
+   "Cameras",
+   "Cameras.001",
+   "CamHolder",
+   "Cannon",
+   "Cylinder.002",
+   "Cylinder.003",
+   "Cylinder.004",
+   "Cylinder.005",
+   "DoorHandles",
+   "ExplosionTubes",
+   "Hinges",
+   "L_Tracks",
+   "L_TracksJoints",
+   "L_Wheel001",
+   "L_Wheel002",
+   "L_Wheel003",
+   "L_Wheel004",
+   "L_Wheel005",
+   "L_Wheel006",
+   "L_Wheel007",
+   "L_Wheel008",
+   "L_Wheel009",
+   "Lights",
+   "Mudguards",
+   "R_Tracks",
+   "R_TracksJoints",
+   "R_WheeR001",
+   "R_WheeR002",
+   "R_WheeR003",
+   "R_WheeR004",
+   "R_WheeR005",
+   "R_WheeR006",
+   "R_WheeR007",
+   "R_WheeR008",
+   "R_WheeR009",
+   "Screws.001"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "cannonball",
+  "name": "Meadow Dragon (Rigged)",
+  "asset_base_id": "c7d7ec51-1dca-4f2c-9ec9-2141448f3855",
+  "asset_type": "model",
+  "category": "monster-creature",
+  "tags": [
+   "dragon",
+   "fantasy",
+   "creature",
+   "cute",
+   "chubby",
+   "friendly",
+   "stylized",
+   "adorable",
+   "rigged",
+   "reptile"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 19086692,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/meadow_dragon_rigged__c7d7ec51.blend",
+  "dims": [
+   3.18304,
+   3.18304,
+   0.81406
+  ],
+  "max_dim": 3.18304,
+  "tris": 9628,
+  "n_mesh": 109,
+  "collections": [
+   "Meadow Dragon (Rigged)"
+  ],
+  "object_names": [
+   "Body",
+   "Left eye",
+   "Right eye",
+   "WGT-rig_breast.L",
+   "WGT-rig_breast.R",
+   "WGT-rig_chest",
+   "WGT-rig_foot_fk.L",
+   "WGT-rig_foot_fk.R",
+   "WGT-rig_foot_heel_ik.L",
+   "WGT-rig_foot_heel_ik.R",
+   "WGT-rig_foot_ik.L",
+   "WGT-rig_foot_ik.R",
+   "WGT-rig_foot_tweak.L",
+   "WGT-rig_foot_tweak.L.001",
+   "WGT-rig_foot_tweak.R",
+   "WGT-rig_foot_tweak.R.001",
+   "WGT-rig_front_foot_fk.L",
+   "WGT-rig_front_foot_fk.R",
+   "WGT-rig_front_foot_heel_ik.L",
+   "WGT-rig_front_foot_heel_ik.R",
+   "WGT-rig_front_foot_ik.L",
+   "WGT-rig_front_foot_ik.R",
+   "WGT-rig_front_foot_tweak.L",
+   "WGT-rig_front_foot_tweak.L.001",
+   "WGT-rig_front_foot_tweak.R",
+   "WGT-rig_front_foot_tweak.R.001",
+   "WGT-rig_front_shin_fk.L",
+   "WGT-rig_front_shin_fk.R",
+   "WGT-rig_front_shin_tweak.L",
+   "WGT-rig_front_shin_tweak.L.001",
+   "WGT-rig_front_shin_tweak.R",
+   "WGT-rig_front_shin_tweak.R.001",
+   "WGT-rig_front_thigh_fk.L",
+   "WGT-rig_front_thigh_fk.R",
+   "WGT-rig_front_thigh_ik.L",
+   "WGT-rig_front_thigh_ik.R",
+   "WGT-rig_front_thigh_ik_target.L",
+   "WGT-rig_front_thigh_ik_target.R",
+   "WGT-rig_front_thigh_parent.L",
+   "WGT-rig_front_thigh_parent.R"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "cannonball",
+  "name": "Rose Dragon (Rigged)",
+  "asset_base_id": "6c1d9e39-4f47-4b63-bbbf-9686a3977716",
+  "asset_type": "model",
+  "category": "monster-creature",
+  "tags": [
+   "dragon",
+   "fantasy",
+   "creature",
+   "cute",
+   "chubby",
+   "friendly",
+   "stylized",
+   "adorable",
+   "rigged",
+   "reptile"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 20493117,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/rose_dragon_rigged__6c1d9e39.blend",
+  "dims": [
+   3.18304,
+   3.18304,
+   0.81406
+  ],
+  "max_dim": 3.18304,
+  "tris": 9628,
+  "n_mesh": 109,
+  "collections": [
+   "Rose Dragon (Rigged)"
+  ],
+  "object_names": [
+   "Body",
+   "Left eye",
+   "Right eye",
+   "WGT-rig_breast.L",
+   "WGT-rig_breast.R",
+   "WGT-rig_chest",
+   "WGT-rig_foot_fk.L",
+   "WGT-rig_foot_fk.R",
+   "WGT-rig_foot_heel_ik.L",
+   "WGT-rig_foot_heel_ik.R",
+   "WGT-rig_foot_ik.L",
+   "WGT-rig_foot_ik.R",
+   "WGT-rig_foot_tweak.L",
+   "WGT-rig_foot_tweak.L.001",
+   "WGT-rig_foot_tweak.R",
+   "WGT-rig_foot_tweak.R.001",
+   "WGT-rig_front_foot_fk.L",
+   "WGT-rig_front_foot_fk.R",
+   "WGT-rig_front_foot_heel_ik.L",
+   "WGT-rig_front_foot_heel_ik.R",
+   "WGT-rig_front_foot_ik.L",
+   "WGT-rig_front_foot_ik.R",
+   "WGT-rig_front_foot_tweak.L",
+   "WGT-rig_front_foot_tweak.L.001",
+   "WGT-rig_front_foot_tweak.R",
+   "WGT-rig_front_foot_tweak.R.001",
+   "WGT-rig_front_shin_fk.L",
+   "WGT-rig_front_shin_fk.R",
+   "WGT-rig_front_shin_tweak.L",
+   "WGT-rig_front_shin_tweak.L.001",
+   "WGT-rig_front_shin_tweak.R",
+   "WGT-rig_front_shin_tweak.R.001",
+   "WGT-rig_front_thigh_fk.L",
+   "WGT-rig_front_thigh_fk.R",
+   "WGT-rig_front_thigh_ik.L",
+   "WGT-rig_front_thigh_ik.R",
+   "WGT-rig_front_thigh_ik_target.L",
+   "WGT-rig_front_thigh_ik_target.R",
+   "WGT-rig_front_thigh_parent.L",
+   "WGT-rig_front_thigh_parent.R"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "cannonball",
+  "name": "Water Dragon (Rigged)",
+  "asset_base_id": "edd25915-34d5-40f6-a078-db28d5072f0e",
+  "asset_type": "model",
+  "category": "monster-creature",
+  "tags": [
+   "dragon",
+   "fantasy",
+   "creature",
+   "cute",
+   "chubby",
+   "friendly",
+   "stylized",
+   "adorable",
+   "rigged",
+   "reptile"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 21119543,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/water_dragon_rigged__edd25915.blend",
+  "dims": [
+   3.18304,
+   3.18304,
+   0.81406
+  ],
+  "max_dim": 3.18304,
+  "tris": 9628,
+  "n_mesh": 109,
+  "collections": [
+   "Water Dragon (Rigged)"
+  ],
+  "object_names": [
+   "Body",
+   "Left eye",
+   "Right eye",
+   "WGT-rig_breast.L",
+   "WGT-rig_breast.R",
+   "WGT-rig_chest",
+   "WGT-rig_foot_fk.L",
+   "WGT-rig_foot_fk.R",
+   "WGT-rig_foot_heel_ik.L",
+   "WGT-rig_foot_heel_ik.R",
+   "WGT-rig_foot_ik.L",
+   "WGT-rig_foot_ik.R",
+   "WGT-rig_foot_tweak.L",
+   "WGT-rig_foot_tweak.L.001",
+   "WGT-rig_foot_tweak.R",
+   "WGT-rig_foot_tweak.R.001",
+   "WGT-rig_front_foot_fk.L",
+   "WGT-rig_front_foot_fk.R",
+   "WGT-rig_front_foot_heel_ik.L",
+   "WGT-rig_front_foot_heel_ik.R",
+   "WGT-rig_front_foot_ik.L",
+   "WGT-rig_front_foot_ik.R",
+   "WGT-rig_front_foot_tweak.L",
+   "WGT-rig_front_foot_tweak.L.001",
+   "WGT-rig_front_foot_tweak.R",
+   "WGT-rig_front_foot_tweak.R.001",
+   "WGT-rig_front_shin_fk.L",
+   "WGT-rig_front_shin_fk.R",
+   "WGT-rig_front_shin_tweak.L",
+   "WGT-rig_front_shin_tweak.L.001",
+   "WGT-rig_front_shin_tweak.R",
+   "WGT-rig_front_shin_tweak.R.001",
+   "WGT-rig_front_thigh_fk.L",
+   "WGT-rig_front_thigh_fk.R",
+   "WGT-rig_front_thigh_ik.L",
+   "WGT-rig_front_thigh_ik.R",
+   "WGT-rig_front_thigh_ik_target.L",
+   "WGT-rig_front_thigh_ik_target.R",
+   "WGT-rig_front_thigh_parent.L",
+   "WGT-rig_front_thigh_parent.R"
+  ]
+ },
+ {
+  "cls": "inserter",
+  "query": "cannonball",
+  "name": "Strawberry Dragon (Rigged)",
+  "asset_base_id": "76d09c12-0dfc-46e9-9e1b-42a56efbcdc4",
+  "asset_type": "model",
+  "category": "monster-creature",
+  "tags": [
+   "dragon",
+   "fantasy",
+   "creature",
+   "cute",
+   "chubby",
+   "friendly",
+   "stylized",
+   "adorable",
+   "rigged",
+   "reptile"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 23663456,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/inserter/strawberry_dragon_rigged__76d09c12.blend",
+  "dims": [
+   3.18304,
+   3.18304,
+   0.81406
+  ],
+  "max_dim": 3.18304,
+  "tris": 9628,
+  "n_mesh": 109,
+  "collections": [
+   "Strawberry Dragon (Rigged)"
+  ],
+  "object_names": [
+   "Body",
+   "Left eye",
+   "Right eye",
+   "WGT-rig_breast.L",
+   "WGT-rig_breast.R",
+   "WGT-rig_chest",
+   "WGT-rig_foot_fk.L",
+   "WGT-rig_foot_fk.R",
+   "WGT-rig_foot_heel_ik.L",
+   "WGT-rig_foot_heel_ik.R",
+   "WGT-rig_foot_ik.L",
+   "WGT-rig_foot_ik.R",
+   "WGT-rig_foot_tweak.L",
+   "WGT-rig_foot_tweak.L.001",
+   "WGT-rig_foot_tweak.R",
+   "WGT-rig_foot_tweak.R.001",
+   "WGT-rig_front_foot_fk.L",
+   "WGT-rig_front_foot_fk.R",
+   "WGT-rig_front_foot_heel_ik.L",
+   "WGT-rig_front_foot_heel_ik.R",
+   "WGT-rig_front_foot_ik.L",
+   "WGT-rig_front_foot_ik.R",
+   "WGT-rig_front_foot_tweak.L",
+   "WGT-rig_front_foot_tweak.L.001",
+   "WGT-rig_front_foot_tweak.R",
+   "WGT-rig_front_foot_tweak.R.001",
+   "WGT-rig_front_shin_fk.L",
+   "WGT-rig_front_shin_fk.R",
+   "WGT-rig_front_shin_tweak.L",
+   "WGT-rig_front_shin_tweak.L.001",
+   "WGT-rig_front_shin_tweak.R",
+   "WGT-rig_front_shin_tweak.R.001",
+   "WGT-rig_front_thigh_fk.L",
+   "WGT-rig_front_thigh_fk.R",
+   "WGT-rig_front_thigh_ik.L",
+   "WGT-rig_front_thigh_ik.R",
+   "WGT-rig_front_thigh_ik_target.L",
+   "WGT-rig_front_thigh_ik_target.R",
+   "WGT-rig_front_thigh_parent.L",
+   "WGT-rig_front_thigh_parent.R"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "wooden crate",
+  "name": "Open Top Wooden Crate",
+  "asset_base_id": "adfcdaa5-f4b9-4d02-863a-45a731d8fbf0",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "crate",
+   "box",
+   "container",
+   "construction",
+   "dirty",
+   "wooden",
+   "metal",
+   "rusty"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 4464735,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/open_top_wooden_crate__adfcdaa5.blend",
+  "dims": [
+   0.77081,
+   0.64319,
+   0.43577
+  ],
+  "max_dim": 0.77081,
+  "tris": 4568,
+  "n_mesh": 1,
+  "collections": [
+   "Open Top Wooden Crate"
+  ],
+  "object_names": [
+   "Open Top Wooden Crate"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "traffic cone",
+  "name": "Traffic Cone",
+  "asset_base_id": "98c5d3fc-2f2e-4f46-9eb2-1abe161462dd",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "urban",
+   "street",
+   "city",
+   "park",
+   "traffic",
+   "cyberpunk",
+   "scifi",
+   "road",
+   "plastic",
+   "cone"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 7004846,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/traffic_cone__98c5d3fc.blend",
+  "dims": [
+   0.44984,
+   0.44984,
+   0.91345
+  ],
+  "max_dim": 0.91345,
+  "tris": 1208,
+  "n_mesh": 1,
+  "collections": [
+   "Traffic Cone"
+  ],
+  "object_names": [
+   "Traffic Cone"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "traffic cone",
+  "name": "Traffic Cone Blue",
+  "asset_base_id": "4aac26c8-ba3a-43c4-8c17-1b359614d7d5",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "urban",
+   "street",
+   "city",
+   "park",
+   "traffic",
+   "cyberpunk",
+   "scifi",
+   "road",
+   "plastic",
+   "cone"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8545880,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/traffic_cone_blue__4aac26c8.blend",
+  "dims": [
+   0.44984,
+   0.44984,
+   0.91345
+  ],
+  "max_dim": 0.91345,
+  "tris": 1208,
+  "n_mesh": 1,
+  "collections": [
+   "Traffic Cone Blue"
+  ],
+  "object_names": [
+   "Traffic Cone Blue"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "traffic cone",
+  "name": "Traffic Cone Orange",
+  "asset_base_id": "42bb09b9-4766-42d6-91b4-8f82fb4a622e",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "urban",
+   "street",
+   "city",
+   "park",
+   "traffic",
+   "cyberpunk",
+   "scifi",
+   "road",
+   "plastic",
+   "cone"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 7428461,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/traffic_cone_orange__42bb09b9.blend",
+  "dims": [
+   0.44984,
+   0.44984,
+   0.91345
+  ],
+  "max_dim": 0.91345,
+  "tris": 1208,
+  "n_mesh": 1,
+  "collections": [
+   "Traffic Cone Orange"
+  ],
+  "object_names": [
+   "Traffic Cone Orange"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "traffic cone",
+  "name": "Traffic Cone Green",
+  "asset_base_id": "57e4e455-0124-4a26-836b-07f24b49f36d",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "urban",
+   "street",
+   "city",
+   "park",
+   "traffic",
+   "cyberpunk",
+   "scifi",
+   "road",
+   "plastic",
+   "cone"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8087575,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/traffic_cone_green__57e4e455.blend",
+  "dims": [
+   0.44984,
+   0.44984,
+   0.91345
+  ],
+  "max_dim": 0.91345,
+  "tris": 1208,
+  "n_mesh": 1,
+  "collections": [
+   "Traffic Cone Green"
+  ],
+  "object_names": [
+   "Traffic Cone Green"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "traffic cone",
+  "name": "Traffic Cone Kit Details",
+  "asset_base_id": "090ad402-c8af-42ed-a0dd-fa4b32b4c43d",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "urban",
+   "street",
+   "city",
+   "park",
+   "traffic",
+   "cyberpunk",
+   "scifi",
+   "road",
+   "plastic",
+   "cone"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 44644353,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/traffic_cone_kit_details__090ad402.blend",
+  "dims": [
+   1.78493,
+   2.35528,
+   1.17963
+  ],
+  "max_dim": 2.35528,
+  "tris": 6028,
+  "n_mesh": 9,
+  "collections": [
+   "Traffic Cone Kit Details"
+  ],
+  "object_names": [
+   "cone_additional",
+   "cone_additional_2",
+   "cone_orange",
+   "cone_orange_2",
+   "cone_panel",
+   "cone_panel.001",
+   "cone_red",
+   "panel_desk",
+   "Traffic Cone Kit Details"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "trash can",
+  "name": "Public Trash Can",
+  "asset_base_id": "ceba5693-aa00-4476-a141-1b0e090cc2e8",
+  "asset_type": "model",
+  "category": "architecture",
+  "tags": [
+   "Publictrashcan",
+   "Urban",
+   "4K",
+   "GameDevelopment",
+   "Photogrammetry",
+   "Retopology",
+   "GeoNodes",
+   "Visualization"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 14938487,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/public_trash_can__ceba5693.blend",
+  "dims": [
+   0.73075,
+   0.52744,
+   1.2573
+  ],
+  "max_dim": 1.2573,
+  "tris": 13716,
+  "n_mesh": 1,
+  "collections": [
+   "Public Trash Can"
+  ],
+  "object_names": [
+   "Public Trash Can"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "park bench",
+  "name": "Bench",
+  "asset_base_id": "e44dac66-b2a3-4d9b-8c0d-db2abe4e173c",
+  "asset_type": "model",
+  "category": "bench",
+  "tags": [
+   "bench",
+   "wood",
+   "metal",
+   "park",
+   "furniture",
+   "seat",
+   "classic",
+   "decorative",
+   "garden",
+   "outdoors"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 26930186,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/bench__e44dac66.blend",
+  "dims": [
+   1.67782,
+   0.72722,
+   0.89657
+  ],
+  "max_dim": 1.67782,
+  "tris": 12036,
+  "n_mesh": 1,
+  "collections": [
+   "Bench"
+  ],
+  "object_names": [
+   "Bench"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "park bench",
+  "name": "Wood Park Bench",
+  "asset_base_id": "b0602186-9fdb-463e-a638-f391cab5ebee",
+  "asset_type": "model",
+  "category": "bench",
+  "tags": [
+   "bench",
+   "sitting",
+   "park",
+   "city",
+   "graffiti"
+  ],
+  "license": "royalty_free",
+  "quality": 9.75,
+  "bytes": 14104887,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/wood_park_bench__b0602186.blend",
+  "dims": [
+   2.31335,
+   0.82067,
+   0.91538
+  ],
+  "max_dim": 2.31335,
+  "tris": 71160,
+  "n_mesh": 1,
+  "collections": [
+   "Wood Park Bench"
+  ],
+  "object_names": [
+   "Wood Park Bench"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "tree stump",
+  "name": "Wet tree stump 3D Scanned",
+  "asset_base_id": "acac5ec6-e170-4f86-ab38-b150a1b79e69",
+  "asset_type": "model",
+  "category": "tree",
+  "tags": [
+   "wet",
+   "3D",
+   "scan",
+   "stump",
+   "tree",
+   "nature",
+   "wood",
+   "rain",
+   "forest"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8832758,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/wet_tree_stump_3d_scanned__acac5ec6.blend",
+  "dims": [
+   1.91988,
+   1.83358,
+   0.71579
+  ],
+  "max_dim": 1.91988,
+  "tris": 33057,
+  "n_mesh": 1,
+  "collections": [
+   "Wet tree stump 3D Scanned"
+  ],
+  "object_names": [
+   "Mesh_0"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "tree stump",
+  "name": "Tree stump on a hill photoscanned",
+  "asset_base_id": "62e95142-2131-4f12-a647-7a4ca9976ab7",
+  "asset_type": "model",
+  "category": "tree",
+  "tags": [
+   "tree",
+   "stump",
+   "hill",
+   "nature",
+   "forest"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 9345726,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/tree_stump_on_a_hill_photoscanned__62e95142.blend",
+  "dims": [
+   2.01232,
+   2.31554,
+   1.58401
+  ],
+  "max_dim": 2.31554,
+  "tris": 27368,
+  "n_mesh": 1,
+  "collections": [
+   "Tree stump on a hill photoscanned"
+  ],
+  "object_names": [
+   "Mesh_0"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "tree stump",
+  "name": "Tree Stump",
+  "asset_base_id": "80dd572a-3bc3-41a5-9ae0-e3879133d447",
+  "asset_type": "model",
+  "category": "plant",
+  "tags": [
+   "tree",
+   "stump",
+   "wood",
+   "log",
+   "nature",
+   "forest",
+   "outdoor",
+   "rustic",
+   "detailed",
+   "scan"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 11743615,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/tree_stump__80dd572a.blend",
+  "dims": [
+   0.33262,
+   0.34494,
+   0.22097
+  ],
+  "max_dim": 0.34494,
+  "tris": 46636,
+  "n_mesh": 1,
+  "collections": [
+   "Tree Stump"
+  ],
+  "object_names": [
+   "Retopo_3DModel"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "tire",
+  "name": "Realistic Rigged Car Tire",
+  "asset_base_id": "a0df6d89-397d-4482-b886-75f68e02c24b",
+  "asset_type": "model",
+  "category": "part-vehicle",
+  "tags": [
+   "tire",
+   "tires",
+   "wheel",
+   "wheels",
+   "car",
+   "transport"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 3676829,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/realistic_rigged_car_tire__a0df6d89.blend",
+  "dims": [
+   2.27624,
+   5.24936,
+   0.87631
+  ],
+  "max_dim": 5.24936,
+  "tris": 199864,
+  "n_mesh": 71,
+  "collections": [
+   "Realistic Rigged Car Tire"
+  ],
+  "object_names": [
+   "brake_caliper_1",
+   "brake_caliper_2",
+   "brake_caliper__1.1",
+   "brake_caliper__1.2",
+   "brake_caliper__1.3",
+   "brake_caliper__1.4",
+   "brake_caliper__1.5",
+   "brake_caliper__1.6",
+   "brake_caliper__1.7",
+   "brake_caliper__1.8",
+   "brake_caliper__2.1",
+   "brake_caliper__2.2",
+   "brake_caliper__2.3",
+   "brake_caliper__2.4",
+   "brake_caliper__2.5",
+   "brake_caliper__2.6",
+   "brake_caliper__2.7",
+   "brake_caliper__2.8",
+   "brake_caliper__3.1",
+   "brake_caliper__3.2",
+   "brake_caliper__3.3",
+   "brake_caliper__4.1",
+   "brake_caliper__4.2",
+   "brake_caliper__4.3",
+   "Car_Main_CTRL",
+   "Drive_CTRL",
+   "logo__1.1",
+   "logo__1.2",
+   "logo__1.3",
+   "logo__1.4",
+   "rear brake caliper_3.4",
+   "rear brake caliper_4.4",
+   "rear_brake_caliper__3.5",
+   "rear_brake_caliper__3.6",
+   "rear_brake_caliper__3.7",
+   "rear_brake_caliper__3.8",
+   "rear_brake_caliper__3.9",
+   "rear_brake_caliper__4.5",
+   "rear_brake_caliper__4.6",
+   "rear_brake_caliper__4.7"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "tire",
+  "name": "Michelin Car Tire",
+  "asset_base_id": "d442c22e-5428-4da0-bdea-13f6e1b533a1",
+  "asset_type": "model",
+  "category": "part-vehicle",
+  "tags": [
+   "Tire",
+   "Car",
+   "Michelin",
+   "18"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 25746548,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/michelin_car_tire__d442c22e.blend",
+  "dims": [
+   0.75239,
+   0.24279,
+   0.7524
+  ],
+  "max_dim": 0.7524,
+  "tris": 202416,
+  "n_mesh": 2,
+  "collections": [
+   "Michelin Car Tire"
+  ],
+  "object_names": [
+   "Mich_CC_18_Thread",
+   "Mich_CC_18_Tire"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "tire",
+  "name": "Michelin Truck Tire",
+  "asset_base_id": "367b7a40-1a94-4eb1-a1ef-94f7a388593e",
+  "asset_type": "model",
+  "category": "machine",
+  "tags": [
+   "Truck",
+   "Tire",
+   "Michelin"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 24643468,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/michelin_truck_tire__367b7a40.blend",
+  "dims": [
+   1.05281,
+   0.27934,
+   1.05281
+  ],
+  "max_dim": 1.05281,
+  "tris": 147028,
+  "n_mesh": 1,
+  "collections": [
+   "Michelin Truck Tire"
+  ],
+  "object_names": [
+   "Michelin Truck Tire.001"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "pallet",
+  "name": "Stackable Industrial Loading Pallet",
+  "asset_base_id": "df6d970c-c851-4247-9e34-bae9f6b55405",
+  "asset_type": "model",
+  "category": "industrial",
+  "tags": [
+   "pallet",
+   "wood",
+   "logistics",
+   "industrial",
+   "warehouse",
+   "transport",
+   "storage",
+   "loading"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 3266942,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/stackable_industrial_loading_pallet__df6d970c.blend",
+  "dims": [
+   1.53115,
+   1.23847,
+   0.21833
+  ],
+  "max_dim": 1.53115,
+  "tris": 162,
+  "n_mesh": 1,
+  "collections": [
+   "Stackable Industrial Loading Pallet"
+  ],
+  "object_names": [
+   "Stackable Industrial Loading Pallet"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "pallet",
+  "name": "Scan Wooden Pallet",
+  "asset_base_id": "3822ba51-e0b0-4773-a209-9ab316d7129c",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "Scan",
+   "Wooden",
+   "Pallet",
+   "4k",
+   "tex"
+  ],
+  "license": "cc_zero",
+  "quality": 9.5,
+  "bytes": 14139623,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/scan_wooden_pallet__3822ba51.blend",
+  "dims": [
+   0.91814,
+   0.86874,
+   0.15405
+  ],
+  "max_dim": 0.91814,
+  "tris": 142190,
+  "n_mesh": 1,
+  "collections": [
+   "Scan Wooden Pallet"
+  ],
+  "object_names": [
+   "Wooden Pallet"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "oil drum",
+  "name": "Weathered Corroded Oil Drum",
+  "asset_base_id": "9e700b70-16ff-4123-89b1-025650b88839",
+  "asset_type": "model",
+  "category": "construction",
+  "tags": [
+   "barrel",
+   "oildrum",
+   "rust",
+   "industrial",
+   "waste",
+   "corroded",
+   "metal",
+   "storage"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 1035186,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/weathered_corroded_oil_drum__9e700b70.blend",
+  "dims": [
+   0.70692,
+   0.69618,
+   1.0625
+  ],
+  "max_dim": 1.0625,
+  "tris": 540,
+  "n_mesh": 1,
+  "collections": [
+   "Weathered Corroded Oil Drum"
+  ],
+  "object_names": [
+   "Weathered Corroded Oil Drum"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "oil drum",
+  "name": "WW2 American Military Fuel-Drum Stack",
+  "asset_base_id": "d0f1fb5d-f9a0-4af1-87c1-f38da5517b60",
+  "asset_type": "model",
+  "category": "military",
+  "tags": [
+   "ww2",
+   "wwii",
+   "world_war",
+   "American",
+   "army",
+   "usa",
+   "fuel",
+   "barrel",
+   "oil",
+   "oil_drum"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 59087005,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/ww2_american_military_fuel_drum_stack__d0f1fb5d.blend",
+  "dims": [
+   2.86859,
+   1.34419,
+   1.72862
+  ],
+  "max_dim": 2.86859,
+  "tris": 70542,
+  "n_mesh": 16,
+  "collections": [
+   "WW2 American Military Fuel-Drum Stack"
+  ],
+  "object_names": [
+   "Oil Drum 200L American Type AVGas Blue",
+   "Oil Drum 200L American Type BA 48 Cetane",
+   "Oil Drum 200L American Type BA 48 Cetane.001",
+   "Oil Drum 200L American Type BA 80 Motor",
+   "Oil Drum 200L American Type BA AVGas",
+   "Oil Drum 200L American Type BA Damaged",
+   "Oil Drum 200L American Type BA Diesel",
+   "Oil Drum 200L American Type BA Diesel.001",
+   "Oil Drum 200L American Type BA Gasoline",
+   "Oil Drum 200L American Type BA Gasoline.001",
+   "Oil Drum 200L American Type BA Gasoline.002",
+   "Oil Drum 200L American Type BA Invasion Stripes",
+   "Oil Drum 200L American Type BA Invasion Stripes.005",
+   "Oil Drum 200L American Type BA Machine Oil",
+   "Oil Drum 200L American Type BA US Star",
+   "Oil Drum 200L American Type BB"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "oil drum",
+  "name": "Olive Oil Barrel",
+  "asset_base_id": "44488915-6d5a-4785-882e-73dd18fa6a1f",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "oil",
+   "oil barrel",
+   "oil drum",
+   "drum",
+   "barrel",
+   "barel",
+   "oil barrel",
+   "olive green",
+   "green",
+   "olive oil",
+   "olive oil green",
+   "urban",
+   "city",
+   "factory",
+   "shop",
+   "machinery",
+   "machine",
+   "deep green"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 51189144,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/olive_oil_barrel__44488915.blend",
+  "dims": [
+   0.55604,
+   0.55604,
+   0.84433
+  ],
+  "max_dim": 0.84433,
+  "tris": 12176,
+  "n_mesh": 1,
+  "collections": [
+   "Olive Oil Barrel"
+  ],
+  "object_names": [
+   "Olive Oil Barrel"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "oil drum",
+  "name": "Avid Waste Barrel",
+  "asset_base_id": "e3d62df6-6e9f-48b0-ba35-e7407ba46fb0",
+  "asset_type": "model",
+  "category": "container-industrial",
+  "tags": [
+   "oil",
+   "oil barrel",
+   "oil drum",
+   "drum",
+   "barrel",
+   "barel",
+   "acid",
+   "deep blue",
+   "acid waste",
+   "waste",
+   "danger",
+   "poison",
+   "toxic",
+   "urban",
+   "citry",
+   "factory",
+   "shop",
+   "machinery",
+   "machine",
+   "deep azure",
+   "deep blue"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 51129856,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/avid_waste_barrel__e3d62df6.blend",
+  "dims": [
+   0.55604,
+   0.55604,
+   0.84433
+  ],
+  "max_dim": 0.84433,
+  "tris": 12176,
+  "n_mesh": 1,
+  "collections": [
+   "Avid Waste Barrel"
+  ],
+  "object_names": [
+   "Avid Waste Barrel"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "oil drum",
+  "name": "WW2 Italian Military Fuel-Drum Stack",
+  "asset_base_id": "1d7fcb2c-f4fa-46c3-a6a1-865dab5a737b",
+  "asset_type": "model",
+  "category": "military",
+  "tags": [
+   "ww2",
+   "wwii",
+   "world_war",
+   "oil",
+   "drum",
+   "fuel",
+   "barrel",
+   "oil_drum",
+   "italian"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 73698316,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/ww2_italian_military_fuel_drum_stack__1d7fcb2c.blend",
+  "dims": [
+   2.67122,
+   1.48537,
+   1.71078
+  ],
+  "max_dim": 2.67122,
+  "tris": 77168,
+  "n_mesh": 13,
+  "collections": [
+   "WW2 Italian Military Fuel-Drum Stack"
+  ],
+  "object_names": [
+   "Oil Drum 200L Italian Metallic Rusty",
+   "Oil Drum 200L Italian Metallic Rusty.001",
+   "Oil Drum 200L Italian Type AA Air Force Green",
+   "Oil Drum 200L Italian Type AA Air Force Metallic",
+   "Oil Drum 200L Italian Type AA Air Force Metallic.001",
+   "Oil Drum 200L Italian Type AA Air Force Metallic.002",
+   "Oil Drum 200L Italian Type AA Air Force Metallic.003",
+   "Oil Drum 200L Italian Type AA Air Force Metallic.004",
+   "Oil Drum 200L Italian Type AA Damaged",
+   "Oil Drum 200L Italian Type AA Painted Camo",
+   "Oil Drum 200L Italian Type AA Painted Desert",
+   "Oil Drum 200L Italian Type AA Painted Desert.001",
+   "Oil Drum 200L Italian Type AA Painted Green 02"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "concrete block",
+  "name": "Concrete Blocks",
+  "asset_base_id": "e5aa38d3-22be-47b6-a3c3-28f901f64bfb",
+  "asset_type": "model",
+  "category": "cityspace",
+  "tags": [
+   "debris",
+   "ruuble",
+   "garbage",
+   "cement",
+   "concrete",
+   "broken",
+   "broke",
+   "waste",
+   "ruin",
+   "site",
+   "block",
+   "industrial",
+   "other"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 74850304,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/concrete_blocks__e5aa38d3.blend",
+  "dims": [
+   4.54627,
+   1.55301,
+   0.38845
+  ],
+  "max_dim": 4.54627,
+  "tris": 1344,
+  "n_mesh": 1,
+  "collections": [
+   "Concrete Blocks"
+  ],
+  "object_names": [
+   "Concrete Blocks"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "flower bed",
+  "name": "Flowers Pot",
+  "asset_base_id": "a6fcdb56-4516-4b58-bddc-41683b3d38eb",
+  "asset_type": "model",
+  "category": "drawing",
+  "tags": [
+   "flower",
+   "glass",
+   "pot",
+   "bed",
+   "room",
+   "side",
+   "table"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 65844,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/flowers_pot__a6fcdb56.blend",
+  "dims": [
+   0.12938,
+   0.124,
+   0.30203
+  ],
+  "max_dim": 0.30203,
+  "tris": 70,
+  "n_mesh": 1,
+  "collections": [
+   "Flowers Pot"
+  ],
+  "object_names": [
+   "Flowers Pot"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "flower bed",
+  "name": "Red flower coushion",
+  "asset_base_id": "377bbca8-2538-4c98-884e-bfab6bc6ccc7",
+  "asset_type": "model",
+  "category": "interior",
+  "tags": [
+   "red",
+   "flower",
+   "pillow",
+   "coushion",
+   "interior",
+   "luxury",
+   "sofa",
+   "bed"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 1209164,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/red_flower_coushion__377bbca8.blend",
+  "dims": [
+   0.82287,
+   0.88457,
+   0.75877
+  ],
+  "max_dim": 0.88457,
+  "tris": 36800,
+  "n_mesh": 1,
+  "collections": [
+   "Red flower coushion"
+  ],
+  "object_names": [
+   "Cylinder"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "bicycle",
+  "name": "Vintage Bicycle",
+  "asset_base_id": "32783d96-735c-4365-9bf4-818b9fc39727",
+  "asset_type": "model",
+  "category": "bicycle",
+  "tags": [
+   "Bicycle",
+   "bike",
+   "vintage"
+  ],
+  "license": "royalty_free",
+  "quality": 10.0,
+  "bytes": 8569108,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/vintage_bicycle__32783d96.blend",
+  "dims": [
+   0.57327,
+   2.17321,
+   1.23461
+  ],
+  "max_dim": 2.17321,
+  "tris": 277775,
+  "n_mesh": 16,
+  "collections": [
+   "Vintage Bicycle"
+  ],
+  "object_names": [
+   "Back_Tire",
+   "Backtire_Profile",
+   "Big_Gear",
+   "Brake",
+   "Brake_Handle",
+   "Chain",
+   "Fork",
+   "Frame",
+   "Front_Tire",
+   "Fronttire_Profile",
+   "Gripe_Tape",
+   "Handle_Bars",
+   "Pedal_left",
+   "Pedal_right",
+   "Seat",
+   "Small_Gear"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "bicycle",
+  "name": "Bicycle Helmet",
+  "asset_base_id": "6b5a9246-89e7-4025-82ed-c105d6b7c5d8",
+  "asset_type": "model",
+  "category": "team",
+  "tags": [
+   "Bike",
+   "Bike Helmet",
+   "Helmet",
+   "Head Cover",
+   "Head Protection",
+   "Bicycle",
+   "Motor",
+   "motorcycle helmet",
+   "MTB",
+   "Mountain Bike",
+   "Skate",
+   "Roller Skating",
+   "Skatepark",
+   "Extreme Sports",
+   "Skateboard Helmet",
+   "Skateboard Safety",
+   "Skateboard Gear",
+   "BMX",
+   "Rollerblading",
+   "Roller Derby",
+   "Roller Skating Gear",
+   "Roller Skating Helmet",
+   "Downhill Skateboarding",
+   "Freestyle BMX",
+   "Inline Skating",
+   "Roller Skating Rink",
+   "Skatepark Tricks",
+   "Street Skateboarding",
+   "Skateboard Tricks",
+   "Urban Skateboarding",
+   "Roller Derby Helmet",
+   "Skater Girl",
+   "Halfpipe Skateboarding",
+   "Skateboard Park",
+   "Pro Skateboarder",
+   "Aggressive Inline Skating",
+   "Inline Hockey",
+   "Roller Hockey",
+   "Freestyle Skateboarding",
+   "Halfpipe",
+   "Skateboard Style",
+   "Street Skating",
+   "Vert Skateboarding",
+   "Grind Rail",
+   "Professional Skateboarding",
+   "Skateboard Wheels",
+   "Trick Skateboarding",
+   "Skateboard Lifestyle",
+   "Skateboard Deck",
+   "Roller Derby Girl",
+   "Skateboard Art",
+   "Skater Chick",
+   "Skateboarding Community",
+   "Skateboard Photography",
+   "Skateboarding Culture",
+   "Bowl Skateboarding",
+   "Longboarding",
+   "Skateboarding Tricks",
+   "Skateboarder Lifestyle",
+   "Mini Ramp Skateboarding",
+   "Street Skateboarder",
+   "Skateboard Shoes",
+   "Skateboard Brand",
+   "Skateboard Apparel."
+  ],
+  "license": "royalty_free",
+  "quality": 9.571428571428571,
+  "bytes": 23726669,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/bicycle_helmet__6b5a9246.blend",
+  "dims": [
+   0.23186,
+   0.25275,
+   0.13564
+  ],
+  "max_dim": 0.25275,
+  "tris": 55704,
+  "n_mesh": 19,
+  "collections": [
+   "Bicycle Helmet"
+  ],
+  "object_names": [
+   "Circle",
+   "Circle.001",
+   "Circle.002",
+   "Circle.003",
+   "Cube",
+   "Cube.001",
+   "Cube.002",
+   "Cube.003",
+   "Cylinder",
+   "Cylinder.001",
+   "Cylinder.002",
+   "Plane",
+   "Plane.001",
+   "Plane.002",
+   "Plane.003",
+   "Plane.004",
+   "Plane.005",
+   "Plane.006",
+   "Sphere.002"
+  ]
+ },
+ {
+  "cls": "outdoor",
+  "query": "picnic table",
+  "name": "Outdoor picnic table set",
+  "asset_base_id": "9d6fc871-5f2a-430e-9f68-b41edade27fc",
+  "asset_type": "model",
+  "category": "outdoor-furniture",
+  "tags": [
+   "picnic",
+   "table",
+   "outdoor",
+   "bench",
+   "set",
+   "wood",
+   "garden",
+   "modern",
+   "furniture",
+   "patio"
+  ],
+  "license": "royalty_free",
+  "quality": 8.0,
+  "bytes": 9427895,
+  "path": "/scratch/sam_motamed/vidpairs/assets/library/outdoor/outdoor_picnic_table_set__9d6fc871.blend",
+  "dims": [
+   1.85811,
+   1.83189,
+   0.75002
+  ],
+  "max_dim": 1.85811,
+  "tris": 162500,
+  "n_mesh": 4,
+  "collections": [
+   "Outdoor picnic table set"
+  ],
+  "object_names": [
+   "06390032_01_BOLT",
+   "06390032_01_FOOT",
+   "06390032_01_LEG",
+   "06390032_01_WOOD"
+  ]
+ }
+]
