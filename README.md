@@ -35,7 +35,7 @@ Both benchmarks are synthetic so that every object has an exact per-frame mask a
 | **Question** | Is the clip physically plausible, and if not, what happened? | What hit what, what started the chain, what will be hit next, how many balls of a colour ended up in a bucket? |
 | **Scenes** | Matched pairs: the same scene rendered as it should happen and with one violation | Collisions and counting in cluttered scenes, four difficulty levels |
 | **Categories** | 20 (11 object-level in Kubric at 256×256, 9 scenario-based in Blender at 832×480) | 4 families (`collide`, `collide_predict`, `count`, `count_hidden`) at 832×480 |
-| **Size** | 1,000 test pairs, 4,779 training pairs | 200 test scenes with 1,021 questions, 1,000 training scenes with 5,095 questions |
+| **Size** | 1,000 test pairs, 4,800 training pairs | 200 test scenes with 1,021 questions, 1,000 training scenes with 5,095 questions |
 | **Ground truth** | Per-frame masks, the violation, its time and the object involved | Per-frame masks, every collision, the cause graph, counterfactual re-runs, template answers |
 | **Download** | [🤗 halotok-plausibility](https://huggingface.co/datasets/INSAIT-Institute/halotok-plausibility) | [🤗 halotok-cause-and-count](https://huggingface.co/datasets/INSAIT-Institute/halotok-cause-and-count) |
 
