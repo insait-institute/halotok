@@ -82,7 +82,7 @@ IMPL_MODE=1 blender -b -noaudio --factory-startup --python ramp_pairgen.py -- --
 @article{motamed2026halotok,
   title   = {Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning},
   author  = {Motamed, Saman and Chen, Minghao and Van Gool, Luc and Laina, Iro},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.06293},
   year    = {2026}
 }
 ```
