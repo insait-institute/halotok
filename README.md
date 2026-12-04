@@ -9,7 +9,7 @@ INSAIT, Sofia University &middot; Visual Geometry Group, University of Oxford</p
 
 <p align="center">
   <a href="https://halotok.insait.ai"><img src="docs/badges/project.svg" height="38" alt="Project page"></a>
-  <a href="#"><img src="docs/badges/paper.svg" height="38" alt="arXiv"></a>
+  <a href="https://arxiv.org/abs/2612.06293"><img src="docs/badges/paper.svg" height="38" alt="arXiv"></a>
   <a href="https://huggingface.co/datasets/INSAIT-Institute/halotok-plausibility"><img src="docs/badges/hf_plaus.svg" height="38" alt="Plausibility on Hugging Face"></a>
   <a href="https://huggingface.co/datasets/INSAIT-Institute/halotok-cause-and-count"><img src="docs/badges/hf_cc.svg" height="38" alt="Cause and Count on Hugging Face"></a>
   <a href="LICENSE"><img src="docs/badges/license.svg" height="38" alt="License"></a>
